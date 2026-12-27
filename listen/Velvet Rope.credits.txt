@@ -1,32 +1,35 @@
-taw credits: Velvet Rope, as it stood 2026-12-27 20:03
+taw credits: Velvet Rope, as it stood 2026-12-27 20:23
 
-  human-directed, agent-written     2412   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1920   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
 
 TRACKS
   1 Drums [instrument], added by Claude (r1)
-    notes: 169 Claude (r81) · 127 Claude (r77) · 127 Claude (r87) · 127 Claude (r97) · 15 Claude (r91) · 3 Claude (r71) · 2 Claude (r101)
+    notes: 120 Claude (r140) · 81 Claude (r131) · 81 Claude (r149) · 81 Claude (r167) · 6 Claude (r157) · 3 Claude (r124) · 2 Claude (r175)
   2 Horns [instrument], added by Claude (r2)
-    notes: 64 Claude (r107) · 48 Claude (r103) · 48 Claude (r105) · 6 Claude (r109) · 6 Claude (r111) · 2 Claude (r113)
+    notes: 72 Claude (r169) · 54 Claude (r133) · 54 Claude (r151) · 9 Claude (r142) · 9 Claude (r159) · 4 Claude (r178)
   3 Kick [instrument], added by Claude (r3)
-    notes: 38 Claude (r79) · 25 Claude (r75) · 25 Claude (r85) · 25 Claude (r95) · 1 Claude (r72) · 1 Claude (r92) · 1 Claude (r100)
+    notes: 30 Claude (r138) · 20 Claude (r129) · 20 Claude (r147) · 20 Claude (r165) · 2 Claude (r123) · 2 Claude (r161) · 1 Claude (r174)
   4 808 Bass [instrument], added by Claude (r4)
-    notes: 43 Claude (r80) · 28 Claude (r76) · 28 Claude (r86) · 28 Claude (r96) · 5 Claude (r90) · 1 Claude (r102)
+    notes: 24 Claude (r139) · 16 Claude (r130) · 16 Claude (r148) · 16 Claude (r166) · 5 Claude (r156) · 1 Claude (r177)
     automation, vol: 6 Claude (r66)
   5 Strings [instrument], added by Claude (r7)
-    notes: 84 Claude (r74) · 84 Claude (r84) · 84 Claude (r94) · 63 Claude (r82) · 39 Claude (r70) · 30 Claude (r89) · 3 Claude (r99)
-  6 Violins [instrument], added by Claude (r8)
-    notes: 76 Claude (r115) · 76 Claude (r116)
-  7 Verb [bus], added by Claude (it gave no request)
-  8 Piano [instrument], added by Claude (r67)
-    notes: 210 Claude (r78) · 140 Claude (r73) · 140 Claude (r83) · 140 Claude (r93) · 65 Claude (r69) · 50 Claude (r88) · 5 Claude (r98)
-  9 Bari [instrument], added by Claude (r68)
-    notes: 32 Claude (r104) · 32 Claude (r106) · 32 Claude (r108) · 6 Claude (r110) · 6 Claude (r112) · 1 Claude (r114)
- 10 Sample [bus], added by Claude (it gave no request)
-    automation, fx b/736274236: 15 Claude (r117)
- 11 Room [bus], added by Claude (it gave no request)
+    notes: 60 Claude (r137) · 40 Claude (r128) · 40 Claude (r146) · 40 Claude (r164) · 20 Claude (r122) · 20 Claude (r155) · 4 Claude (r173)
+  6 Verb [bus], added by Claude (it gave no request)
+  7 Piano [instrument], added by Claude (r67)
+    notes: 108 Claude (r135) · 72 Claude (r126) · 72 Claude (r144) · 72 Claude (r162) · 36 Claude (r120) · 36 Claude (r153) · 4 Claude (r171)
+  8 Bari [instrument], added by Claude (r68)
+    notes: 18 Claude (r134) · 18 Claude (r152) · 18 Claude (r170) · 3 Claude (r143) · 3 Claude (r160) · 1 Claude (r179)
+  9 Sample [bus], added by Claude (it gave no request)
+    automation, fx b/736274236: 14 Claude (r180)
+ 10 Room [bus], added by Claude (it gave no request)
+ 11 Snare Body [instrument], added by Claude (r118)
+    notes: 26 Claude (r141) · 18 Claude (r132) · 18 Claude (r150) · 18 Claude (r168) · 6 Claude (r158) · 3 Claude (r125) · 1 Claude (r176)
+ 12 Low Keys [instrument], added by Claude (r119)
+    notes: 102 Claude (r136) · 67 Claude (r127) · 67 Claude (r145) · 67 Claude (r163) · 36 Claude (r154) · 34 Claude (r121) · 3 Claude (r172)
+ 13 Hard [bus], added by Claude (it gave no request)
 
 REQUESTS
   What a person asked an agent for, and what the agent says it decided itself.
@@ -42,8 +45,6 @@ REQUESTS
       chose: C minor roots locked to the kick, with octave and fifth pickups
     r7  2026-12-27 18:21:21
       chose: Held chords, out for the first four verse bars
-    r8  2026-12-27 18:21:21
-      chose: An octave countermelody that answers the horns with runs
     r66  2026-12-27 18:23:39
       chose: The 808 steps back in the breakdown so the last hook lands
 
@@ -52,101 +53,131 @@ REQUESTS
       chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record
     r68  2026-12-27 18:41:08
       chose: A gritty reed layer an octave under the horns
-    r69  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Intro)
-    r70  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Intro)
-    r71  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Intro)
-    r72  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Intro)
-    r73  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Hook 1)
-    r74  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Hook 1)
-    r75  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Hook 1)
-    r76  2026-12-27 18:41:08
-      chose: Follows the kick and walks by semitone into the next chord (Hook 1)
-    r77  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Hook 1)
-    r78  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Verse)
-    r79  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Verse)
-    r80  2026-12-27 18:41:08
-      chose: Follows the kick and walks by semitone into the next chord (Verse)
-    r81  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Verse)
-    r82  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Verse)
-    r83  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Hook 2)
-    r84  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Hook 2)
-    r85  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Hook 2)
-    r86  2026-12-27 18:41:08
-      chose: Follows the kick and walks by semitone into the next chord (Hook 2)
-    r87  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Hook 2)
-    r88  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Breakdown)
-    r89  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Breakdown)
-    r90  2026-12-27 18:41:08
-      chose: Follows the kick and walks by semitone into the next chord (Breakdown)
-    r91  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Breakdown)
-    r92  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Breakdown)
-    r93  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Last hook)
-    r94  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Last hook)
-    r95  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Last hook)
-    r96  2026-12-27 18:41:08
-      chose: Follows the kick and walks by semitone into the next chord (Last hook)
-    r97  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Last hook)
-    r98  2026-12-27 18:41:08
-      chose: Same chords, moved from electric piano to a dark, chopped piano, each chop cut dead like a sampled record (Ending)
-    r99  2026-12-27 18:41:08
-      chose: Chopped with the piano as if from one sample (Ending)
-    r100  2026-12-27 18:41:08
-      chose: Busier boom bap pattern with a harder kick (Ending)
-    r101  2026-12-27 18:41:08
-      chose: Harder snare with a rim layer, heavier swing, dropouts at section ends; shaker and congas gone (Ending)
-    r102  2026-12-27 18:41:08
-      chose: Follows the kick and walks by semitone into the next chord (Ending)
-    r103  2026-12-27 18:41:08
-      chose: The harmonised R&B section replaced by a low, short unison riff in octaves (Hook 1)
-    r104  2026-12-27 18:41:08
-      chose: A gritty reed layer an octave under the horns (Hook 1)
-    r105  2026-12-27 18:41:08
-      chose: The harmonised R&B section replaced by a low, short unison riff in octaves (Hook 2)
-    r106  2026-12-27 18:41:08
-      chose: A gritty reed layer an octave under the horns (Hook 2)
-    r107  2026-12-27 18:41:08
-      chose: The harmonised R&B section replaced by a low, short unison riff in octaves (Last hook)
-    r108  2026-12-27 18:41:08
-      chose: A gritty reed layer an octave under the horns (Last hook)
-    r109  2026-12-27 18:41:08
-      chose: The harmonised R&B section replaced by a low, short unison riff in octaves (Verse)
-    r110  2026-12-27 18:41:08
-      chose: A gritty reed layer an octave under the horns (Verse)
-    r111  2026-12-27 18:41:08
-      chose: The harmonised R&B section replaced by a low, short unison riff in octaves (Breakdown)
-    r112  2026-12-27 18:41:08
-      chose: A gritty reed layer an octave under the horns (Breakdown)
-    r113  2026-12-27 18:41:08
-      chose: The harmonised R&B section replaced by a low, short unison riff in octaves (Ending)
-    r114  2026-12-27 18:41:08
-      chose: A gritty reed layer an octave under the horns (Ending)
-    r115  2026-12-27 18:41:08
-      chose: Lush runs replaced by short stabs, only in the later hooks (Hook 2)
-    r116  2026-12-27 18:41:08
-      chose: Lush runs replaced by short stabs, only in the later hooks (Last hook)
-    r117  2026-12-27 18:42:43
-      chose: A low-pass on the sampled parts: muffled intro and breakdown, darker verse, open hooks
+
+  Claude was asked: Also the track still feels a little too enb and the bass is too funky. Think hard hip hop drums. We can keep the chords but the still sound to thin and cheesy
+    r118  2026-12-27 20:20:59
+      chose: A second, lower snare under the first for weight
+    r119  2026-12-27 20:20:59
+      chose: The same chords doubled in a lower register for thickness
+    r120  2026-12-27 20:20:59
+      chose: Same chords, held longer with fewer chops (Intro)
+    r121  2026-12-27 20:20:59
+      chose: The same chords doubled in a lower register for thickness (Intro)
+    r122  2026-12-27 20:20:59
+      chose: Held under the whole bar, down into cello range (Intro)
+    r123  2026-12-27 20:20:59
+      chose: Sparser, harder pattern (Intro)
+    r124  2026-12-27 20:20:59
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Intro)
+    r125  2026-12-27 20:20:59
+      chose: A second, lower snare under the first for weight (Intro)
+    r126  2026-12-27 20:20:59
+      chose: Same chords, held longer with fewer chops (Hook 1)
+    r127  2026-12-27 20:20:59
+      chose: The same chords doubled in a lower register for thickness (Hook 1)
+    r128  2026-12-27 20:21:00
+      chose: Held under the whole bar, down into cello range (Hook 1)
+    r129  2026-12-27 20:21:00
+      chose: Sparser, harder pattern (Hook 1)
+    r130  2026-12-27 20:21:00
+      chose: Long root notes only: no walking, no octaves (Hook 1)
+    r131  2026-12-27 20:21:00
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Hook 1)
+    r132  2026-12-27 20:21:00
+      chose: A second, lower snare under the first for weight (Hook 1)
+    r133  2026-12-27 20:21:00
+      chose: The hopping riff replaced by slow low chords that move by semitone (Hook 1)
+    r134  2026-12-27 20:21:00
+      chose: Doubles the bottom of the brass an octave lower (Hook 1)
+    r135  2026-12-27 20:21:00
+      chose: Same chords, held longer with fewer chops (Verse)
+    r136  2026-12-27 20:21:00
+      chose: The same chords doubled in a lower register for thickness (Verse)
+    r137  2026-12-27 20:21:00
+      chose: Held under the whole bar, down into cello range (Verse)
+    r138  2026-12-27 20:21:00
+      chose: Sparser, harder pattern (Verse)
+    r139  2026-12-27 20:21:00
+      chose: Long root notes only: no walking, no octaves (Verse)
+    r140  2026-12-27 20:21:00
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Verse)
+    r141  2026-12-27 20:21:00
+      chose: A second, lower snare under the first for weight (Verse)
+    r142  2026-12-27 20:21:00
+      chose: The hopping riff replaced by slow low chords that move by semitone (Verse)
+    r143  2026-12-27 20:21:00
+      chose: Doubles the bottom of the brass an octave lower (Verse)
+    r144  2026-12-27 20:21:00
+      chose: Same chords, held longer with fewer chops (Hook 2)
+    r145  2026-12-27 20:21:00
+      chose: The same chords doubled in a lower register for thickness (Hook 2)
+    r146  2026-12-27 20:21:00
+      chose: Held under the whole bar, down into cello range (Hook 2)
+    r147  2026-12-27 20:21:00
+      chose: Sparser, harder pattern (Hook 2)
+    r148  2026-12-27 20:21:00
+      chose: Long root notes only: no walking, no octaves (Hook 2)
+    r149  2026-12-27 20:21:00
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Hook 2)
+    r150  2026-12-27 20:21:00
+      chose: A second, lower snare under the first for weight (Hook 2)
+    r151  2026-12-27 20:21:00
+      chose: The hopping riff replaced by slow low chords that move by semitone (Hook 2)
+    r152  2026-12-27 20:21:00
+      chose: Doubles the bottom of the brass an octave lower (Hook 2)
+    r153  2026-12-27 20:21:00
+      chose: Same chords, held longer with fewer chops (Breakdown)
+    r154  2026-12-27 20:21:00
+      chose: The same chords doubled in a lower register for thickness (Breakdown)
+    r155  2026-12-27 20:21:00
+      chose: Held under the whole bar, down into cello range (Breakdown)
+    r156  2026-12-27 20:21:00
+      chose: Long root notes only: no walking, no octaves (Breakdown)
+    r157  2026-12-27 20:21:00
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Breakdown)
+    r158  2026-12-27 20:21:00
+      chose: A second, lower snare under the first for weight (Breakdown)
+    r159  2026-12-27 20:21:00
+      chose: The hopping riff replaced by slow low chords that move by semitone (Breakdown)
+    r160  2026-12-27 20:21:00
+      chose: Doubles the bottom of the brass an octave lower (Breakdown)
+    r161  2026-12-27 20:21:00
+      chose: Sparser, harder pattern (Breakdown)
+    r162  2026-12-27 20:21:00
+      chose: Same chords, held longer with fewer chops (Last hook)
+    r163  2026-12-27 20:21:00
+      chose: The same chords doubled in a lower register for thickness (Last hook)
+    r164  2026-12-27 20:21:00
+      chose: Held under the whole bar, down into cello range (Last hook)
+    r165  2026-12-27 20:21:00
+      chose: Sparser, harder pattern (Last hook)
+    r166  2026-12-27 20:21:00
+      chose: Long root notes only: no walking, no octaves (Last hook)
+    r167  2026-12-27 20:21:00
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Last hook)
+    r168  2026-12-27 20:21:00
+      chose: A second, lower snare under the first for weight (Last hook)
+    r169  2026-12-27 20:21:00
+      chose: The hopping riff replaced by slow low chords that move by semitone (Last hook)
+    r170  2026-12-27 20:21:00
+      chose: Doubles the bottom of the brass an octave lower (Last hook)
+    r171  2026-12-27 20:21:00
+      chose: Same chords, held longer with fewer chops (Ending)
+    r172  2026-12-27 20:21:00
+      chose: The same chords doubled in a lower register for thickness (Ending)
+    r173  2026-12-27 20:21:00
+      chose: Held under the whole bar, down into cello range (Ending)
+    r174  2026-12-27 20:21:00
+      chose: Sparser, harder pattern (Ending)
+    r175  2026-12-27 20:21:00
+      chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Ending)
+    r176  2026-12-27 20:21:00
+      chose: A second, lower snare under the first for weight (Ending)
+    r177  2026-12-27 20:21:00
+      chose: Long root notes only: no walking, no octaves (Ending)
+    r178  2026-12-27 20:21:00
+      chose: The hopping riff replaced by slow low chords that move by semitone (Ending)
+    r179  2026-12-27 20:21:00
+      chose: Doubles the bottom of the brass an octave lower (Ending)
+    r180  2026-12-27 20:21:01
+      chose: A low-pass on the sampled parts: muffled intro and breakdown, open hooks

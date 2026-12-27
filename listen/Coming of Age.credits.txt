@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-27 20:23
+taw credits: Coming of Age, as it stood 2026-12-27 20:42
 
-  human-directed, agent-written      682   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1342   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -13,21 +13,23 @@ TRACKS
   2 Violins I [instrument], added by Claude (r2)
     notes: 8 Claude (r19)
     automation, vol: 22 Claude (r27)
-    automation, inst/648162385: 6 Claude (r28)
+    automation, inst/648162385: 40 Claude (r33)
   3 Violins High [instrument], added by Claude (r2)
     notes: 10 Claude (r20)
-    automation, vol: 11 Claude (r27)
-    automation, inst/648162385: 6 Claude (r28)
+    automation, vol: 13 Claude (r31)
+    automation, inst/648162385: 76 Claude (r33)
   4 Violins II [instrument], added by Claude (r2)
     notes: 11 Claude (r21)
     automation, vol: 34 Claude (r27)
+    automation, inst/798419949: 66 Claude (r33)
   5 Violas [instrument], added by Claude (r2)
     notes: 17 Claude (r22)
     automation, vol: 36 Claude (r27)
+    automation, inst/798419949: 68 Claude (r33)
   6 Celli [instrument], added by Claude (r2)
     notes: 38 Claude (r8)
     automation, vol: 36 Claude (r27)
-    automation, inst/648162385: 6 Claude (r28)
+    automation, inst/648162385: 68 Claude (r33)
   7 Basses [instrument], added by Claude (r2)
     notes: 22 Claude (r9)
     automation, vol: 9 Claude (r27)
@@ -38,18 +40,25 @@ TRACKS
   9 Amp Swells [instrument], added by Claude (r3)
     notes: 27 Claude (r13)
     automation, vol: 6 Claude (r27)
+    automation, inst/648162385: 74 Claude (r33)
  10 Amp Air [instrument], added by Claude (r4)
     notes: 14 Claude (r14)
-    automation, vol: 6 Claude (r27)
+    automation, vol: 8 Claude (r32)
+    automation, inst/798419949: 68 Claude (r33)
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
  14 Bouncing Celli [instrument], added by Claude (r23)
     notes: 44 Claude (r25)
     automation, vol: 6 Claude (r27)
+    automation, inst/648162385: 50 Claude (r33)
  15 Bouncing Violas [instrument], added by Claude (r24)
     notes: 124 Claude (r26)
     automation, vol: 6 Claude (r27)
+    automation, inst/648162385: 44 Claude (r33)
+ 16 Drums [instrument], added by Claude (r34)
+    notes: 115 Claude (r35)
+    automation, vol: 5 Claude (r36)
 
 REQUESTS
   What a person asked an agent for, and what the agent says it decided itself.
@@ -99,3 +108,17 @@ REQUESTS
     r29  2026-12-27 20:22:29
       chose: Louder throughout, and lifted a little more under the peak so it stays in front
     r30  2026-12-27 20:22:29
+
+  Claude was asked: That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.
+    r31  2026-12-27 20:41:55
+      chose: About 4 dB lower by the last chord
+    r32  2026-12-27 20:41:55
+      chose: The airy layer held most of the harsh top at the end, so it comes down too
+    r33  2026-12-27 20:41:55
+      chose: A slow filter sweep that never lines up with the other parts, over an arc that opens to the peak and closes by the last chord
+    r34  2026-12-27 20:41:55
+      chose: Low kick and toms only, no snare or cymbals, played like soft mallets at the back of a hall
+    r35  2026-12-27 20:41:55
+      chose: Starts as a heartbeat at 0:29, gathers low toms bar by bar, tumbles into the peak at 0:43 and lands one last hit at 0:57; accents match the bouncing strings, timed to the piano
+    r36  2026-12-27 20:41:55
+      chose: Very soft at first, growing with the build

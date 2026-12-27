@@ -17,7 +17,7 @@
   "countIn": 4,
   "lowLatencyMax": 256,
   "countInWhen": "rec",
-  "mixDb": -1.0,
+  "mixDb": -2.0,
   "mixMute": false,
   "loop": false,
   "loopStart": 0,
@@ -30,7 +30,7 @@
   "videoShown": true,
   "videoFollow": false,
   "creditsFrom": "2026-12-27",
-  "nextTrackId": 16,
+  "nextTrackId": 17,
   "children": [
     {
       "type": "TRACK",
@@ -449,45 +449,283 @@
           "children": [
             {
               "type": "POINT",
-              "beat": 11.0,
+              "beat": 38.0,
+              "val": 0.239999994635582,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.75,
+              "val": 0.287999987602234,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.5,
+              "val": 0.308999985456467,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.25,
+              "val": 0.319000005722046,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.0,
+              "val": 0.337999999523163,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.75,
+              "val": 0.352999985218048,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": 0.333000004291534,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.25,
+              "val": 0.287000000476837,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.26800000667572,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.75,
+              "val": 0.312999993562698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.5,
+              "val": 0.393999993801117,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.25,
+              "val": 0.444000005722046,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.0,
+              "val": 0.430999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.75,
+              "val": 0.382999986410141,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.5,
+              "val": 0.35699999332428,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.25,
+              "val": 0.363000005483627,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.374000012874603,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.75,
+              "val": 0.375999987125397,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.5,
+              "val": 0.391000002622604,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.25,
+              "val": 0.435000002384186,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.0,
+              "val": 0.479999989271164,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.75,
+              "val": 0.476000010967255,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.5,
+              "val": 0.402999997138977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.25,
+              "val": 0.323000013828278,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.0,
+              "val": 0.303000003099442,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.75,
+              "val": 0.337000012397766,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": 0.372000008821487,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.25,
+              "val": 0.365000009536743,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": 0.330000013113022,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.75,
+              "val": 0.298000007867813,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
               "val": 0.280000001192093,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 38.5,
-              "val": 0.310000002384186,
+              "beat": 61.25,
+              "val": 0.254999995231628,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 47.600000000000001,
-              "val": 0.379999995231628,
+              "beat": 62.0,
+              "val": 0.224999994039536,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 54.399999999999999,
-              "val": 0.400000005960464,
+              "beat": 62.75,
+              "val": 0.212999999523163,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 61.0,
-              "val": 0.280000001192093,
+              "beat": 63.5,
+              "val": 0.223000004887581,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 67.0,
-              "val": 0.219999998807907,
+              "beat": 64.25,
+              "val": 0.231000006198883,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.0,
+              "val": 0.221000000834465,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.75,
+              "val": 0.203999996185303,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.5,
+              "val": 0.184000000357628,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.25,
+              "val": 0.172000005841255,
+              "by": "Claude",
+              "req": "r33"
             }
           ]
         },
@@ -660,77 +898,91 @@
               "beat": 11.0,
               "val": -22.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 14.0,
               "val": -17.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 17.399999999999999,
               "val": -23.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 24.399999999999999,
               "val": -20.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 29.300000000000001,
               "val": -18.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 38.5,
               "val": -15.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 43.0,
               "val": -12.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 52.0,
               "val": -10.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 56.700000000000003,
               "val": -11.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             },
             {
               "type": "POINT",
-              "beat": 60.5,
-              "val": -17.0,
+              "beat": 59.399999999999999,
+              "val": -16.5,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": -18.0,
+              "by": "Claude",
+              "req": "r31"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -21.0,
+              "by": "Claude",
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 67.900000000000006,
-              "val": -19.0,
+              "val": -26.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r31"
             }
           ]
         },
@@ -741,44 +993,534 @@
             {
               "type": "POINT",
               "beat": 11.0,
+              "val": 0.291999995708466,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 11.75,
+              "val": 0.308999985456467,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 12.5,
+              "val": 0.310999989509583,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 13.25,
+              "val": 0.287999987602234,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 14.0,
+              "val": 0.25,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 14.75,
+              "val": 0.219999998807907,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 15.5,
+              "val": 0.218999996781349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 16.25,
+              "val": 0.248999997973442,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.291999995708466,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.75,
+              "val": 0.321000009775162,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 18.5,
+              "val": 0.324000000953674,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 19.25,
+              "val": 0.305999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.0,
+              "val": 0.28600001335144,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.75,
+              "val": 0.275000005960464,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 21.5,
+              "val": 0.273000001907349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.25,
+              "val": 0.270000010728836,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.0,
+              "val": 0.261000007390976,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.75,
+              "val": 0.252999991178513,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.5,
               "val": 0.259999990463257,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 38.5,
-              "val": 0.28999999165535,
+              "beat": 25.25,
+              "val": 0.287999987602234,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 47.600000000000001,
-              "val": 0.319999992847443,
+              "beat": 26.0,
+              "val": 0.324000000953674,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 54.399999999999999,
-              "val": 0.340000003576279,
+              "beat": 26.75,
+              "val": 0.347000002861023,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 61.0,
-              "val": 0.259999990463257,
+              "beat": 27.5,
+              "val": 0.33899998664856,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 67.0,
-              "val": 0.200000002980232,
+              "beat": 28.25,
+              "val": 0.303000003099442,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.0,
+              "val": 0.263000011444092,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.75,
+              "val": 0.241999998688698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 30.5,
+              "val": 0.25,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.25,
+              "val": 0.277999997138977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.0,
+              "val": 0.303999990224838,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.75,
+              "val": 0.316000014543533,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.5,
+              "val": 0.31700000166893,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.25,
+              "val": 0.31700000166893,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.0,
+              "val": 0.321999996900558,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.75,
+              "val": 0.324999988079071,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.5,
+              "val": 0.314999997615814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.25,
+              "val": 0.289000004529953,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.0,
+              "val": 0.261000007390976,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.75,
+              "val": 0.25,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.5,
+              "val": 0.270000010728836,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.25,
+              "val": 0.312000006437302,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.0,
+              "val": 0.351000010967255,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.75,
+              "val": 0.365000009536743,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": 0.34799998998642,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.25,
+              "val": 0.31700000166893,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.293000012636185,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.75,
+              "val": 0.289000004529953,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.5,
+              "val": 0.298000007867813,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.25,
+              "val": 0.30799999833107,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.0,
+              "val": 0.312999993562698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.75,
+              "val": 0.319000005722046,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.5,
+              "val": 0.33500000834465,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.25,
+              "val": 0.361999988555908,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.386999994516373,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.75,
+              "val": 0.391999989748001,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.5,
+              "val": 0.368999987840652,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.25,
+              "val": 0.330000013113022,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.0,
+              "val": 0.301999986171722,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.75,
+              "val": 0.303000003099442,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.5,
+              "val": 0.321999996900558,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.25,
+              "val": 0.34400001168251,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.0,
+              "val": 0.354000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.75,
+              "val": 0.340999990701675,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": 0.312999993562698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.25,
+              "val": 0.28600001335144,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": 0.264999985694885,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.75,
+              "val": 0.24600000679493,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": 0.219999998807907,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.25,
+              "val": 0.189999997615814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": 0.167999997735023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.75,
+              "val": 0.158000007271767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.5,
+              "val": 0.155000001192093,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.25,
+              "val": 0.146999999880791,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.0,
+              "val": 0.12899999320507,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.75,
+              "val": 0.119999997317791,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.5,
+              "val": 0.10700000077486,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.25,
+              "val": 0.093999996781349,
+              "by": "Claude",
+              "req": "r33"
             }
           ]
         },
@@ -828,7 +1570,7 @@
       "req": "r2",
       "pluginEdits": 3,
       "pluginPreset": "bowed-strings",
-      "laneParams": "vol",
+      "laneParams": "vol\ninst/798419949",
       "lanes": true,
       "pan": -0.1,
       "children": [
@@ -1216,6 +1958,474 @@
           "pluginState": "plugins/04-taw_Reverb.state",
           "pluginEdits": 2,
           "pluginPreset": "chamber"
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/798419949",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 19.0,
+              "val": 0.606000006198883,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 19.75,
+              "val": 0.579999983310699,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.5,
+              "val": 0.566999971866608,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 21.25,
+              "val": 0.591000020503998,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.0,
+              "val": 0.648999989032745,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.75,
+              "val": 0.703000009059906,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.5,
+              "val": 0.716000020503998,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.25,
+              "val": 0.680000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.0,
+              "val": 0.625,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.75,
+              "val": 0.592999994754791,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.5,
+              "val": 0.600000023841858,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 27.25,
+              "val": 0.629999995231628,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.0,
+              "val": 0.656000018119812,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.75,
+              "val": 0.667999982833862,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.5,
+              "val": 0.676999986171722,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 30.25,
+              "val": 0.695999979972839,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.0,
+              "val": 0.717000007629395,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.75,
+              "val": 0.717000007629395,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.5,
+              "val": 0.683000028133392,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.25,
+              "val": 0.632000029087067,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.0,
+              "val": 0.605000019073486,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.75,
+              "val": 0.626999974250793,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.5,
+              "val": 0.686999976634979,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.25,
+              "val": 0.744000017642975,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.0,
+              "val": 0.762000024318695,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.75,
+              "val": 0.740000009536743,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.707000017166138,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.25,
+              "val": 0.689000010490417,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.0,
+              "val": 0.689999997615814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.75,
+              "val": 0.693000018596649,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.5,
+              "val": 0.688000023365021,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.25,
+              "val": 0.686999976634979,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": 0.709999978542328,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.75,
+              "val": 0.758000016212463,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.5,
+              "val": 0.804000020027161,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.25,
+              "val": 0.811999976634979,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.0,
+              "val": 0.772000014781952,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.75,
+              "val": 0.71399998664856,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.5,
+              "val": 0.680999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.25,
+              "val": 0.697000026702881,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.0,
+              "val": 0.744000017642975,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.75,
+              "val": 0.787000000476837,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.5,
+              "val": 0.804000020027161,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.25,
+              "val": 0.802999973297119,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.0,
+              "val": 0.801999986171722,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.75,
+              "val": 0.808000028133392,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.5,
+              "val": 0.805999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.25,
+              "val": 0.77700001001358,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.0,
+              "val": 0.72299998998642,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.75,
+              "val": 0.688000023365021,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.5,
+              "val": 0.697000026702881,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.25,
+              "val": 0.74099999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.0,
+              "val": 0.779999971389771,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.75,
+              "val": 0.777999997138977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.5,
+              "val": 0.725000023841858,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.25,
+              "val": 0.663999974727631,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.629000008106232,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.75,
+              "val": 0.620000004768372,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.5,
+              "val": 0.616999983787537,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.25,
+              "val": 0.609000027179718,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.0,
+              "val": 0.597000002861023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.75,
+              "val": 0.584999978542328,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.5,
+              "val": 0.574000000953674,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.25,
+              "val": 0.564000010490417,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.547999978065491,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.75,
+              "val": 0.541999995708466,
+              "by": "Claude",
+              "req": "r33"
+            }
+          ]
         }
       ]
     },
@@ -1237,7 +2447,7 @@
       "req": "r2",
       "pluginEdits": 3,
       "pluginPreset": "bowed-strings",
-      "laneParams": "vol",
+      "laneParams": "vol\ninst/798419949",
       "lanes": true,
       "children": [
         {
@@ -1692,6 +2902,488 @@
           "pluginState": "plugins/05-taw_Reverb.state",
           "pluginEdits": 2,
           "pluginPreset": "chamber"
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/798419949",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.638000011444092,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.75,
+              "val": 0.64300000667572,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 18.5,
+              "val": 0.637000024318695,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 19.25,
+              "val": 0.626999974250793,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.0,
+              "val": 0.621999979019165,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.75,
+              "val": 0.620999991893768,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 21.5,
+              "val": 0.620000004768372,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.25,
+              "val": 0.614000022411346,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.0,
+              "val": 0.600000023841858,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.75,
+              "val": 0.583000004291534,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.5,
+              "val": 0.573000013828278,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.25,
+              "val": 0.579999983310699,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.0,
+              "val": 0.606000006198883,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.75,
+              "val": 0.644999980926514,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 27.5,
+              "val": 0.684000015258789,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.25,
+              "val": 0.705999970436096,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.0,
+              "val": 0.703999996185303,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.75,
+              "val": 0.680000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 30.5,
+              "val": 0.644999980926514,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.25,
+              "val": 0.615000009536743,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.0,
+              "val": 0.601000010967255,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.75,
+              "val": 0.605000019073486,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.5,
+              "val": 0.623000025749207,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.25,
+              "val": 0.64300000667572,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.0,
+              "val": 0.657999992370605,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.75,
+              "val": 0.666000008583069,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.5,
+              "val": 0.671999990940094,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.25,
+              "val": 0.680000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.0,
+              "val": 0.694000005722046,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.75,
+              "val": 0.712000012397766,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.5,
+              "val": 0.722000002861023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.25,
+              "val": 0.717999994754791,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.0,
+              "val": 0.697000026702881,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.75,
+              "val": 0.666999995708466,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": 0.639999985694885,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.25,
+              "val": 0.629999995231628,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.646000027656555,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.75,
+              "val": 0.680999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.5,
+              "val": 0.725000023841858,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.25,
+              "val": 0.762000024318695,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.0,
+              "val": 0.778999984264374,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.75,
+              "val": 0.774999976158142,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.5,
+              "val": 0.758000016212463,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.25,
+              "val": 0.739000022411346,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.726999998092651,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.75,
+              "val": 0.725000023841858,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.5,
+              "val": 0.727999985218048,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.25,
+              "val": 0.731000006198883,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.0,
+              "val": 0.730000019073486,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.75,
+              "val": 0.726999998092651,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.5,
+              "val": 0.717999994754791,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.25,
+              "val": 0.716000020503998,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.0,
+              "val": 0.727999985218048,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.75,
+              "val": 0.745999991893768,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": 0.75900000333786,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.25,
+              "val": 0.753000020980835,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": 0.72299998998642,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.75,
+              "val": 0.674000024795532,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": 0.628000020980835,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.25,
+              "val": 0.59799998998642,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": 0.587000012397766,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.75,
+              "val": 0.587999999523163,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.5,
+              "val": 0.589999973773956,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.25,
+              "val": 0.587000012397766,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.0,
+              "val": 0.577000021934509,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.75,
+              "val": 0.564999997615814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.5,
+              "val": 0.551999986171722,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.25,
+              "val": 0.542999982833862,
+              "by": "Claude",
+              "req": "r33"
+            }
+          ]
         }
       ]
     },
@@ -2338,45 +4030,479 @@
           "children": [
             {
               "type": "POINT",
-              "beat": 11.0,
-              "val": 0.259999990463257,
+              "beat": 17.0,
+              "val": 0.250999987125397,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 38.5,
-              "val": 0.28999999165535,
+              "beat": 17.75,
+              "val": 0.282000005245209,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 47.600000000000001,
-              "val": 0.360000014305115,
+              "beat": 18.5,
+              "val": 0.296999990940094,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 54.399999999999999,
+              "beat": 19.25,
+              "val": 0.298000007867813,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.0,
+              "val": 0.293000012636185,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.75,
+              "val": 0.291000008583069,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 21.5,
+              "val": 0.293000012636185,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.25,
+              "val": 0.293999999761581,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.0,
+              "val": 0.284000009298325,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.75,
+              "val": 0.263999998569489,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.5,
+              "val": 0.239999994635582,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.25,
+              "val": 0.229000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.0,
+              "val": 0.24099999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.75,
+              "val": 0.27700001001358,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 27.5,
+              "val": 0.321999996900558,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.25,
+              "val": 0.358000010251999,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.0,
+              "val": 0.368000000715256,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.75,
+              "val": 0.349999994039536,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 30.5,
+              "val": 0.316000014543533,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.25,
+              "val": 0.284000009298325,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.0,
+              "val": 0.26800000667572,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.75,
+              "val": 0.272000014781952,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.5,
+              "val": 0.287000000476837,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.25,
+              "val": 0.303000003099442,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.0,
+              "val": 0.312000006437302,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.75,
+              "val": 0.317999988794327,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.5,
+              "val": 0.326999992132187,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.25,
+              "val": 0.344999998807907,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.0,
+              "val": 0.368000000715256,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.75,
+              "val": 0.382999986410141,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.5,
               "val": 0.379999995231628,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 61.0,
-              "val": 0.259999990463257,
+              "beat": 40.25,
+              "val": 0.354000002145767,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
             },
             {
               "type": "POINT",
-              "beat": 67.0,
-              "val": 0.200000002980232,
+              "beat": 41.0,
+              "val": 0.316000014543533,
               "by": "Claude",
-              "req": "r28"
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.75,
+              "val": 0.284000009298325,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": 0.275000005960464,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.25,
+              "val": 0.296000003814697,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.337000012397766,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.75,
+              "val": 0.379000008106232,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.5,
+              "val": 0.404000014066696,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.25,
+              "val": 0.407000005245209,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.0,
+              "val": 0.39300000667572,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.75,
+              "val": 0.374000012874603,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.5,
+              "val": 0.363000005483627,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.25,
+              "val": 0.360000014305115,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.358999997377396,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.75,
+              "val": 0.352999985218048,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.5,
+              "val": 0.342000007629395,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.25,
+              "val": 0.333000004291534,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.0,
+              "val": 0.33899998664856,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.75,
+              "val": 0.363999992609024,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.5,
+              "val": 0.391999989748001,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.25,
+              "val": 0.412000000476837,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.0,
+              "val": 0.412000000476837,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.75,
+              "val": 0.381999999284744,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": 0.331000000238419,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.25,
+              "val": 0.273999989032745,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": 0.23199999332428,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.75,
+              "val": 0.222000002861023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": 0.229000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.25,
+              "val": 0.238999992609024,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": 0.244000002741814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.75,
+              "val": 0.238000005483627,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.5,
+              "val": 0.228000000119209,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.25,
+              "val": 0.216999992728233,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.0,
+              "val": 0.207000002264977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.75,
+              "val": 0.199000000953674,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.5,
+              "val": 0.189999997615814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.25,
+              "val": 0.181999996304512,
+              "by": "Claude",
+              "req": "r33"
             }
           ]
         },
@@ -4265,7 +6391,7 @@
       "by": "Claude",
       "req": "r3",
       "pluginEdits": 2,
-      "laneParams": "vol",
+      "laneParams": "vol\ninst/648162385",
       "lanes": true,
       "children": [
         {
@@ -4580,6 +6706,530 @@
               "req": "r27"
             }
           ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 13.0,
+              "val": 0.372999995946884,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 13.75,
+              "val": 0.316000014543533,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 14.5,
+              "val": 0.25,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 15.25,
+              "val": 0.24099999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 16.0,
+              "val": 0.25900000333786,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 16.75,
+              "val": 0.261999994516373,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.5,
+              "val": 0.282999992370605,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 18.25,
+              "val": 0.34400001168251,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 19.0,
+              "val": 0.377999991178513,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 19.75,
+              "val": 0.319000005722046,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.5,
+              "val": 0.223000004887581,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 21.25,
+              "val": 0.209000006318092,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.0,
+              "val": 0.287999987602234,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.75,
+              "val": 0.358000010251999,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.5,
+              "val": 0.356000006198883,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.25,
+              "val": 0.326999992132187,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.0,
+              "val": 0.317999988794327,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.75,
+              "val": 0.300000011920929,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.5,
+              "val": 0.254999995231628,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 27.25,
+              "val": 0.24600000679493,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.0,
+              "val": 0.319999992847443,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.75,
+              "val": 0.407000005245209,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.5,
+              "val": 0.400000005960464,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 30.25,
+              "val": 0.310000002384186,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.0,
+              "val": 0.250999987125397,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.75,
+              "val": 0.275000005960464,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.5,
+              "val": 0.321000009775162,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.25,
+              "val": 0.33899998664856,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.0,
+              "val": 0.354000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.75,
+              "val": 0.386999994516373,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.5,
+              "val": 0.382999986410141,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.25,
+              "val": 0.30799999833107,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.0,
+              "val": 0.241999998688698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.75,
+              "val": 0.27700001001358,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.379999995231628,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.25,
+              "val": 0.430999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.0,
+              "val": 0.391999989748001,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.75,
+              "val": 0.340000003576279,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.5,
+              "val": 0.331000000238419,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.25,
+              "val": 0.331000000238419,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": 0.319000005722046,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.75,
+              "val": 0.342000007629395,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.5,
+              "val": 0.419999986886978,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.25,
+              "val": 0.469999998807907,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.0,
+              "val": 0.418999999761581,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.75,
+              "val": 0.321999996900558,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.5,
+              "val": 0.29899999499321,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.25,
+              "val": 0.36599999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.0,
+              "val": 0.430000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.75,
+              "val": 0.437999993562698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.5,
+              "val": 0.430999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.25,
+              "val": 0.437000006437302,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.0,
+              "val": 0.41499999165535,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.75,
+              "val": 0.354000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.5,
+              "val": 0.333999991416931,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.25,
+              "val": 0.402999997138977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.0,
+              "val": 0.481000006198883,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.75,
+              "val": 0.469999998807907,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.5,
+              "val": 0.374000012874603,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.25,
+              "val": 0.300000011920929,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.0,
+              "val": 0.294999986886978,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.75,
+              "val": 0.305000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.5,
+              "val": 0.29899999499321,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.25,
+              "val": 0.305999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.32600000500679,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.75,
+              "val": 0.305999994277954,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.5,
+              "val": 0.243000000715256,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.25,
+              "val": 0.197999998927116,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.0,
+              "val": 0.199000000953674,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.75,
+              "val": 0.209000006318092,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.5,
+              "val": 0.20100000500679,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.25,
+              "val": 0.181999996304512,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.160999998450279,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.75,
+              "val": 0.158999994397163,
+              "by": "Claude",
+              "req": "r33"
+            }
+          ]
         }
       ]
     },
@@ -4601,7 +7251,7 @@
       "req": "r4",
       "pluginEdits": 3,
       "pluginPreset": "harmonic-haze",
-      "laneParams": "vol",
+      "laneParams": "vol\ninst/798419949",
       "lanes": true,
       "children": [
         {
@@ -4755,42 +7405,538 @@
               "beat": 17.0,
               "val": -19.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 24.399999999999999,
               "val": -15.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 43.0,
               "val": -11.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 56.700000000000003,
               "val": -11.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r32"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -14.5,
+              "by": "Claude",
+              "req": "r32"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.0,
+              "val": -15.5,
+              "by": "Claude",
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 64.900000000000006,
-              "val": -17.0,
+              "val": -18.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 68.0,
-              "val": -22.0,
+              "val": -24.0,
               "by": "Claude",
-              "req": "r27"
+              "req": "r32"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/798419949",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.630999982357025,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.75,
+              "val": 0.623000025749207,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 18.5,
+              "val": 0.674000024795532,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 19.25,
+              "val": 0.75,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.0,
+              "val": 0.792999982833862,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.75,
+              "val": 0.774999976158142,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 21.5,
+              "val": 0.721000015735626,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 22.25,
+              "val": 0.680000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.0,
+              "val": 0.675000011920929,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 23.75,
+              "val": 0.689999997615814,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.5,
+              "val": 0.699000000953674,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 25.25,
+              "val": 0.702000021934509,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.0,
+              "val": 0.722000002861023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 26.75,
+              "val": 0.764999985694885,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 27.5,
+              "val": 0.801999986171722,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 28.25,
+              "val": 0.792999982833862,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.0,
+              "val": 0.734000027179718,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.75,
+              "val": 0.667999982833862,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 30.5,
+              "val": 0.651000022888184,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.25,
+              "val": 0.694999992847443,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.0,
+              "val": 0.762000024318695,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.75,
+              "val": 0.799000024795532,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.5,
+              "val": 0.795000016689301,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.25,
+              "val": 0.773000001907349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.0,
+              "val": 0.760999977588654,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.75,
+              "val": 0.757000029087067,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.5,
+              "val": 0.74099999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.25,
+              "val": 0.709999978542328,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.0,
+              "val": 0.694999992847443,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.75,
+              "val": 0.726999998092651,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.5,
+              "val": 0.797999978065491,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.25,
+              "val": 0.855000019073486,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.0,
+              "val": 0.853999972343445,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.75,
+              "val": 0.797999978065491,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": 0.736999988555908,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.25,
+              "val": 0.718999981880188,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.745999991893768,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.75,
+              "val": 0.783999979496002,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.5,
+              "val": 0.805000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.25,
+              "val": 0.814000010490417,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.0,
+              "val": 0.832000017166138,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.75,
+              "val": 0.85699999332428,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.5,
+              "val": 0.861999988555908,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.25,
+              "val": 0.824999988079071,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.765999972820282,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.75,
+              "val": 0.736000001430511,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.5,
+              "val": 0.76800000667572,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.25,
+              "val": 0.842999994754791,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.0,
+              "val": 0.902999997138977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.75,
+              "val": 0.910000026226044,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.5,
+              "val": 0.859000027179718,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.25,
+              "val": 0.800000011920929,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.0,
+              "val": 0.767000019550323,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.75,
+              "val": 0.749000012874603,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": 0.725000023841858,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.25,
+              "val": 0.698000013828278,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": 0.690999984741211,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.75,
+              "val": 0.722000002861023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": 0.746999979019165,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.25,
+              "val": 0.734000027179718,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": 0.684000015258789,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.75,
+              "val": 0.632000029087067,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.5,
+              "val": 0.609000027179718,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.25,
+              "val": 0.609000027179718,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.0,
+              "val": 0.60699999332428,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.75,
+              "val": 0.596000015735626,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.5,
+              "val": 0.579999983310699,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.25,
+              "val": 0.560999989509583,
+              "by": "Claude",
+              "req": "r33"
             }
           ]
         }
@@ -4897,7 +8043,7 @@
       "req": "r23",
       "pluginEdits": 1,
       "pan": 0.15,
-      "laneParams": "vol",
+      "laneParams": "vol\ninst/648162385",
       "lanes": true,
       "children": [
         {
@@ -5391,6 +8537,362 @@
               "req": "r27"
             }
           ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 31.0,
+              "val": 0.241999998688698,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 31.75,
+              "val": 0.259999990463257,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 32.5,
+              "val": 0.284999996423721,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.25,
+              "val": 0.272000014781952,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.0,
+              "val": 0.228000000119209,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.75,
+              "val": 0.228000000119209,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.5,
+              "val": 0.28600001335144,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.25,
+              "val": 0.324000000953674,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.0,
+              "val": 0.308999985456467,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.75,
+              "val": 0.28999999165535,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.291000008583069,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.25,
+              "val": 0.289000004529953,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.0,
+              "val": 0.291000008583069,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.75,
+              "val": 0.331999987363815,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.5,
+              "val": 0.375,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.25,
+              "val": 0.35699999332428,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": 0.307000011205673,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.75,
+              "val": 0.305000007152557,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.5,
+              "val": 0.347000002861023,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.25,
+              "val": 0.370999991893768,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.0,
+              "val": 0.372000008821487,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.75,
+              "val": 0.377999991178513,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.5,
+              "val": 0.372999995946884,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.25,
+              "val": 0.33899998664856,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.0,
+              "val": 0.331000000238419,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.75,
+              "val": 0.381999999284744,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.5,
+              "val": 0.428000003099442,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.25,
+              "val": 0.409999996423721,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.0,
+              "val": 0.370999991893768,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.75,
+              "val": 0.368999987840652,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.5,
+              "val": 0.384999990463257,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.25,
+              "val": 0.382999986410141,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.0,
+              "val": 0.377000004053116,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.75,
+              "val": 0.381999999284744,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.5,
+              "val": 0.34400001168251,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.25,
+              "val": 0.264999985694885,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.0,
+              "val": 0.224999994039536,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.75,
+              "val": 0.24600000679493,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.5,
+              "val": 0.270000010728836,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.25,
+              "val": 0.256999999284744,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.243000000715256,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.75,
+              "val": 0.238999992609024,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.5,
+              "val": 0.229000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.25,
+              "val": 0.226999998092651,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.0,
+              "val": 0.239999994635582,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.75,
+              "val": 0.247999995946884,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.5,
+              "val": 0.245000004768372,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.25,
+              "val": 0.237000003457069,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.233999997377396,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.75,
+              "val": 0.238999992609024,
+              "by": "Claude",
+              "req": "r33"
+            }
+          ]
         }
       ]
     },
@@ -5412,7 +8914,7 @@
       "req": "r24",
       "pluginEdits": 1,
       "pan": 0.08,
-      "laneParams": "vol",
+      "laneParams": "vol\ninst/648162385",
       "lanes": true,
       "children": [
         {
@@ -6626,6 +10128,1452 @@
               "req": "r27"
             }
           ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 35.0,
+              "val": 0.218999996781349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 35.75,
+              "val": 0.24099999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 36.5,
+              "val": 0.254999995231628,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 37.25,
+              "val": 0.273000001907349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.0,
+              "val": 0.303000003099442,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.75,
+              "val": 0.323000013828278,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 39.5,
+              "val": 0.310000002384186,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 40.25,
+              "val": 0.275999993085861,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.0,
+              "val": 0.264999985694885,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 41.75,
+              "val": 0.29899999499321,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": 0.351000010967255,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.25,
+              "val": 0.379000008106232,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.368999987840652,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 44.75,
+              "val": 0.352999985218048,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.5,
+              "val": 0.349000006914139,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.25,
+              "val": 0.34799998998642,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.0,
+              "val": 0.340000003576279,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.75,
+              "val": 0.335999995470047,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.5,
+              "val": 0.360000014305115,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.25,
+              "val": 0.402999997138977,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.426999986171722,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.75,
+              "val": 0.407000005245209,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 51.5,
+              "val": 0.36599999666214,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.25,
+              "val": 0.34799998998642,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.0,
+              "val": 0.368000000715256,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 53.75,
+              "val": 0.400000005960464,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.5,
+              "val": 0.398000001907349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.25,
+              "val": 0.374000012874603,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.0,
+              "val": 0.354000002145767,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.75,
+              "val": 0.33500000834465,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": 0.293999999761581,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.25,
+              "val": 0.236000001430511,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": 0.193000003695488,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.75,
+              "val": 0.218999996781349,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": 0.257999986410141,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.25,
+              "val": 0.272000014781952,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": 0.256000012159348,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.75,
+              "val": 0.237000003457069,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.5,
+              "val": 0.23199999332428,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.25,
+              "val": 0.236000001430511,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.0,
+              "val": 0.238000005483627,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 65.75,
+              "val": 0.238000005483627,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 66.5,
+              "val": 0.239999994635582,
+              "by": "Claude",
+              "req": "r33"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.25,
+              "val": 0.244000002741814,
+              "by": "Claude",
+              "req": "r33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Drums",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t16",
+      "plugin": "VST3-taw Drums-a51bbdb4-daaccabb",
+      "pluginName": "taw Drums",
+      "pluginState": "plugins/16-taw_Drums.state",
+      "by": "Claude",
+      "req": "r34",
+      "pluginEdits": 2,
+      "pluginPreset": "deep-kit",
+      "laneParams": "vol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 29.0,
+          "offset": 0.0,
+          "len": 29.0,
+          "by": "Claude",
+          "req": "r35",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.302,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.692,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.574,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.942,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.831,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.657,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.209,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.090999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.385,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 43,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.955,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.253,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 48,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.555,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.99,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 37,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.143000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 42,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.44,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.743,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.877000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 37,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.032999999999999,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 45,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.298,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.577999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 43,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.728999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 30,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.858000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.281000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 35,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.41,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 43,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.683999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 61,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.967000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.114000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 31,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.259,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 38,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.521000000000001,
+              "len": 0.25,
+              "pitch": 48,
+              "vel": 52,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.526,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.667999999999999,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 57,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.801,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.801,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.944000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.954000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 39,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.085000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.090999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.525,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 41,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.654999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.958,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.223000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.363,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 36,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.512,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.787000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.07,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.207000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 42,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.347000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 85,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.356000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.748000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 38,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.885000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 52,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.141999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.459,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.599,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 40,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.742000000000001,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.053000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.053999999999998,
+              "len": 0.25,
+              "pitch": 48,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.202000000000002,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 61,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.343,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 64,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.344000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 48,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.492000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 41,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.494,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.646000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 91,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.655000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.088000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 40,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.234000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.539000000000001,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.806000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.952999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 45,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.082999999999998,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.369,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.655000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 57,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.795000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 41,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.948,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 97,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.949000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.364999999999998,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 48,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.492999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.774999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.039999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 61,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.184000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 47,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.309000000000001,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.594999999999999,
+              "len": 0.25,
+              "pitch": 48,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.594999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 85,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.725999999999999,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.864000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.870000000000001,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.998999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 48,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.0,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.141999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.146999999999998,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.562999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 51,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.704000000000001,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.984999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 83,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.260999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.396999999999998,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.533000000000001,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.806999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 85,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.077000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.224,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 52,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.350999999999999,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.355,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.771999999999998,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 48,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.917000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.199000000000002,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 83,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.510999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.661999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 47,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.823,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.126999999999999,
+              "len": 0.25,
+              "pitch": 48,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.131,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 89,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.288,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.440999999999999,
+              "len": 0.25,
+              "pitch": 45,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.449999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 57,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.602,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.606000000000002,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 52,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.760999999999999,
+              "len": 0.25,
+              "pitch": 41,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r35"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.762,
+              "len": 0.25,
+              "pitch": 36,
+              "vel": 91,
+              "by": "Claude",
+              "req": "r35"
+            }
+          ]
+        },
+        {
+          "type": "INSERT",
+          "slot": "a",
+          "plugin": "VST3-taw EQ-6133d107-daaccbba",
+          "pluginName": "taw EQ",
+          "pluginState": "plugins/16-taw_EQ.state",
+          "pluginEdits": 1
+        },
+        {
+          "type": "INSERT",
+          "slot": "b",
+          "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
+          "pluginName": "taw Reverb",
+          "pluginState": "plugins/16-taw_Reverb.state",
+          "pluginEdits": 2,
+          "pluginPreset": "chamber"
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -5.0,
+          "to": 1
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 29.199999999999999,
+              "val": -9.0,
+              "by": "Claude",
+              "req": "r36"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.950000000000003,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r36"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.549999999999997,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r36"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.090000000000003,
+              "val": -2.0,
+              "by": "Claude",
+              "req": "r36"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.700000000000003,
+              "val": -1.0,
+              "by": "Claude",
+              "req": "r36"
+            }
+          ]
         }
       ]
     },
@@ -6905,6 +11853,54 @@
       "by": "Claude",
       "at": "2026-12-27 20:22:29",
       "said": "That's a good first pass! I think we are following piano too closely as it gets bigger. Also the arps need to be way quieter and we need to keep the piano louder in the mix. Also the first high synth that comes still sound still off pitch from the piano, maybe we need to have a detuner modulation with an lfo. It's not supposed to be pretty in pitch, but not too far out because that'll sound bad. We also, when we're following the piano, just stick with the bass notes. And let's also add some moving, bouncing strings as the energy increases to help with that build. It doesn't have to be percussion, but it can be. And we just need everything to sound softer and more organic. Right now they still sound really cheesy synth. So we can use reverb, delay. We just want to really blend and turn this into an atmosphere that sounds like it's coming from an orchestra."
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r31",
+      "by": "Claude",
+      "at": "2026-12-27 20:41:55",
+      "said": "That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.",
+      "chose": "About 4 dB lower by the last chord"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r32",
+      "by": "Claude",
+      "at": "2026-12-27 20:41:55",
+      "said": "That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.",
+      "chose": "The airy layer held most of the harsh top at the end, so it comes down too"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r33",
+      "by": "Claude",
+      "at": "2026-12-27 20:41:55",
+      "said": "That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.",
+      "chose": "A slow filter sweep that never lines up with the other parts, over an arc that opens to the peak and closes by the last chord"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r34",
+      "by": "Claude",
+      "at": "2026-12-27 20:41:55",
+      "said": "That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.",
+      "chose": "Low kick and toms only, no snare or cymbals, played like soft mallets at the back of a hall"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r35",
+      "by": "Claude",
+      "at": "2026-12-27 20:41:55",
+      "said": "That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.",
+      "chose": "Starts as a heartbeat at 0:29, gathers low toms bar by bar, tumbles into the peak at 0:43 and lands one last hit at 0:57; accents match the bouncing strings, timed to the piano"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r36",
+      "by": "Claude",
+      "at": "2026-12-27 20:41:55",
+      "said": "That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.",
+      "chose": "Very soft at first, growing with the build"
     }
   ]
 }

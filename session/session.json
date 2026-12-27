@@ -1,9 +1,9 @@
 {
   "type": "SESSION",
-  "name": "session",
+  "name": "Coming of Age",
   "sampleRate": 44100.0,
   "version": 4,
-  "bpm": 120.0,
+  "bpm": 60.0,
   "timeSigNum": 4,
   "timeSigDen": 4,
   "grid": true,
@@ -17,17 +17,5317 @@
   "countIn": 4,
   "lowLatencyMax": 256,
   "countInWhen": "rec",
-  "mixDb": 0.0,
+  "mixDb": -1.5,
   "mixMute": false,
   "loop": false,
   "loopStart": 0,
   "loopEnd": 0,
-  "bounceFormat": "wav",
-  "bounceFolder": "bounces",
+  "bounceFormat": "mp3",
+  "bounceFolder": "../listen/",
   "bounceReveal": true,
   "videoStart": 0,
   "videoOffset": 0,
   "videoShown": true,
   "videoFollow": false,
-  "creditsFrom": "2026-12-27"
+  "creditsFrom": "2026-12-27",
+  "nextTrackId": 14,
+  "children": [
+    {
+      "type": "TRACK",
+      "kind": "audio",
+      "name": "Piano (the person's own recording)",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t1",
+      "by": "Claude",
+      "req": "r1",
+      "laneParams": "send a\nvol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "CLIP",
+          "file": "audio/imp-Piano.wav",
+          "start": 0,
+          "offset": 0,
+          "length": 3026907,
+          "by": "Claude",
+          "req": "r1"
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -60.0,
+          "to": 1
+        },
+        {
+          "type": "AUTO",
+          "param": "send a",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 0.0,
+              "val": -60.0,
+              "by": "Claude",
+              "req": "r16"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": -60.0,
+              "by": "Claude",
+              "req": "r16"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.399999999999999,
+              "val": -22.0,
+              "by": "Claude",
+              "req": "r16"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -9.0,
+              "by": "Claude",
+              "req": "r16"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r16"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -3.0,
+              "by": "Claude",
+              "req": "r16"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 0.0,
+              "val": -1.0,
+              "by": "Claude",
+              "req": "r17"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.5,
+              "val": -1.0,
+              "by": "Claude",
+              "req": "r17"
+            },
+            {
+              "type": "POINT",
+              "beat": 68.549999999999997,
+              "val": -41.0,
+              "by": "Claude",
+              "req": "r17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Violins I",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t2",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/02-taw_Additive.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 1,
+      "laneParams": "vol\ninst/648162385",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 29.0,
+          "offset": 0.0,
+          "len": 35.0,
+          "by": "Claude",
+          "req": "r10",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.825,
+              "len": 0.4,
+              "pitch": 64,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 1.175,
+              "len": 0.33,
+              "pitch": 66,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 1.455,
+              "len": 0.93,
+              "pitch": 68,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.335,
+              "len": 0.97,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.255,
+              "len": 0.33,
+              "pitch": 64,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.535,
+              "len": 0.31,
+              "pitch": 66,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.795,
+              "len": 0.31,
+              "pitch": 68,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.055,
+              "len": 0.33,
+              "pitch": 64,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.335,
+              "len": 0.36,
+              "pitch": 66,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.645,
+              "len": 0.31,
+              "pitch": 64,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.905,
+              "len": 0.65,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.505,
+              "len": 0.87,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.325,
+              "len": 0.38,
+              "pitch": 69,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.655,
+              "len": 0.33,
+              "pitch": 68,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.935,
+              "len": 0.87,
+              "pitch": 66,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.755,
+              "len": 0.66,
+              "pitch": 66,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.365,
+              "len": 0.31,
+              "pitch": 64,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.625,
+              "len": 0.34,
+              "pitch": 68,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.914999999999999,
+              "len": 0.35,
+              "pitch": 66,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.215,
+              "len": 1.82,
+              "pitch": 64,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.984999999999999,
+              "len": 0.56,
+              "pitch": 69,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.494999999999999,
+              "len": 0.37,
+              "pitch": 64,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.815,
+              "len": 0.66,
+              "pitch": 66,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.425000000000001,
+              "len": 0.27,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.645,
+              "len": 0.36,
+              "pitch": 68,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.955,
+              "len": 0.6,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.505000000000001,
+              "len": 0.33,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.785,
+              "len": 1.25,
+              "pitch": 66,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.045,
+              "len": 0.91,
+              "pitch": 66,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.045,
+              "len": 0.91,
+              "pitch": 78,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.904999999999999,
+              "len": 0.6,
+              "pitch": 64,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.904999999999999,
+              "len": 0.6,
+              "pitch": 76,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.455,
+              "len": 0.32,
+              "pitch": 66,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.455,
+              "len": 0.32,
+              "pitch": 78,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.725,
+              "len": 0.33,
+              "pitch": 64,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.725,
+              "len": 0.33,
+              "pitch": 76,
+              "vel": 98,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.004999999999999,
+              "len": 0.91,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.004999999999999,
+              "len": 0.91,
+              "pitch": 80,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.864999999999998,
+              "len": 0.29,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.864999999999998,
+              "len": 0.29,
+              "pitch": 76,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.105,
+              "len": 0.32,
+              "pitch": 68,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.105,
+              "len": 0.32,
+              "pitch": 80,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.375,
+              "len": 0.39,
+              "pitch": 69,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.375,
+              "len": 0.39,
+              "pitch": 81,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.715,
+              "len": 0.69,
+              "pitch": 64,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.715,
+              "len": 0.69,
+              "pitch": 76,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.355,
+              "len": 0.63,
+              "pitch": 68,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.355,
+              "len": 0.63,
+              "pitch": 80,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.934999999999999,
+              "len": 0.6,
+              "pitch": 64,
+              "vel": 68,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.934999999999999,
+              "len": 0.6,
+              "pitch": 76,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.484999999999999,
+              "len": 0.47,
+              "pitch": 66,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.484999999999999,
+              "len": 0.47,
+              "pitch": 78,
+              "vel": 95,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.905000000000001,
+              "len": 0.23,
+              "pitch": 64,
+              "vel": 68,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.905000000000001,
+              "len": 0.23,
+              "pitch": 76,
+              "vel": 97,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.085000000000001,
+              "len": 0.87,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.085000000000001,
+              "len": 0.87,
+              "pitch": 80,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.905000000000001,
+              "len": 0.87,
+              "pitch": 68,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.905000000000001,
+              "len": 0.87,
+              "pitch": 80,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.725000000000001,
+              "len": 0.58,
+              "pitch": 69,
+              "vel": 66,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.725000000000001,
+              "len": 0.58,
+              "pitch": 81,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.254999999999999,
+              "len": 0.35,
+              "pitch": 64,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.254999999999999,
+              "len": 0.35,
+              "pitch": 76,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.555,
+              "len": 0.32,
+              "pitch": 68,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.555,
+              "len": 0.32,
+              "pitch": 80,
+              "vel": 95,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.824999999999999,
+              "len": 0.88,
+              "pitch": 64,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.824999999999999,
+              "len": 0.88,
+              "pitch": 76,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.655000000000001,
+              "len": 0.31,
+              "pitch": 64,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.655000000000001,
+              "len": 0.31,
+              "pitch": 76,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.914999999999999,
+              "len": 0.6,
+              "pitch": 70,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.914999999999999,
+              "len": 0.6,
+              "pitch": 82,
+              "vel": 98,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.465,
+              "len": 0.34,
+              "pitch": 69,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.465,
+              "len": 0.34,
+              "pitch": 81,
+              "vel": 97,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.754999999999999,
+              "len": 0.32,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.754999999999999,
+              "len": 0.32,
+              "pitch": 80,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.024999999999999,
+              "len": 0.62,
+              "pitch": 66,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.024999999999999,
+              "len": 0.62,
+              "pitch": 78,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.594999999999999,
+              "len": 0.61,
+              "pitch": 64,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.594999999999999,
+              "len": 0.61,
+              "pitch": 76,
+              "vel": 97,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.155000000000001,
+              "len": 0.68,
+              "pitch": 69,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.155000000000001,
+              "len": 0.68,
+              "pitch": 81,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.785,
+              "len": 0.22,
+              "pitch": 64,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.785,
+              "len": 0.22,
+              "pitch": 76,
+              "vel": 95,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.954999999999998,
+              "len": 0.22,
+              "pitch": 68,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.954999999999998,
+              "len": 0.22,
+              "pitch": 80,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.125,
+              "len": 0.29,
+              "pitch": 66,
+              "vel": 66,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.125,
+              "len": 0.29,
+              "pitch": 78,
+              "vel": 95,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.364999999999998,
+              "len": 1.25,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.364999999999998,
+              "len": 1.25,
+              "pitch": 76,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.664999999999999,
+              "len": 0.63,
+              "pitch": 69,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 29.245000000000001,
+              "len": 0.36,
+              "pitch": 69,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 29.555,
+              "len": 0.45,
+              "pitch": 66,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 29.954999999999998,
+              "len": 0.62,
+              "pitch": 68,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.524999999999999,
+              "len": 0.52,
+              "pitch": 64,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.995000000000001,
+              "len": 0.54,
+              "pitch": 61,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 31.484999999999999,
+              "len": 0.44,
+              "pitch": 59,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 31.875,
+              "len": 0.51,
+              "pitch": 56,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.335000000000001,
+              "len": 0.89,
+              "pitch": 54,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r10"
+            },
+            {
+              "type": "NOTE",
+              "beat": 33.174999999999997,
+              "len": 1.25,
+              "pitch": 49,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r10"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -4.0,
+          "to": 1
+        },
+        {
+          "type": "SEND",
+          "slot": "b",
+          "db": -15.0,
+          "to": 3
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 29.0,
+              "val": -20.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 34.0,
+              "val": -14.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -12.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.5,
+              "val": -10.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.200000000000003,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.5,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.0,
+              "val": -11.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -14.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.0,
+              "val": -20.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.400000005960464,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.430000007152557,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.600000000000001,
+              "val": 0.560000002384186,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.399999999999999,
+              "val": 0.600000023841858,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.0,
+              "val": 0.569999992847443,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.370000004768372,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.300000011920929,
+              "by": "Claude",
+              "req": "r18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Violins High",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t3",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/03-taw_Additive.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 1,
+      "laneParams": "vol\ninst/648162385",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 11.0,
+          "offset": 0.0,
+          "len": 57.0,
+          "by": "Claude",
+          "req": "r11",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.15,
+              "len": 6.2,
+              "pitch": 83,
+              "vel": 40,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.25,
+              "len": 5.0,
+              "pitch": 83,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.149999999999999,
+              "len": 4.75,
+              "pitch": 80,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.800000000000001,
+              "len": 2.36,
+              "pitch": 85,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.059999999999999,
+              "len": 2.44,
+              "pitch": 88,
+              "vel": 66,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.399999999999999,
+              "len": 4.64,
+              "pitch": 83,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 31.940000000000001,
+              "len": 1.51,
+              "pitch": 82,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 33.350000000000001,
+              "len": 0.95,
+              "pitch": 85,
+              "vel": 98,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.200000000000003,
+              "len": 1.51,
+              "pitch": 87,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 35.609999999999999,
+              "len": 0.99,
+              "pitch": 83,
+              "vel": 98,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 36.5,
+              "len": 1.81,
+              "pitch": 88,
+              "vel": 104,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 38.210000000000001,
+              "len": 0.69,
+              "pitch": 85,
+              "vel": 98,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 38.799999999999997,
+              "len": 1.2,
+              "pitch": 83,
+              "vel": 98,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.899999999999999,
+              "len": 1.19,
+              "pitch": 87,
+              "vel": 102,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 40.990000000000002,
+              "len": 1.47,
+              "pitch": 88,
+              "vel": 108,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 42.359999999999999,
+              "len": 0.95,
+              "pitch": 90,
+              "vel": 108,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 43.210000000000001,
+              "len": 1.57,
+              "pitch": 92,
+              "vel": 112,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 44.68,
+              "len": 1.03,
+              "pitch": 90,
+              "vel": 106,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 45.609999999999999,
+              "len": 2.34,
+              "pitch": 88,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.850000000000001,
+              "len": 1.63,
+              "pitch": 83,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 49.380000000000003,
+              "len": 4.48,
+              "pitch": 83,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r11"
+            },
+            {
+              "type": "NOTE",
+              "beat": 53.759999999999998,
+              "len": 3.09,
+              "pitch": 88,
+              "vel": 44,
+              "by": "Claude",
+              "req": "r11"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -2.0,
+          "to": 1
+        },
+        {
+          "type": "SEND",
+          "slot": "b",
+          "db": -7.0,
+          "to": 2
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 11.0,
+              "val": -33.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 14.0,
+              "val": -22.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 17.399999999999999,
+              "val": -31.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.0,
+              "val": -25.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.300000000000001,
+              "val": -22.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -17.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -11.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -9.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.799999999999997,
+              "val": -8.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": -13.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -17.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -16.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.900000000000006,
+              "val": -20.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.340000003576279,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.370000004768372,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.600000000000001,
+              "val": 0.46000000834465,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.399999999999999,
+              "val": 0.5,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.0,
+              "val": 0.469999998807907,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.310000002384186,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.239999994635582,
+              "by": "Claude",
+              "req": "r18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Violins II",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t4",
+      "plugin": "VST3-taw Grain-883f6786-daaccdbb",
+      "pluginName": "taw Grain",
+      "pluginState": "plugins/04-taw_Grain.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 2,
+      "pluginPreset": "bowed-strings",
+      "laneParams": "vol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 17.0,
+          "offset": 0.0,
+          "len": 51.0,
+          "by": "Claude",
+          "req": "r6",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.38,
+              "len": 11.789999999999999,
+              "pitch": 64,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.74,
+              "len": 4.55,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.17,
+              "len": 5.0,
+              "pitch": 66,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.050000000000001,
+              "len": 7.03,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.960000000000001,
+              "len": 2.46,
+              "pitch": 69,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.300000000000001,
+              "len": 4.66,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.300000000000001,
+              "len": 4.66,
+              "pitch": 71,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.84,
+              "len": 2.38,
+              "pitch": 70,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.84,
+              "len": 4.68,
+              "pitch": 66,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.100000000000001,
+              "len": 4.13,
+              "pitch": 71,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.399999999999999,
+              "len": 4.61,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.109999999999999,
+              "len": 0.71,
+              "pitch": 73,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.700000000000003,
+              "len": 2.31,
+              "pitch": 71,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.890000000000001,
+              "len": 2.34,
+              "pitch": 70,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.890000000000001,
+              "len": 4.74,
+              "pitch": 73,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 37.109999999999999,
+              "len": 6.29,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.509999999999998,
+              "len": 3.89,
+              "pitch": 71,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 43.280000000000001,
+              "len": 4.5,
+              "pitch": 66,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.659999999999997,
+              "len": 3.24,
+              "pitch": 64,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r6"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -4.0,
+          "to": 1
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": -25.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.0,
+              "val": -18.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.399999999999999,
+              "val": -14.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.899999999999999,
+              "val": -12.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -10.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -6.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.600000000000001,
+              "val": -5.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -3.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.700000000000003,
+              "val": -3.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -8.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -8.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.900000000000006,
+              "val": -12.5,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Violas",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t5",
+      "plugin": "VST3-taw Grain-883f6786-daaccdbb",
+      "pluginName": "taw Grain",
+      "pluginState": "plugins/05-taw_Grain.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 2,
+      "pluginPreset": "bowed-strings",
+      "laneParams": "vol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 17.0,
+          "offset": 0.0,
+          "len": 51.0,
+          "by": "Claude",
+          "req": "r7",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.38,
+              "len": 6.91,
+              "pitch": 61,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.17,
+              "len": 5.0,
+              "pitch": 56,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.17,
+              "len": 9.65,
+              "pitch": 59,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.050000000000001,
+              "len": 13.91,
+              "pitch": 64,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.699999999999999,
+              "len": 4.72,
+              "pitch": 61,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.300000000000001,
+              "len": 4.66,
+              "pitch": 59,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.84,
+              "len": 2.38,
+              "pitch": 58,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.84,
+              "len": 2.38,
+              "pitch": 61,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.100000000000001,
+              "len": 2.42,
+              "pitch": 63,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.100000000000001,
+              "len": 4.13,
+              "pitch": 59,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.399999999999999,
+              "len": 13.0,
+              "pitch": 64,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.109999999999999,
+              "len": 0.71,
+              "pitch": 61,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.700000000000003,
+              "len": 2.31,
+              "pitch": 59,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.890000000000001,
+              "len": 4.74,
+              "pitch": 61,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.509999999999998,
+              "len": 11.390000000000001,
+              "pitch": 59,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.659999999999997,
+              "len": 3.24,
+              "pitch": 56,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r7"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -5.0,
+          "to": 1
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": -24.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 20.0,
+              "val": -16.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.399999999999999,
+              "val": -13.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.899999999999999,
+              "val": -12.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -10.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -4.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.700000000000003,
+              "val": -4.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -9.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -8.5,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.900000000000006,
+              "val": -13.5,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Celli",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t6",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/06-taw_Additive.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 1,
+      "laneParams": "vol\ninst/648162385",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 17.0,
+          "offset": 0.0,
+          "len": 51.0,
+          "by": "Claude",
+          "req": "r8",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.45,
+              "len": 2.48,
+              "pitch": 46,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 0.45,
+              "len": 2.48,
+              "pitch": 58,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.81,
+              "len": 4.55,
+              "pitch": 45,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.81,
+              "len": 4.55,
+              "pitch": 57,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.24,
+              "len": 5.0,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.24,
+              "len": 5.0,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.119999999999999,
+              "len": 4.77,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.119999999999999,
+              "len": 4.77,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.77,
+              "len": 2.38,
+              "pitch": 46,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.77,
+              "len": 2.38,
+              "pitch": 58,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.030000000000001,
+              "len": 2.46,
+              "pitch": 45,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.030000000000001,
+              "len": 2.46,
+              "pitch": 57,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.370000000000001,
+              "len": 4.66,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.370000000000001,
+              "len": 4.66,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.91,
+              "len": 2.38,
+              "pitch": 42,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.91,
+              "len": 2.38,
+              "pitch": 54,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.170000000000002,
+              "len": 2.42,
+              "pitch": 44,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.170000000000002,
+              "len": 2.42,
+              "pitch": 56,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.469999999999999,
+              "len": 1.83,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.469999999999999,
+              "len": 1.83,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.18,
+              "len": 0.71,
+              "pitch": 44,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.18,
+              "len": 0.71,
+              "pitch": 56,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.770000000000003,
+              "len": 2.31,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.770000000000003,
+              "len": 2.31,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.960000000000001,
+              "len": 2.34,
+              "pitch": 46,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.960000000000001,
+              "len": 2.34,
+              "pitch": 58,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 37.18,
+              "len": 2.52,
+              "pitch": 45,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 37.18,
+              "len": 2.52,
+              "pitch": 57,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.579999999999998,
+              "len": 3.89,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.579999999999998,
+              "len": 3.89,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 43.350000000000001,
+              "len": 1.81,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 43.350000000000001,
+              "len": 1.81,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 45.039999999999999,
+              "len": 1.11,
+              "pitch": 49,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 45.039999999999999,
+              "len": 1.11,
+              "pitch": 54,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 46.030000000000001,
+              "len": 1.82,
+              "pitch": 51,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 46.030000000000001,
+              "len": 1.82,
+              "pitch": 54,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.729999999999997,
+              "len": 3.17,
+              "pitch": 40,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.729999999999997,
+              "len": 3.17,
+              "pitch": 52,
+              "vel": 92,
+              "by": "Claude",
+              "req": "r8"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -7.0,
+          "to": 1
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": -25.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 18.5,
+              "val": -17.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.399999999999999,
+              "val": -14.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.899999999999999,
+              "val": -12.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -11.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.700000000000003,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -10.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -9.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.900000000000006,
+              "val": -15.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.300000011920929,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.330000013113022,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.600000000000001,
+              "val": 0.46000000834465,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.399999999999999,
+              "val": 0.5,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.0,
+              "val": 0.469999998807907,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.270000010728836,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.200000002980232,
+              "by": "Claude",
+              "req": "r18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Basses",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t7",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/07-taw_Additive.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 1,
+      "laneParams": "vol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 24.0,
+          "offset": 0.0,
+          "len": 44.0,
+          "by": "Claude",
+          "req": "r9",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.3,
+              "len": 5.0,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 0.3,
+              "len": 5.0,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.18,
+              "len": 4.77,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.18,
+              "len": 4.77,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.83,
+              "len": 2.38,
+              "pitch": 34,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.09,
+              "len": 2.46,
+              "pitch": 33,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.43,
+              "len": 4.66,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.43,
+              "len": 4.66,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.969999999999999,
+              "len": 2.38,
+              "pitch": 30,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.23,
+              "len": 2.42,
+              "pitch": 32,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.530000000000001,
+              "len": 1.83,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.530000000000001,
+              "len": 1.83,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.239999999999998,
+              "len": 0.71,
+              "pitch": 32,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.829999999999998,
+              "len": 2.31,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.829999999999998,
+              "len": 2.31,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.02,
+              "len": 2.34,
+              "pitch": 34,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.239999999999998,
+              "len": 2.52,
+              "pitch": 33,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.640000000000001,
+              "len": 3.89,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.640000000000001,
+              "len": 3.89,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 36.409999999999997,
+              "len": 1.81,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 40.789999999999999,
+              "len": 3.11,
+              "pitch": 28,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            },
+            {
+              "type": "NOTE",
+              "beat": 40.789999999999999,
+              "len": 3.11,
+              "pitch": 40,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r9"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -20.0,
+          "to": 1
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 24.0,
+              "val": -23.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 29.300000000000001,
+              "val": -17.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -13.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -8.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.700000000000003,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -13.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -12.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.900000000000006,
+              "val": -18.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Spiccato",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t8",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/08-taw_Additive.state",
+      "by": "Claude",
+      "req": "r2",
+      "pluginEdits": 1,
+      "laneParams": "vol\ninst/648162385",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 29.0,
+          "offset": 0.0,
+          "len": 30.0,
+          "by": "Claude",
+          "req": "r12",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.3,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 0.585,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 0.87,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 51,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 1.185,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 69,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 1.5,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 1.793,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.087,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.38,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 54,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.687,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 68,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 2.993,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.3,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 54,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.57,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.84,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.118,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 51,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.395,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 69,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.672,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.95,
+              "len": 0.2,
+              "pitch": 58,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.25,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 51,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.55,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.823,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.097,
+              "len": 0.2,
+              "pitch": 70,
+              "vel": 57,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.37,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 53,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.65,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 6.93,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.21,
+              "len": 0.2,
+              "pitch": 57,
+              "vel": 68,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.505,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.8,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.09,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.380000000000001,
+              "len": 0.2,
+              "pitch": 69,
+              "vel": 57,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.67,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 50,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 8.962999999999999,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 67,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.257,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 54,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.550000000000001,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 9.846,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.141999999999999,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 51,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.438000000000001,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 71,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.734,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 47,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.029999999999999,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.307,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.583,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.859999999999999,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.137,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.413,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.69,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 72,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.970000000000001,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 49,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.25,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.529999999999999,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 13.81,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 57,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.09,
+              "len": 0.2,
+              "pitch": 54,
+              "vel": 103,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.09,
+              "len": 0.2,
+              "pitch": 66,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.377000000000001,
+              "len": 0.2,
+              "pitch": 61,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.377000000000001,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.663,
+              "len": 0.2,
+              "pitch": 70,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.663,
+              "len": 0.2,
+              "pitch": 82,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.949999999999999,
+              "len": 0.2,
+              "pitch": 61,
+              "vel": 103,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.949999999999999,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.23,
+              "len": 0.2,
+              "pitch": 66,
+              "vel": 81,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.23,
+              "len": 0.2,
+              "pitch": 78,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.51,
+              "len": 0.2,
+              "pitch": 61,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.51,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.789999999999999,
+              "len": 0.2,
+              "pitch": 70,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.789999999999999,
+              "len": 0.2,
+              "pitch": 82,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.07,
+              "len": 0.2,
+              "pitch": 61,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.07,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.350000000000001,
+              "len": 0.2,
+              "pitch": 56,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.350000000000001,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.617000000000001,
+              "len": 0.2,
+              "pitch": 63,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.617000000000001,
+              "len": 0.2,
+              "pitch": 75,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.882999999999999,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.882999999999999,
+              "len": 0.2,
+              "pitch": 83,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.149999999999999,
+              "len": 0.2,
+              "pitch": 63,
+              "vel": 103,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.149999999999999,
+              "len": 0.2,
+              "pitch": 75,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.449999999999999,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.449999999999999,
+              "len": 0.2,
+              "pitch": 80,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.75,
+              "len": 0.2,
+              "pitch": 63,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.75,
+              "len": 0.2,
+              "pitch": 75,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.050000000000001,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.050000000000001,
+              "len": 0.2,
+              "pitch": 83,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.350000000000001,
+              "len": 0.2,
+              "pitch": 63,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.350000000000001,
+              "len": 0.2,
+              "pitch": 75,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.649999999999999,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.649999999999999,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.943000000000001,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 18.943000000000001,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.236999999999998,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.236999999999998,
+              "len": 0.2,
+              "pitch": 80,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.530000000000001,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.530000000000001,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 85,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.806999999999999,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.806999999999999,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.082999999999998,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.082999999999998,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.359999999999999,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.359999999999999,
+              "len": 0.2,
+              "pitch": 80,
+              "vel": 83,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.655000000000001,
+              "len": 0.2,
+              "pitch": 61,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.655000000000001,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.949999999999999,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 93,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 20.949999999999999,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 77,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.222999999999999,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.222999999999999,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.497,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.497,
+              "len": 0.2,
+              "pitch": 80,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.77,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 101,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.77,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 83,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.044,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.044,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.318000000000001,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.318000000000001,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.591999999999999,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 102,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.591999999999999,
+              "len": 0.2,
+              "pitch": 80,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.866,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 73,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 22.866,
+              "len": 0.2,
+              "pitch": 71,
+              "vel": 65,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.140000000000001,
+              "len": 0.2,
+              "pitch": 58,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.140000000000001,
+              "len": 0.2,
+              "pitch": 70,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.420000000000002,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 76,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.420000000000002,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 64,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.699999999999999,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.699999999999999,
+              "len": 0.2,
+              "pitch": 85,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.977,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 99,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.977,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.253,
+              "len": 0.2,
+              "pitch": 70,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.253,
+              "len": 0.2,
+              "pitch": 82,
+              "vel": 61,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.530000000000001,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 83,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.530000000000001,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.806999999999999,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 97,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 24.806999999999999,
+              "len": 0.2,
+              "pitch": 85,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.082999999999998,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.082999999999998,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 63,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.359999999999999,
+              "len": 0.2,
+              "pitch": 57,
+              "vel": 102,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.359999999999999,
+              "len": 0.2,
+              "pitch": 69,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.640000000000001,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 78,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.640000000000001,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.920000000000002,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.920000000000002,
+              "len": 0.2,
+              "pitch": 85,
+              "vel": 55,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.199999999999999,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.199999999999999,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 75,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.512,
+              "len": 0.2,
+              "pitch": 69,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.512,
+              "len": 0.2,
+              "pitch": 81,
+              "vel": 59,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.824000000000002,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.824000000000002,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.135999999999999,
+              "len": 0.2,
+              "pitch": 73,
+              "vel": 100,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.135999999999999,
+              "len": 0.2,
+              "pitch": 85,
+              "vel": 79,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.448,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.448,
+              "len": 0.2,
+              "pitch": 76,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 27.760000000000002,
+              "len": 0.2,
+              "pitch": 52,
+              "vel": 86,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.039999999999999,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.32,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 64,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.600000000000001,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.879999999999999,
+              "len": 0.2,
+              "pitch": 64,
+              "vel": 62,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 29.16,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 29.440000000000001,
+              "len": 0.2,
+              "pitch": 68,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r12"
+            },
+            {
+              "type": "NOTE",
+              "beat": 29.719999999999999,
+              "len": 0.2,
+              "pitch": 59,
+              "vel": 58,
+              "by": "Claude",
+              "req": "r12"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -5.0,
+          "to": 1
+        },
+        {
+          "type": "SEND",
+          "slot": "b",
+          "db": -11.0,
+          "to": 3
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 29.300000000000001,
+              "val": -15.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 33.899999999999999,
+              "val": -9.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": -8.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 42.0,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.100000000000001,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.100000000000001,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.5,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.0,
+              "val": -19.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": 0.340000003576279,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 38.5,
+              "val": 0.370000004768372,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.600000000000001,
+              "val": 0.479999989271164,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.399999999999999,
+              "val": 0.519999980926514,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.0,
+              "val": 0.490000009536743,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": 0.310000002384186,
+              "by": "Claude",
+              "req": "r18"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": 0.239999994635582,
+              "by": "Claude",
+              "req": "r18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Amp Swells",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t9",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/09-taw_Additive.state",
+      "by": "Claude",
+      "req": "r3",
+      "pluginEdits": 1,
+      "laneParams": "vol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 13.0,
+          "offset": 0.0,
+          "len": 55.0,
+          "by": "Claude",
+          "req": "r13",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.4,
+              "len": 3.6,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 4.7,
+              "len": 2.2,
+              "pitch": 73,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.1,
+              "len": 3.6,
+              "pitch": 76,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.5,
+              "len": 2.6,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.5,
+              "len": 2.6,
+              "pitch": 78,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 14.199999999999999,
+              "len": 2.2,
+              "pitch": 80,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.399999999999999,
+              "len": 4.2,
+              "pitch": 64,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.399999999999999,
+              "len": 4.2,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.0,
+              "len": 2.1,
+              "pitch": 73,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 23.300000000000001,
+              "len": 2.1,
+              "pitch": 76,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.600000000000001,
+              "len": 4.2,
+              "pitch": 59,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 25.600000000000001,
+              "len": 4.2,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.199999999999999,
+              "len": 2.1,
+              "pitch": 66,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.199999999999999,
+              "len": 2.1,
+              "pitch": 73,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.399999999999999,
+              "len": 2.1,
+              "pitch": 63,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 32.399999999999999,
+              "len": 2.1,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.700000000000003,
+              "len": 4.2,
+              "pitch": 64,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 34.700000000000003,
+              "len": 4.2,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.200000000000003,
+              "len": 2.1,
+              "pitch": 64,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.200000000000003,
+              "len": 2.1,
+              "pitch": 73,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 41.399999999999999,
+              "len": 2.2,
+              "pitch": 69,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 41.399999999999999,
+              "len": 2.2,
+              "pitch": 76,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 43.799999999999997,
+              "len": 3.4,
+              "pitch": 64,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 43.799999999999997,
+              "len": 3.4,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.600000000000001,
+              "len": 2.4,
+              "pitch": 66,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 50.299999999999997,
+              "len": 1.5,
+              "pitch": 71,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            },
+            {
+              "type": "NOTE",
+              "beat": 51.899999999999999,
+              "len": 2.6,
+              "pitch": 64,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r13"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -2.0,
+          "to": 2
+        },
+        {
+          "type": "SEND",
+          "slot": "b",
+          "db": -3.0,
+          "to": 3
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 13.0,
+              "val": -14.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.399999999999999,
+              "val": -10.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.0,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.0,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 60.5,
+              "val": -10.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 67.0,
+              "val": -15.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Amp Air",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t10",
+      "plugin": "VST3-taw Grain-883f6786-daaccdbb",
+      "pluginName": "taw Grain",
+      "pluginState": "plugins/10-taw_Grain.state",
+      "by": "Claude",
+      "req": "r4",
+      "pluginEdits": 2,
+      "pluginPreset": "harmonic-haze",
+      "laneParams": "vol",
+      "lanes": true,
+      "children": [
+        {
+          "type": "MIDICLIP",
+          "beat": 17.0,
+          "offset": 0.0,
+          "len": 51.0,
+          "by": "Claude",
+          "req": "r14",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.6,
+              "len": 2.4,
+              "pitch": 73,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.0,
+              "len": 4.3,
+              "pitch": 76,
+              "vel": 60,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.4,
+              "len": 9.4,
+              "pitch": 64,
+              "vel": 66,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 7.4,
+              "len": 9.4,
+              "pitch": 71,
+              "vel": 66,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 16.949999999999999,
+              "len": 2.2,
+              "pitch": 73,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 19.199999999999999,
+              "len": 2.3,
+              "pitch": 76,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 21.550000000000001,
+              "len": 4.5,
+              "pitch": 71,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 26.100000000000001,
+              "len": 2.2,
+              "pitch": 70,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 28.350000000000001,
+              "len": 2.2,
+              "pitch": 71,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 30.649999999999999,
+              "len": 4.4,
+              "pitch": 76,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 35.149999999999999,
+              "len": 2.2,
+              "pitch": 73,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 37.359999999999999,
+              "len": 2.4,
+              "pitch": 73,
+              "vel": 84,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 39.759999999999998,
+              "len": 8.0,
+              "pitch": 71,
+              "vel": 70,
+              "by": "Claude",
+              "req": "r14"
+            },
+            {
+              "type": "NOTE",
+              "beat": 47.899999999999999,
+              "len": 3.0,
+              "pitch": 76,
+              "vel": 56,
+              "by": "Claude",
+              "req": "r14"
+            }
+          ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -3.0,
+          "to": 2
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 17.0,
+              "val": -17.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 24.399999999999999,
+              "val": -11.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 43.0,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 56.700000000000003,
+              "val": -7.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -15.0,
+              "by": "Claude",
+              "req": "r15"
+            },
+            {
+              "type": "POINT",
+              "beat": 68.0,
+              "val": -21.0,
+              "by": "Claude",
+              "req": "r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "bus",
+      "name": "Hall",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 3.0,
+      "uid": "t11",
+      "busId": 1,
+      "by": "Claude",
+      "req": "r5",
+      "children": [
+        {
+          "type": "INSERT",
+          "slot": "a",
+          "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
+          "pluginName": "taw Reverb",
+          "pluginState": "plugins/11-taw_Reverb.state",
+          "pluginEdits": 2,
+          "pluginPreset": "large-hall"
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "bus",
+      "name": "Wash",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 2.0,
+      "uid": "t12",
+      "busId": 2,
+      "by": "Claude",
+      "req": "r5",
+      "children": [
+        {
+          "type": "INSERT",
+          "slot": "a",
+          "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
+          "pluginName": "taw Reverb",
+          "pluginState": "plugins/12-taw_Reverb.state",
+          "pluginEdits": 2,
+          "pluginPreset": "pad-wash"
+        }
+      ]
+    },
+    {
+      "type": "TRACK",
+      "kind": "bus",
+      "name": "Echo",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t13",
+      "busId": 3,
+      "by": "Claude",
+      "req": "r5",
+      "children": [
+        {
+          "type": "INSERT",
+          "slot": "a",
+          "plugin": "VST3-taw Delay-629d37e-daaccaae",
+          "pluginName": "taw Delay",
+          "pluginState": "plugins/13-taw_Delay.state",
+          "pluginEdits": 1
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -6.0,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r1",
+      "by": "Claude",
+      "at": "2026-12-27 20:12:59",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording."
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r2",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "A synthesised string section, tuned 27 cents flat to match the piano"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r3",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Read 'atmospheric amps' as guitar-amp swells drowned in delay and reverb, made on a synth"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r4",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "An airy layer of single overtones behind the amps"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r5",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Shared reverb and delay"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r6",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Upper chord notes, one or two at a time, held as common tones where the harmony allows; an added ninth on the first E"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r7",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Inner notes of the chords heard in the piano's left hand: E, A sharp half-diminished, A major seventh, F sharp seventh, G sharp minor"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r8",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Doubles the piano's bass in octaves, entering at the first A sharp"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r9",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "The piano's roots an octave down; the phone recorded little of that range"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r10",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Follows the piano's melody at its own pitch from the second half, in octaves at the peak, and back down with it at the end"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r11",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "A long line of its own above the melody: one distant high B first, then climbing to G sharp at the peak and falling back"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r12",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Short bowed eighths pinned to the piano's own timing, accented three-three-two, with an octave above at the peak"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r13",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Single notes, then fifths, faded in like a guitar's volume knob, with driven echoes at a dotted eighth and at a triplet half of the piano's pace"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r14",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Chord tones held behind everything"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r15",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:07",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Swells from almost nothing to the peak at the piano's F sharp, then falls with the piano's last phrase"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r16",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:08",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "The piano stays dry for the opening, then moves slowly into the same hall as the strings"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r17",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:08",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Fades the last second so the recording's stop isn't heard"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r18",
+      "by": "Claude",
+      "at": "2026-12-27 20:13:08",
+      "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
+      "chose": "Bows brighter as it builds, duller as it fades"
+    },
+    {
+      "type": "INSERT",
+      "slot": "a",
+      "plugin": "VST3-taw Limiter-9602d4b9-daacd2b2",
+      "pluginName": "taw Limiter",
+      "pluginState": "plugins/mix-taw_Limiter.state",
+      "pluginEdits": 1,
+      "pluginPreset": "peak-safety"
+    },
+    {
+      "type": "MARKER",
+      "position": 0,
+      "name": "Raw piano"
+    },
+    {
+      "type": "MARKER",
+      "position": 777483,
+      "name": "Strings breathe in"
+    },
+    {
+      "type": "MARKER",
+      "position": 1292130,
+      "name": "Pulse"
+    },
+    {
+      "type": "MARKER",
+      "position": 1900269,
+      "name": "Peak"
+    },
+    {
+      "type": "MARKER",
+      "position": 2503116,
+      "name": "Letting go"
+    },
+    {
+      "type": "MARKER",
+      "position": 2862531,
+      "name": "Last chord"
+    }
+  ]
 }

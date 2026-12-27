@@ -1,11 +1,12 @@
-# Song name
+# Coming of Age
 
-One line about it.
+A solo piano recording that stays bare at first, then grows into a full string section and falls away with the last chord.
 
-- **Listen:** the mp3s are in [`listen/`](listen)
-- **Who made it:** taw's credits sit beside each mp3: who made each part, what was asked for, and
-  what an agent decided by itself
-- **License:** say here what others may do with it
+- **Listen:** [`listen/Coming of Age.mp3`](listen/Coming%20of%20Age.mp3)
+- **Who made it:** the piano is the repository owner's own playing. Claude wrote the strings and
+  amp swells around it, on taw's synths. The credits beside the mp3 say what was asked for and what
+  Claude decided by itself
+- **License:** not chosen yet
 
 ---
 

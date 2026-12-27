@@ -1,0 +1,86 @@
+taw credits: Coming of Age, as it stood 2026-12-27 20:13
+
+  human-directed, agent-written      533   an agent wrote it, on a person's request (below)
+
+  Counted: notes, hits, controller moves and audio clips on the playlists that play, and
+  automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
+
+TRACKS
+  1 Piano (the person's own recording) [audio], added by Claude (r1)
+    audio clips: 1 Claude (r1), a file brought in
+    automation, send a: 6 Claude (r16)
+    automation, vol: 3 Claude (r17)
+  2 Violins I [instrument], added by Claude (r2)
+    notes: 98 Claude (r10)
+    automation, vol: 10 Claude (r15)
+    automation, inst/648162385: 7 Claude (r18)
+  3 Violins High [instrument], added by Claude (r2)
+    notes: 22 Claude (r11)
+    automation, vol: 13 Claude (r15)
+    automation, inst/648162385: 7 Claude (r18)
+  4 Violins II [instrument], added by Claude (r2)
+    notes: 19 Claude (r6)
+    automation, vol: 12 Claude (r15)
+  5 Violas [instrument], added by Claude (r2)
+    notes: 16 Claude (r7)
+    automation, vol: 11 Claude (r15)
+  6 Celli [instrument], added by Claude (r2)
+    notes: 38 Claude (r8)
+    automation, vol: 11 Claude (r15)
+    automation, inst/648162385: 7 Claude (r18)
+  7 Basses [instrument], added by Claude (r2)
+    notes: 22 Claude (r9)
+    automation, vol: 9 Claude (r15)
+  8 Spiccato [instrument], added by Claude (r2)
+    notes: 152 Claude (r12)
+    automation, vol: 8 Claude (r15)
+    automation, inst/648162385: 7 Claude (r18)
+  9 Amp Swells [instrument], added by Claude (r3)
+    notes: 27 Claude (r13)
+    automation, vol: 7 Claude (r15)
+ 10 Amp Air [instrument], added by Claude (r4)
+    notes: 14 Claude (r14)
+    automation, vol: 6 Claude (r15)
+ 11 Hall [bus], added by Claude (r5)
+ 12 Wash [bus], added by Claude (r5)
+ 13 Echo [bus], added by Claude (r5)
+
+REQUESTS
+  What a person asked an agent for, and what the agent says it decided itself.
+
+  Claude was asked: Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.
+    r1  2026-12-27 20:12:59
+    r2  2026-12-27 20:13:07
+      chose: A synthesised string section, tuned 27 cents flat to match the piano
+    r3  2026-12-27 20:13:07
+      chose: Read 'atmospheric amps' as guitar-amp swells drowned in delay and reverb, made on a synth
+    r4  2026-12-27 20:13:07
+      chose: An airy layer of single overtones behind the amps
+    r5  2026-12-27 20:13:07
+      chose: Shared reverb and delay
+    r6  2026-12-27 20:13:07
+      chose: Upper chord notes, one or two at a time, held as common tones where the harmony allows; an added ninth on the first E
+    r7  2026-12-27 20:13:07
+      chose: Inner notes of the chords heard in the piano's left hand: E, A sharp half-diminished, A major seventh, F sharp seventh, G sharp minor
+    r8  2026-12-27 20:13:07
+      chose: Doubles the piano's bass in octaves, entering at the first A sharp
+    r9  2026-12-27 20:13:07
+      chose: The piano's roots an octave down; the phone recorded little of that range
+    r10  2026-12-27 20:13:07
+      chose: Follows the piano's melody at its own pitch from the second half, in octaves at the peak, and back down with it at the end
+    r11  2026-12-27 20:13:07
+      chose: A long line of its own above the melody: one distant high B first, then climbing to G sharp at the peak and falling back
+    r12  2026-12-27 20:13:07
+      chose: Short bowed eighths pinned to the piano's own timing, accented three-three-two, with an octave above at the peak
+    r13  2026-12-27 20:13:07
+      chose: Single notes, then fifths, faded in like a guitar's volume knob, with driven echoes at a dotted eighth and at a triplet half of the piano's pace
+    r14  2026-12-27 20:13:07
+      chose: Chord tones held behind everything
+    r15  2026-12-27 20:13:07
+      chose: Swells from almost nothing to the peak at the piano's F sharp, then falls with the piano's last phrase
+    r16  2026-12-27 20:13:08
+      chose: The piano stays dry for the opening, then moves slowly into the same hall as the strings
+    r17  2026-12-27 20:13:08
+      chose: Fades the last second so the recording's stop isn't heard
+    r18  2026-12-27 20:13:08
+      chose: Bows brighter as it builds, duller as it fades

@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-27 20:13
+taw credits: Coming of Age, as it stood 2026-12-27 20:23
 
-  human-directed, agent-written      533   an agent wrote it, on a person's request (below)
+  human-directed, agent-written      682   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -8,42 +8,48 @@ taw credits: Coming of Age, as it stood 2026-12-27 20:13
 TRACKS
   1 Piano (the person's own recording) [audio], added by Claude (r1)
     audio clips: 1 Claude (r1), a file brought in
-    automation, send a: 6 Claude (r16)
-    automation, vol: 3 Claude (r17)
+    automation, send a: 6 Claude (r30)
+    automation, vol: 7 Claude (r29)
   2 Violins I [instrument], added by Claude (r2)
-    notes: 98 Claude (r10)
-    automation, vol: 10 Claude (r15)
-    automation, inst/648162385: 7 Claude (r18)
+    notes: 8 Claude (r19)
+    automation, vol: 22 Claude (r27)
+    automation, inst/648162385: 6 Claude (r28)
   3 Violins High [instrument], added by Claude (r2)
-    notes: 22 Claude (r11)
-    automation, vol: 13 Claude (r15)
-    automation, inst/648162385: 7 Claude (r18)
+    notes: 10 Claude (r20)
+    automation, vol: 11 Claude (r27)
+    automation, inst/648162385: 6 Claude (r28)
   4 Violins II [instrument], added by Claude (r2)
-    notes: 19 Claude (r6)
-    automation, vol: 12 Claude (r15)
+    notes: 11 Claude (r21)
+    automation, vol: 34 Claude (r27)
   5 Violas [instrument], added by Claude (r2)
-    notes: 16 Claude (r7)
-    automation, vol: 11 Claude (r15)
+    notes: 17 Claude (r22)
+    automation, vol: 36 Claude (r27)
   6 Celli [instrument], added by Claude (r2)
     notes: 38 Claude (r8)
-    automation, vol: 11 Claude (r15)
-    automation, inst/648162385: 7 Claude (r18)
+    automation, vol: 36 Claude (r27)
+    automation, inst/648162385: 6 Claude (r28)
   7 Basses [instrument], added by Claude (r2)
     notes: 22 Claude (r9)
-    automation, vol: 9 Claude (r15)
+    automation, vol: 9 Claude (r27)
   8 Spiccato [instrument], added by Claude (r2)
     notes: 152 Claude (r12)
-    automation, vol: 8 Claude (r15)
-    automation, inst/648162385: 7 Claude (r18)
+    automation, vol: 5 Claude (r27)
+    automation, inst/648162385: 6 Claude (r28)
   9 Amp Swells [instrument], added by Claude (r3)
     notes: 27 Claude (r13)
-    automation, vol: 7 Claude (r15)
+    automation, vol: 6 Claude (r27)
  10 Amp Air [instrument], added by Claude (r4)
     notes: 14 Claude (r14)
-    automation, vol: 6 Claude (r15)
+    automation, vol: 6 Claude (r27)
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
+ 14 Bouncing Celli [instrument], added by Claude (r23)
+    notes: 44 Claude (r25)
+    automation, vol: 6 Claude (r27)
+ 15 Bouncing Violas [instrument], added by Claude (r24)
+    notes: 124 Claude (r26)
+    automation, vol: 6 Claude (r27)
 
 REQUESTS
   What a person asked an agent for, and what the agent says it decided itself.
@@ -58,29 +64,38 @@ REQUESTS
       chose: An airy layer of single overtones behind the amps
     r5  2026-12-27 20:13:07
       chose: Shared reverb and delay
-    r6  2026-12-27 20:13:07
-      chose: Upper chord notes, one or two at a time, held as common tones where the harmony allows; an added ninth on the first E
-    r7  2026-12-27 20:13:07
-      chose: Inner notes of the chords heard in the piano's left hand: E, A sharp half-diminished, A major seventh, F sharp seventh, G sharp minor
     r8  2026-12-27 20:13:07
       chose: Doubles the piano's bass in octaves, entering at the first A sharp
     r9  2026-12-27 20:13:07
       chose: The piano's roots an octave down; the phone recorded little of that range
-    r10  2026-12-27 20:13:07
-      chose: Follows the piano's melody at its own pitch from the second half, in octaves at the peak, and back down with it at the end
-    r11  2026-12-27 20:13:07
-      chose: A long line of its own above the melody: one distant high B first, then climbing to G sharp at the peak and falling back
     r12  2026-12-27 20:13:07
       chose: Short bowed eighths pinned to the piano's own timing, accented three-three-two, with an octave above at the peak
     r13  2026-12-27 20:13:07
       chose: Single notes, then fifths, faded in like a guitar's volume knob, with driven echoes at a dotted eighth and at a triplet half of the piano's pace
     r14  2026-12-27 20:13:07
       chose: Chord tones held behind everything
-    r15  2026-12-27 20:13:07
-      chose: Swells from almost nothing to the peak at the piano's F sharp, then falls with the piano's last phrase
-    r16  2026-12-27 20:13:08
-      chose: The piano stays dry for the opening, then moves slowly into the same hall as the strings
-    r17  2026-12-27 20:13:08
-      chose: Fades the last second so the recording's stop isn't heard
-    r18  2026-12-27 20:13:08
-      chose: Bows brighter as it builds, duller as it fades
+
+  Claude was asked: That's a good first pass! I think we are following piano too closely as it gets bigger. Also the arps need to be way quieter and we need to keep the piano louder in the mix. Also the first high synth that comes still sound still off pitch from the piano, maybe we need to have a detuner modulation with an lfo. It's not supposed to be pretty in pitch, but not too far out because that'll sound bad. We also, when we're following the piano, just stick with the bass notes. And let's also add some moving, bouncing strings as the energy increases to help with that build. It doesn't have to be percussion, but it can be. And we just need everything to sound softer and more organic. Right now they still sound really cheesy synth. So we can use reverb, delay. We just want to really blend and turn this into an atmosphere that sounds like it's coming from an orchestra.
+    r19  2026-12-27 20:22:28
+      chose: No longer plays the tune: one slow arch of its own, a note to each chord, stepping up to a high B and back
+    r20  2026-12-27 20:22:28
+      chose: Slower and lower than before: notes common to neighbouring chords, top note E instead of G sharp
+    r21  2026-12-27 20:22:28
+      chose: Held notes above the piano's tune, to leave its register clear
+    r22  2026-12-27 20:22:28
+      chose: Held notes below the piano's tune, to leave its register clear
+    r23  2026-12-27 20:22:28
+      chose: Repeats the piano's bass note in a long, long, short lilt, on the bow's bounce
+    r24  2026-12-27 20:22:28
+      chose: Two-note chords bouncing in the gaps the celli leave
+    r25  2026-12-27 20:22:28
+      chose: Starts at 0:32 and grows with the piano; every hit follows the piano's own eighth notes, a few milliseconds loose
+    r26  2026-12-27 20:22:28
+      chose: Joins at 0:36; from the peak each bounce has a lighter second one, then it thins out as the piano lets go
+    r27  2026-12-27 20:22:29
+      chose: The same arc, gentler, with each chord leaning in and relaxing the way bows do
+    r28  2026-12-27 20:22:29
+      chose: Darker bows throughout, opening only a little at the peak
+    r29  2026-12-27 20:22:29
+      chose: Louder throughout, and lifted a little more under the peak so it stays in front
+    r30  2026-12-27 20:22:29

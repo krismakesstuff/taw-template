@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-27 21:12
+taw credits: Coming of Age, as it stood 2026-12-27 21:21
 
-  human-directed, agent-written     1231   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1261   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -8,7 +8,7 @@ taw credits: Coming of Age, as it stood 2026-12-27 21:12
 TRACKS
   1 Piano (the person's own recording) [audio], added by Claude (r1)
     audio clips: 1 Claude (r1), a file brought in
-    automation, send a: 6 Claude (r30)
+    automation, send a: 7 Claude (r44)
     automation, vol: 7 Claude (r29)
     automation, fx a/508146572: 4 Claude (r37)
   2 Violins I [instrument], added by Claude (r2)
@@ -49,14 +49,17 @@ TRACKS
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
- 14 Bouncing Celli [instrument], added by Claude (r23)
-    notes: 44 Claude (r25)
-    automation, vol: 6 Claude (r27)
+ 14 Pizzicato Celli [instrument], added by Claude (r23)
+    notes: 44 Claude (r39)
+    automation, vol: 5 Claude (r43)
     automation, inst/648162385: 50 Claude (r33)
- 15 Bouncing Violas [instrument], added by Claude (r24)
-    notes: 124 Claude (r26)
-    automation, vol: 6 Claude (r27)
+ 15 Pizzicato Violas [instrument], added by Claude (r24)
+    notes: 92 Claude (r40)
+    automation, vol: 5 Claude (r43)
     automation, inst/648162385: 44 Claude (r33)
+ 16 Pizzicato Violins [instrument], added by Claude (r41)
+    notes: 59 Claude (r42)
+    automation, vol: 4 Claude (r43)
     Mix
     automation, vol: 5 Claude (r38)
 
@@ -97,17 +100,12 @@ REQUESTS
       chose: Repeats the piano's bass note in a long, long, short lilt, on the bow's bounce
     r24  2026-12-27 20:22:28
       chose: Two-note chords bouncing in the gaps the celli leave
-    r25  2026-12-27 20:22:28
-      chose: Starts at 0:32 and grows with the piano; every hit follows the piano's own eighth notes, a few milliseconds loose
-    r26  2026-12-27 20:22:28
-      chose: Joins at 0:36; from the peak each bounce has a lighter second one, then it thins out as the piano lets go
     r27  2026-12-27 20:22:29
       chose: The same arc, gentler, with each chord leaning in and relaxing the way bows do
     r28  2026-12-27 20:22:29
       chose: Darker bows throughout, opening only a little at the peak
     r29  2026-12-27 20:22:29
       chose: Louder throughout, and lifted a little more under the peak so it stays in front
-    r30  2026-12-27 20:22:29
 
   Claude was asked: That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.
     r31  2026-12-27 20:41:55
@@ -122,3 +120,17 @@ REQUESTS
       chose: Turns the piano's top down in the last two seconds only, where the recording has three rustles that a loud master would bring up
     r38  2026-12-27 21:12:14
       chose: The opening goes into the limiter 1 dB lower, so the build still arrives once everything is loud
+
+  Claude was asked: Do we have reverb on the piano? Also, it still feels a little muddy. I think it might be some of the strings. And additionally, I want some of the strings to kind of be bouncing, how an orchestra might do some, pizzicato type things as the energy increases.
+    r39  2026-12-27 21:20:46
+      chose: Plucked now instead of bowed: the piano's bass note in a long, long, short bounce
+    r40  2026-12-27 21:20:46
+      chose: Plucked pairs in the gaps the celli leave
+    r41  2026-12-27 21:20:47
+      chose: A new plucked part on top of the plucked celli and violas
+    r42  2026-12-27 21:20:47
+      chose: Joins at 0:38: a short figure tossed back and forth, double bounces at the peak, quick runs into 0:43 and 0:54; timed to the piano, slightly loose
+    r43  2026-12-27 21:20:47
+      chose: Grows with the build
+    r44  2026-12-27 21:20:47
+      chose: The piano's hall reverb is lighter through the build and peak, so it stays clear, and opens up again for the ending

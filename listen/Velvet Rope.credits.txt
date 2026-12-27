@@ -1,0 +1,168 @@
+taw credits: Velvet Rope, as it stood 2026-12-27 18:24
+
+  human-directed, agent-written     2507   an agent wrote it, on a person's request (below)
+
+  Counted: notes, hits, controller moves and audio clips on the playlists that play, and
+  automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
+
+TRACKS
+  1 Drums [instrument], added by Claude (r1)
+    notes: 245 Claude (r19) · 245 Claude (r29) · 245 Claude (r38) · 153 Claude (r23) · 96 Claude (r33) · 24 Claude (r13) · 3 Claude (r43)
+  2 Horns [instrument], added by Claude (r2)
+    notes: 87 Claude (r44) · 87 Claude (r46) · 87 Claude (r48) · 36 Claude (r52) · 9 Claude (r51) · 4 Claude (r58)
+  3 Kick [instrument], added by Claude (r3)
+    notes: 29 Claude (r22) · 20 Claude (r18) · 20 Claude (r28) · 20 Claude (r37) · 1 Claude (r14) · 1 Claude (r42)
+  4 808 Bass [instrument], added by Claude (r4)
+    notes: 33 Claude (r21) · 22 Claude (r17) · 22 Claude (r27) · 22 Claude (r36) · 5 Claude (r32) · 1 Claude (r41)
+    automation, vol: 6 Claude (r66)
+  5 Keys [instrument], added by Claude (r5)
+    notes: 156 Claude (r20) · 104 Claude (r15) · 104 Claude (r25) · 104 Claude (r34) · 20 Claude (r11) · 20 Claude (r30) · 5 Claude (r39)
+  6 Trumpet [instrument], added by Claude (r6)
+    notes: 22 Claude (r54) · 14 Claude (r57) · 13 Claude (r55)
+  7 Strings [instrument], added by Claude (r7)
+    notes: 30 Claude (r16) · 30 Claude (r24) · 30 Claude (r26) · 30 Claude (r35) · 15 Claude (r12) · 15 Claude (r31) · 3 Claude (r40)
+  8 Violins [instrument], added by Claude (r8)
+    notes: 50 Claude (r45) · 50 Claude (r47) · 50 Claude (r49) · 20 Claude (r50) · 9 Claude (r56) · 3 Claude (r59)
+  9 Pizzicato [instrument], added by Claude (r9)
+    notes: 54 Claude (r53)
+ 10 Chime [instrument], added by Claude (r10)
+    notes: 7 Claude (r60) · 7 Claude (r61) · 7 Claude (r62) · 4 Claude (r63) · 4 Claude (r64) · 4 Claude (r65)
+ 11 Verb [bus], added by Claude (it gave no request)
+ 12 Echo [bus], added by Claude (it gave no request)
+
+REQUESTS
+  What a person asked an agent for, and what the agent says it decided itself.
+
+  Claude was asked: Let's make a boom bap song. Should be clean and nice. We want horns and strings, with a solid 808 bass and kick. Think classy, in the club, poppin bottles. Heavyily rnb influenced. Totally song should be 2 mins long.
+    r1  2026-12-27 18:19:41
+      chose: A synthesized drum kit rather than samples.
+    r2  2026-12-27 18:19:41
+      chose: A synthesized brass section built on taw Additive.
+    r3  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern
+    r4  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups
+    r5  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook
+    r6  2026-12-27 18:21:21
+      chose: A muted-style solo line in the verse and breakdown, ad-libs in the last hook
+    r7  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars
+    r8  2026-12-27 18:21:21
+      chose: An octave countermelody that answers the horns with runs
+    r9  2026-12-27 18:21:21
+      chose: A light plucked pattern in the verse
+    r10  2026-12-27 18:21:21
+      chose: Small glassy sparkle at section starts, for the bottles
+    r11  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Intro)
+    r12  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Intro)
+    r13  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Intro)
+    r14  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern (Intro)
+    r15  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Hook 1)
+    r16  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Hook 1)
+    r17  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups (Hook 1)
+    r18  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern (Hook 1)
+    r19  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Hook 1)
+    r20  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Verse)
+    r21  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups (Verse)
+    r22  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern (Verse)
+    r23  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Verse)
+    r24  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Verse)
+    r25  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Hook 2)
+    r26  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Hook 2)
+    r27  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups (Hook 2)
+    r28  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern (Hook 2)
+    r29  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Hook 2)
+    r30  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Breakdown)
+    r31  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Breakdown)
+    r32  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups (Breakdown)
+    r33  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Breakdown)
+    r34  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Last hook)
+    r35  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Last hook)
+    r36  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups (Last hook)
+    r37  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern (Last hook)
+    r38  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Last hook)
+    r39  2026-12-27 18:21:21
+      chose: Electric piano added for the R&B feel: rootless ninth chords, Ab, G7#5b9, Cm9, Bbm9 to Eb13 in the hook (Ending)
+    r40  2026-12-27 18:21:21
+      chose: Held chords, out for the first four verse bars (Ending)
+    r41  2026-12-27 18:21:21
+      chose: C minor roots locked to the kick, with octave and fifth pickups (Ending)
+    r42  2026-12-27 18:21:21
+      chose: 808-style kick tuned to sit with the bass, in a swung boom bap pattern (Ending)
+    r43  2026-12-27 18:21:21
+      chose: Snare on 2 and 4 slightly late, swung hats, ghost notes, claps and shaker in the hooks, fills into sections (Ending)
+    r44  2026-12-27 18:21:21
+      chose: Three-part section riff in the hooks and short answers in the verse (Hook 1)
+    r45  2026-12-27 18:21:21
+      chose: An octave countermelody that answers the horns with runs (Hook 1)
+    r46  2026-12-27 18:21:21
+      chose: Three-part section riff in the hooks and short answers in the verse (Hook 2)
+    r47  2026-12-27 18:21:22
+      chose: An octave countermelody that answers the horns with runs (Hook 2)
+    r48  2026-12-27 18:21:22
+      chose: Three-part section riff in the hooks and short answers in the verse (Last hook)
+    r49  2026-12-27 18:21:22
+      chose: An octave countermelody that answers the horns with runs (Last hook)
+    r50  2026-12-27 18:21:22
+      chose: An octave countermelody that answers the horns with runs (Intro)
+    r51  2026-12-27 18:21:22
+      chose: Three-part section riff in the hooks and short answers in the verse (Intro)
+    r52  2026-12-27 18:21:22
+      chose: Three-part section riff in the hooks and short answers in the verse (Verse)
+    r53  2026-12-27 18:21:22
+      chose: A light plucked pattern in the verse (Verse)
+    r54  2026-12-27 18:21:22
+      chose: A muted-style solo line in the verse and breakdown, ad-libs in the last hook (Verse)
+    r55  2026-12-27 18:21:22
+      chose: A muted-style solo line in the verse and breakdown, ad-libs in the last hook (Breakdown)
+    r56  2026-12-27 18:21:22
+      chose: An octave countermelody that answers the horns with runs (Breakdown)
+    r57  2026-12-27 18:21:22
+      chose: A muted-style solo line in the verse and breakdown, ad-libs in the last hook (Last hook)
+    r58  2026-12-27 18:21:22
+      chose: Three-part section riff in the hooks and short answers in the verse (Ending)
+    r59  2026-12-27 18:21:22
+      chose: An octave countermelody that answers the horns with runs (Ending)
+    r60  2026-12-27 18:21:22
+      chose: Small glassy sparkle at section starts, for the bottles (Hook 1)
+    r61  2026-12-27 18:21:22
+      chose: Small glassy sparkle at section starts, for the bottles (Hook 2)
+    r62  2026-12-27 18:21:22
+      chose: Small glassy sparkle at section starts, for the bottles (Last hook)
+    r63  2026-12-27 18:21:22
+      chose: Small glassy sparkle at section starts, for the bottles (Intro)
+    r64  2026-12-27 18:21:22
+      chose: Small glassy sparkle at section starts, for the bottles (Breakdown)
+    r65  2026-12-27 18:21:22
+      chose: Small glassy sparkle at section starts, for the bottles (Ending)
+    r66  2026-12-27 18:23:39
+      chose: The 808 steps back in the breakdown so the last hook lands

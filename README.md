@@ -1,6 +1,6 @@
-# Song name
+# Velvet Rope
 
-One line about it.
+A clean, classy boom bap instrumental with an R&B heart: horns, strings, an 808 and a swung kick. 90 BPM, C minor, two minutes.
 
 - **Listen:** the mp3s are in [`listen/`](listen)
 - **Who made it:** taw's credits sit beside each mp3: who made each part, what was asked for, and

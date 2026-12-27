@@ -48,7 +48,7 @@
       "pluginState": "plugins/01-taw_Drums.state",
       "by": "Claude",
       "req": "r1",
-      "pluginEdits": 6,
+      "pluginEdits": 7,
       "pluginPreset": "punch-kit",
       "children": [
         {
@@ -63,7 +63,7 @@
         {
           "type": "SEND",
           "slot": "a",
-          "db": -13.0,
+          "db": -9.0,
           "to": 3
         },
         {
@@ -5285,14 +5285,14 @@
       "mute": false,
       "solo": false,
       "monitor": false,
-      "gainDb": -8.0,
+      "gainDb": -4.0,
       "uid": "t2",
       "plugin": "VST3-taw Additive-5536e707-daacc7ad",
       "pluginName": "taw Additive",
       "pluginState": "plugins/02-taw_Additive.state",
       "by": "Claude",
       "req": "r2",
-      "pluginEdits": 5,
+      "pluginEdits": 6,
       "pluginPreset": "wide-saw-lead",
       "out": 2,
       "children": [
@@ -6929,6 +6929,12 @@
               "req": "r113"
             }
           ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -12.0,
+          "to": 1
         }
       ]
     },
@@ -9423,14 +9429,14 @@
       "mute": false,
       "solo": false,
       "monitor": false,
-      "gainDb": -17.0,
+      "gainDb": -15.5,
       "uid": "t7",
       "plugin": "VST3-taw Grain-883f6786-daaccdbb",
       "pluginName": "taw Grain",
       "pluginState": "plugins/07-taw_Grain.state",
       "by": "Claude",
       "req": "r7",
-      "pluginEdits": 3,
+      "pluginEdits": 4,
       "pluginPreset": "bowed-strings",
       "pan": -0.12,
       "out": 2,
@@ -13007,14 +13013,14 @@
       "mute": false,
       "solo": false,
       "monitor": false,
-      "gainDb": -11.0,
+      "gainDb": -9.0,
       "uid": "t8",
       "plugin": "VST3-taw Additive-5536e707-daacc7ad",
       "pluginName": "taw Additive",
       "pluginState": "plugins/08-taw_Additive.state",
       "by": "Claude",
       "req": "r8",
-      "pluginEdits": 3,
+      "pluginEdits": 4,
       "pluginPreset": "wide-saw-lead",
       "out": 2,
       "pan": 0.15,
@@ -14414,6 +14420,12 @@
               "req": "r116"
             }
           ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -9.0,
+          "to": 1
         }
       ]
     },
@@ -14451,14 +14463,14 @@
       "mute": false,
       "solo": false,
       "monitor": false,
-      "gainDb": -13.0,
+      "gainDb": -12.0,
       "uid": "t13",
       "plugin": "VST3-taw Grain-883f6786-daaccdbb",
       "pluginName": "taw Grain",
       "pluginState": "plugins/08-taw_Grain.state",
       "by": "Claude",
       "req": "r67",
-      "pluginEdits": 2,
+      "pluginEdits": 3,
       "pluginPreset": "grain-piano",
       "out": 2,
       "pan": 0.0,
@@ -21301,7 +21313,7 @@
       "pluginState": "plugins/09-taw_Grain.state",
       "by": "Claude",
       "req": "r68",
-      "pluginEdits": 2,
+      "pluginEdits": 3,
       "out": 2,
       "children": [
         {
@@ -22344,6 +22356,12 @@
               "req": "r114"
             }
           ]
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -18.0,
+          "to": 1
         }
       ]
     },
@@ -22356,7 +22374,7 @@
       "mute": false,
       "solo": false,
       "monitor": false,
-      "gainDb": 0.0,
+      "gainDb": 1.5,
       "uid": "t15",
       "busId": 2,
       "by": "Claude",
@@ -22369,7 +22387,7 @@
           "plugin": "VST3-taw Delay-629d37e-daaccaae",
           "pluginName": "taw Delay",
           "pluginState": "plugins/10-taw_Delay.state",
-          "pluginEdits": 2
+          "pluginEdits": 3
         },
         {
           "type": "INSERT",
@@ -22377,7 +22395,7 @@
           "plugin": "VST3-taw EQ-6133d107-daaccbba",
           "pluginName": "taw EQ",
           "pluginState": "plugins/10-taw_EQ.state",
-          "pluginEdits": 2
+          "pluginEdits": 3
         },
         {
           "type": "INSERT",
@@ -22392,7 +22410,7 @@
         {
           "type": "SEND",
           "slot": "a",
-          "db": -20.0,
+          "db": -9.0,
           "to": 1
         },
         {

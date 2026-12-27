@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-27 20:57
+taw credits: Coming of Age, as it stood 2026-12-27 21:12
 
-  human-directed, agent-written     1406   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1231   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -10,14 +10,14 @@ TRACKS
     audio clips: 1 Claude (r1), a file brought in
     automation, send a: 6 Claude (r30)
     automation, vol: 7 Claude (r29)
-    automation, fx a/508146572: 4 Claude (r41)
+    automation, fx a/508146572: 4 Claude (r37)
   2 Violins I [instrument], added by Claude (r2)
     notes: 8 Claude (r19)
     automation, vol: 22 Claude (r27)
     automation, inst/648162385: 40 Claude (r33)
   3 Violins High [instrument], added by Claude (r2)
-    notes: 10 Claude (r39)
-    automation, vol: 11 Claude (r40)
+    notes: 10 Claude (r20)
+    automation, vol: 13 Claude (r31)
     automation, inst/648162385: 76 Claude (r33)
   4 Violins II [instrument], added by Claude (r2)
     notes: 11 Claude (r21)
@@ -44,8 +44,8 @@ TRACKS
     automation, inst/648162385: 74 Claude (r33)
  10 Amp Air [instrument], added by Claude (r4)
     notes: 14 Claude (r14)
-    automation, vol: 7 Claude (r37)
-    automation, inst/648162385: 68 Claude (r38)
+    automation, vol: 8 Claude (r32)
+    automation, inst/798419949: 68 Claude (r33)
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
@@ -57,14 +57,8 @@ TRACKS
     notes: 124 Claude (r26)
     automation, vol: 6 Claude (r27)
     automation, inst/648162385: 44 Claude (r33)
- 16 Singing Violins [instrument], added by Claude (r42)
-    notes: 29 Claude (r43)
-    automation, vol: 10 Claude (r44)
-    automation, inst/648162385: 52 Claude (r45)
- 17 Singing Violas [instrument], added by Claude (r46)
-    notes: 30 Claude (r47)
-    automation, vol: 10 Claude (r48)
-    automation, inst/648162385: 52 Claude (r49)
+    Mix
+    automation, vol: 5 Claude (r38)
 
 REQUESTS
   What a person asked an agent for, and what the agent says it decided itself.
@@ -93,6 +87,8 @@ REQUESTS
   Claude was asked: That's a good first pass! I think we are following piano too closely as it gets bigger. Also the arps need to be way quieter and we need to keep the piano louder in the mix. Also the first high synth that comes still sound still off pitch from the piano, maybe we need to have a detuner modulation with an lfo. It's not supposed to be pretty in pitch, but not too far out because that'll sound bad. We also, when we're following the piano, just stick with the bass notes. And let's also add some moving, bouncing strings as the energy increases to help with that build. It doesn't have to be percussion, but it can be. And we just need everything to sound softer and more organic. Right now they still sound really cheesy synth. So we can use reverb, delay. We just want to really blend and turn this into an atmosphere that sounds like it's coming from an orchestra.
     r19  2026-12-27 20:22:28
       chose: No longer plays the tune: one slow arch of its own, a note to each chord, stepping up to a high B and back
+    r20  2026-12-27 20:22:28
+      chose: Slower and lower than before: notes common to neighbouring chords, top note E instead of G sharp
     r21  2026-12-27 20:22:28
       chose: Held notes above the piano's tune, to leave its register clear
     r22  2026-12-27 20:22:28
@@ -114,22 +110,15 @@ REQUESTS
     r30  2026-12-27 20:22:29
 
   Claude was asked: That's much better. And the only part that is still a little harsh is at the very end. There's that high synth. I think we could bring that down just a bit, or maybe lower the filter on it. I think we can also automate filters on those synths. They sound good now, but we can just give them a little more life with some automation. And also, yes, let's add a very soft but thumping and exciting drums to the build up section.
+    r31  2026-12-27 20:41:55
+      chose: About 4 dB lower by the last chord
+    r32  2026-12-27 20:41:55
+      chose: The airy layer held most of the harsh top at the end, so it comes down too
     r33  2026-12-27 20:41:55
       chose: A slow filter sweep that never lines up with the other parts, over an arc that opens to the peak and closes by the last chord
 
-  Claude was asked: Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.
-    r37, r40  2026-12-27 20:56:41
-    r38, r45, r49  2026-12-27 20:56:41
-      chose: A slow filter sweep, opening to the peak and closing by the last chord
-    r39  2026-12-27 20:56:41
-      chose: Rounder triangle tone with an octave below under it; steps down an octave for the ending instead of holding the high E
-    r41  2026-12-27 20:56:41
-      chose: The recording has three short rustles under its last chord; the top is turned down just there. The rest of the piano isn't touched
-    r42, r46  2026-12-27 20:56:41
-      chose: A warm, rounded string sound: a dark saw over a triangle
-    r43  2026-12-27 20:56:41
-      chose: The right hand's shape with fewer notes, a little behind the piano, sometimes a third above it, climbing to C sharp before the release
-    r44, r48  2026-12-27 20:56:42
-      chose: Starts almost hidden and grows with the build, then leaves with the piano
-    r47  2026-12-27 20:56:42
-      chose: Harmony under that line, mostly thirds and sixths, entering just after it
+  Claude was asked: Okay, I actually liked the version before, so let's go back to that version and just remove the drums, and let's make a couple mix tweaks. Let's add some EQ and compression on the actual piano track. It feels a little muddy and I think it's masking some of the other sounds. And let's also put a limiter on the mix bus and just get it loud and sounding better.
+    r37  2026-12-27 21:12:14
+      chose: Turns the piano's top down in the last two seconds only, where the recording has three rustles that a loud master would bring up
+    r38  2026-12-27 21:12:14
+      chose: The opening goes into the limiter 1 dB lower, so the build still arrives once everything is loud

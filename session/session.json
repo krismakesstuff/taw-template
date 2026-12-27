@@ -17,7 +17,7 @@
   "countIn": 4,
   "lowLatencyMax": 256,
   "countInWhen": "rec",
-  "mixDb": -1.0,
+  "mixDb": -2.0,
   "mixMute": false,
   "loop": false,
   "loopStart": 0,
@@ -30,7 +30,9 @@
   "videoShown": true,
   "videoFollow": false,
   "creditsFrom": "2026-12-27",
-  "nextTrackId": 19,
+  "nextTrackId": 17,
+  "laneParams": "vol",
+  "lanes": true,
   "children": [
     {
       "type": "TRACK",
@@ -175,6 +177,14 @@
           "pluginEdits": 1
         },
         {
+          "type": "INSERT",
+          "slot": "b",
+          "plugin": "VST3-taw Compressor-3e39b76e-daacc9b8",
+          "pluginName": "taw Compressor",
+          "pluginState": "plugins/01-taw_Compressor.state",
+          "pluginEdits": 1
+        },
+        {
           "type": "AUTO",
           "param": "fx a/508146572",
           "children": [
@@ -183,28 +193,28 @@
               "beat": 0.0,
               "val": 0.5,
               "by": "Claude",
-              "req": "r41"
+              "req": "r37"
             },
             {
               "type": "POINT",
               "beat": 65.900000000000006,
               "val": 0.5,
               "by": "Claude",
-              "req": "r41"
+              "req": "r37"
             },
             {
               "type": "POINT",
               "beat": 66.349999999999994,
-              "val": 0.119999997317791,
+              "val": 0.100000001490116,
               "by": "Claude",
-              "req": "r41"
+              "req": "r37"
             },
             {
               "type": "POINT",
               "beat": 68.599999999999994,
-              "val": 0.119999997317791,
+              "val": 0.100000001490116,
               "by": "Claude",
-              "req": "r41"
+              "req": "r37"
             }
           ]
         }
@@ -815,7 +825,7 @@
       "pluginState": "plugins/03-taw_Additive.state",
       "by": "Claude",
       "req": "r2",
-      "pluginEdits": 3,
+      "pluginEdits": 2,
       "laneParams": "vol\ninst/648162385",
       "lanes": true,
       "children": [
@@ -823,7 +833,7 @@
           "type": "MIDICLIP",
           "beat": 11.0,
           "offset": 0.0,
-          "len": 57.049999999999997,
+          "len": 57.028999999999996,
           "by": "Claude",
           "req": "r11",
           "children": [
@@ -832,90 +842,90 @@
               "beat": 0.0,
               "len": 6.65,
               "pitch": 83,
-              "vel": 46,
+              "vel": 48,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 13.1,
+              "beat": 13.154999999999999,
               "len": 10.0,
               "pitch": 83,
-              "vel": 50,
+              "vel": 48,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 22.649999999999999,
+              "beat": 22.652999999999999,
               "len": 5.05,
               "pitch": 85,
-              "vel": 58,
+              "vel": 62,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 27.25,
+              "beat": 27.169,
               "len": 4.99,
               "pitch": 83,
-              "vel": 64,
+              "vel": 60,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 31.789999999999999,
+              "beat": 31.728999999999999,
               "len": 2.71,
               "pitch": 85,
-              "vel": 74,
+              "vel": 73,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
               "beat": 34.049999999999997,
               "len": 2.75,
               "pitch": 87,
-              "vel": 78,
+              "vel": 81,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 36.350000000000001,
+              "beat": 36.308999999999997,
               "len": 9.56,
               "pitch": 88,
-              "vel": 84,
+              "vel": 83,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 45.460000000000001,
-              "len": 4.22,
+              "beat": 45.448,
+              "len": 3.09,
+              "pitch": 88,
+              "vel": 66,
+              "by": "Claude",
+              "req": "r20"
+            },
+            {
+              "type": "NOTE",
+              "beat": 48.085000000000001,
+              "len": 5.96,
               "pitch": 83,
-              "vel": 62,
+              "vel": 49,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             },
             {
               "type": "NOTE",
-              "beat": 49.229999999999997,
-              "len": 4.83,
-              "pitch": 76,
-              "vel": 50,
-              "by": "Claude",
-              "req": "r39"
-            },
-            {
-              "type": "NOTE",
-              "beat": 53.609999999999999,
+              "beat": 53.588999999999999,
               "len": 3.44,
-              "pitch": 76,
-              "vel": 42,
+              "pitch": 88,
+              "vel": 44,
               "by": "Claude",
-              "req": "r39"
+              "req": "r20"
             }
           ]
         },
@@ -938,79 +948,93 @@
             {
               "type": "POINT",
               "beat": 11.0,
-              "val": -24.0,
+              "val": -22.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 14.0,
-              "val": -19.0,
+              "val": -17.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 17.399999999999999,
-              "val": -25.0,
+              "val": -23.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 24.399999999999999,
-              "val": -22.0,
+              "val": -20.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 29.300000000000001,
-              "val": -20.0,
+              "val": -18.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 38.5,
-              "val": -17.0,
+              "val": -15.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 43.0,
-              "val": -14.0,
+              "val": -12.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 52.0,
-              "val": -12.0,
+              "val": -10.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 56.700000000000003,
-              "val": -14.0,
+              "val": -11.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             },
             {
               "type": "POINT",
-              "beat": 60.5,
-              "val": -19.0,
+              "beat": 59.399999999999999,
+              "val": -16.5,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": -18.0,
+              "by": "Claude",
+              "req": "r31"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.900000000000006,
+              "val": -21.0,
+              "by": "Claude",
+              "req": "r31"
             },
             {
               "type": "POINT",
               "beat": 67.900000000000006,
-              "val": -23.0,
+              "val": -26.0,
               "by": "Claude",
-              "req": "r40"
+              "req": "r31"
             }
           ]
         },
@@ -1596,7 +1620,7 @@
       "pluginState": "plugins/04-taw_Grain.state",
       "by": "Claude",
       "req": "r2",
-      "pluginEdits": 4,
+      "pluginEdits": 3,
       "pluginPreset": "bowed-strings",
       "laneParams": "vol\ninst/798419949",
       "lanes": true,
@@ -2473,7 +2497,7 @@
       "pluginState": "plugins/05-taw_Grain.state",
       "by": "Claude",
       "req": "r2",
-      "pluginEdits": 4,
+      "pluginEdits": 3,
       "pluginPreset": "bowed-strings",
       "laneParams": "vol\ninst/798419949",
       "lanes": true,
@@ -6418,7 +6442,7 @@
       "pluginState": "plugins/09-taw_Additive.state",
       "by": "Claude",
       "req": "r3",
-      "pluginEdits": 3,
+      "pluginEdits": 2,
       "laneParams": "vol\ninst/648162385",
       "lanes": true,
       "children": [
@@ -7272,14 +7296,14 @@
       "monitor": false,
       "gainDb": 0.0,
       "uid": "t10",
-      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
-      "pluginName": "taw Additive",
-      "pluginState": "plugins/10-taw_Additive.state",
+      "plugin": "VST3-taw Grain-883f6786-daaccdbb",
+      "pluginName": "taw Grain",
+      "pluginState": "plugins/10-taw_Grain.state",
       "by": "Claude",
       "req": "r4",
-      "pluginEdits": 4,
+      "pluginEdits": 3,
       "pluginPreset": "harmonic-haze",
-      "laneParams": "vol\ninst/798419949\ninst/648162385",
+      "laneParams": "vol\ninst/798419949",
       "lanes": true,
       "children": [
         {
@@ -7431,537 +7455,540 @@
             {
               "type": "POINT",
               "beat": 17.0,
-              "val": -17.0,
+              "val": -19.0,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 24.399999999999999,
-              "val": -13.0,
+              "val": -15.0,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 43.0,
-              "val": -9.0,
+              "val": -11.0,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 56.700000000000003,
-              "val": -10.0,
+              "val": -11.0,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 60.5,
-              "val": -15.0,
+              "val": -14.5,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
+            },
+            {
+              "type": "POINT",
+              "beat": 63.0,
+              "val": -15.5,
+              "by": "Claude",
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 64.900000000000006,
-              "val": -19.0,
+              "val": -18.0,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
             },
             {
               "type": "POINT",
               "beat": 68.0,
               "val": -24.0,
               "by": "Claude",
-              "req": "r37"
+              "req": "r32"
             }
           ]
         },
         {
           "type": "AUTO",
-          "param": "inst/798419949"
-        },
-        {
-          "type": "AUTO",
-          "param": "inst/648162385",
+          "param": "inst/798419949",
           "children": [
             {
               "type": "POINT",
               "beat": 17.0,
-              "val": 0.257999986410141,
+              "val": 0.630999982357025,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 17.75,
-              "val": 0.247999995946884,
+              "val": 0.623000025749207,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 18.5,
-              "val": 0.31700000166893,
+              "val": 0.674000024795532,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 19.25,
-              "val": 0.419999986886978,
+              "val": 0.75,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 20.0,
-              "val": 0.479000002145767,
+              "val": 0.792999982833862,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 20.75,
-              "val": 0.455000013113022,
+              "val": 0.774999976158142,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 21.5,
-              "val": 0.384999990463257,
+              "val": 0.721000015735626,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 22.25,
-              "val": 0.331999987363815,
+              "val": 0.680000007152557,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 23.0,
-              "val": 0.326999992132187,
+              "val": 0.675000011920929,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 23.75,
-              "val": 0.347000002861023,
+              "val": 0.689999997615814,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 24.5,
-              "val": 0.360000014305115,
+              "val": 0.699000000953674,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 25.25,
-              "val": 0.36599999666214,
+              "val": 0.702000021934509,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 26.0,
-              "val": 0.393999993801117,
+              "val": 0.722000002861023,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 26.75,
-              "val": 0.453000009059906,
+              "val": 0.764999985694885,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 27.5,
-              "val": 0.503000020980835,
+              "val": 0.801999986171722,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 28.25,
-              "val": 0.492000013589859,
+              "val": 0.792999982833862,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 29.0,
-              "val": 0.414000004529953,
+              "val": 0.734000027179718,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 29.75,
-              "val": 0.328000009059906,
+              "val": 0.667999982833862,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 30.5,
-              "val": 0.305999994277954,
+              "val": 0.651000022888184,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 31.25,
-              "val": 0.367000013589859,
+              "val": 0.694999992847443,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 32.0,
-              "val": 0.456000000238419,
+              "val": 0.762000024318695,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 32.75,
-              "val": 0.508000016212463,
+              "val": 0.799000024795532,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 33.5,
-              "val": 0.503000020980835,
+              "val": 0.795000016689301,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 34.25,
-              "val": 0.474999994039536,
+              "val": 0.773000001907349,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 35.0,
-              "val": 0.46000000834465,
+              "val": 0.760999977588654,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 35.75,
-              "val": 0.456000000238419,
+              "val": 0.757000029087067,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 36.5,
-              "val": 0.435000002384186,
+              "val": 0.74099999666214,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 37.25,
-              "val": 0.395999997854233,
+              "val": 0.709999978542328,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 38.0,
-              "val": 0.375999987125397,
+              "val": 0.694999992847443,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 38.75,
-              "val": 0.418999999761581,
+              "val": 0.726999998092651,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 39.5,
-              "val": 0.512000024318695,
+              "val": 0.797999978065491,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 40.25,
-              "val": 0.587000012397766,
+              "val": 0.855000019073486,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 41.0,
-              "val": 0.584999978542328,
+              "val": 0.853999972343445,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 41.75,
-              "val": 0.50900000333786,
+              "val": 0.797999978065491,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 42.5,
-              "val": 0.426999986171722,
+              "val": 0.736999988555908,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 43.25,
-              "val": 0.40200001001358,
+              "val": 0.718999981880188,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 44.0,
-              "val": 0.437999993562698,
+              "val": 0.745999991893768,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 44.75,
-              "val": 0.486999988555908,
+              "val": 0.783999979496002,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 45.5,
-              "val": 0.513999998569489,
+              "val": 0.805000007152557,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 46.25,
-              "val": 0.526000022888184,
+              "val": 0.814000010490417,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 47.0,
-              "val": 0.547999978065491,
+              "val": 0.832000017166138,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 47.75,
-              "val": 0.580999970436096,
+              "val": 0.85699999332428,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 48.5,
-              "val": 0.586000025272369,
+              "val": 0.861999988555908,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 49.25,
-              "val": 0.53600001335144,
+              "val": 0.824999988079071,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 50.0,
-              "val": 0.456000000238419,
+              "val": 0.765999972820282,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 50.75,
-              "val": 0.41499999165535,
+              "val": 0.736000001430511,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 51.5,
-              "val": 0.456999987363815,
+              "val": 0.76800000667572,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 52.25,
-              "val": 0.555999994277954,
+              "val": 0.842999994754791,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 53.0,
-              "val": 0.635999977588654,
+              "val": 0.902999997138977,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 53.75,
-              "val": 0.64300000667572,
+              "val": 0.910000026226044,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 54.5,
-              "val": 0.574000000953674,
+              "val": 0.859000027179718,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 55.25,
-              "val": 0.495000004768372,
+              "val": 0.800000011920929,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 56.0,
-              "val": 0.449999988079071,
+              "val": 0.767000019550323,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 56.75,
-              "val": 0.425000011920929,
+              "val": 0.749000012874603,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 57.5,
-              "val": 0.39300000667572,
+              "val": 0.725000023841858,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 58.25,
-              "val": 0.354999989271164,
+              "val": 0.698000013828278,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 59.0,
-              "val": 0.344999998807907,
+              "val": 0.690999984741211,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 59.75,
-              "val": 0.379000008106232,
+              "val": 0.722000002861023,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 60.5,
-              "val": 0.414000004529953,
+              "val": 0.746999979019165,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 61.25,
-              "val": 0.400000005960464,
+              "val": 0.734000027179718,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 62.0,
-              "val": 0.337000012397766,
+              "val": 0.684000015258789,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 62.75,
-              "val": 0.272000014781952,
+              "val": 0.632000029087067,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 63.5,
-              "val": 0.245000004768372,
+              "val": 0.609000027179718,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 64.25,
-              "val": 0.248999997973442,
+              "val": 0.609000027179718,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 65.0,
-              "val": 0.254000008106232,
+              "val": 0.60699999332428,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 65.75,
-              "val": 0.248999997973442,
+              "val": 0.596000015735626,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 66.5,
-              "val": 0.236000001430511,
+              "val": 0.579999983310699,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             },
             {
               "type": "POINT",
               "beat": 67.25,
-              "val": 0.219999998807907,
+              "val": 0.560999989509583,
               "by": "Claude",
-              "req": "r38"
+              "req": "r33"
             }
           ]
         }
@@ -7988,7 +8015,7 @@
           "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
           "pluginName": "taw Reverb",
           "pluginState": "plugins/11-taw_Reverb.state",
-          "pluginEdits": 4,
+          "pluginEdits": 3,
           "pluginPreset": "large-hall"
         }
       ]
@@ -8014,7 +8041,7 @@
           "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
           "pluginName": "taw Reverb",
           "pluginState": "plugins/12-taw_Reverb.state",
-          "pluginEdits": 3,
+          "pluginEdits": 2,
           "pluginPreset": "pad-wash"
         }
       ]
@@ -8040,7 +8067,7 @@
           "plugin": "VST3-taw Delay-629d37e-daaccaae",
           "pluginName": "taw Delay",
           "pluginState": "plugins/13-taw_Delay.state",
-          "pluginEdits": 2
+          "pluginEdits": 1
         },
         {
           "type": "SEND",
@@ -10471,1571 +10498,6 @@
       ]
     },
     {
-      "type": "TRACK",
-      "kind": "instrument",
-      "name": "Singing Violins",
-      "input": 0,
-      "armed": false,
-      "mute": false,
-      "solo": false,
-      "monitor": false,
-      "gainDb": 0.0,
-      "uid": "t17",
-      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
-      "pluginName": "taw Additive",
-      "pluginState": "plugins/16-taw_Additive.state",
-      "by": "Claude",
-      "req": "r42",
-      "pluginEdits": 1,
-      "pan": -0.25,
-      "laneParams": "vol\ninst/648162385",
-      "lanes": true,
-      "children": [
-        {
-          "type": "MIDICLIP",
-          "beat": 30.0,
-          "offset": 0.0,
-          "len": 38.0,
-          "by": "Claude",
-          "req": "r43",
-          "children": [
-            {
-              "type": "NOTE",
-              "beat": 0.027,
-              "len": 0.65,
-              "pitch": 64,
-              "vel": 68,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 0.561,
-              "len": 1.9,
-              "pitch": 68,
-              "vel": 65,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 2.409,
-              "len": 0.65,
-              "pitch": 66,
-              "vel": 65,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 2.917,
-              "len": 2.65,
-              "pitch": 68,
-              "vel": 73,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 5.512,
-              "len": 0.9,
-              "pitch": 66,
-              "vel": 70,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 6.267,
-              "len": 1.55,
-              "pitch": 64,
-              "vel": 69,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 7.748,
-              "len": 1.0,
-              "pitch": 68,
-              "vel": 73,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 8.696,
-              "len": 1.5,
-              "pitch": 64,
-              "vel": 79,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 10.166,
-              "len": 0.9,
-              "pitch": 69,
-              "vel": 80,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 10.903,
-              "len": 0.9,
-              "pitch": 66,
-              "vel": 78,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 11.744,
-              "len": 1.49,
-              "pitch": 68,
-              "vel": 77,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 13.170999999999999,
-              "len": 1.51,
-              "pitch": 66,
-              "vel": 78,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 14.602,
-              "len": 0.9,
-              "pitch": 70,
-              "vel": 85,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 15.452999999999999,
-              "len": 1.15,
-              "pitch": 71,
-              "vel": 80,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 16.513999999999999,
-              "len": 1.35,
-              "pitch": 68,
-              "vel": 84,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 17.744,
-              "len": 1.55,
-              "pitch": 71,
-              "vel": 88,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 19.210999999999999,
-              "len": 1.75,
-              "pitch": 68,
-              "vel": 88,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 20.863,
-              "len": 0.95,
-              "pitch": 69,
-              "vel": 91,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 21.661999999999999,
-              "len": 0.64,
-              "pitch": 68,
-              "vel": 86,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 22.256,
-              "len": 0.85,
-              "pitch": 64,
-              "vel": 87,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 23.059999999999999,
-              "len": 0.9,
-              "pitch": 70,
-              "vel": 88,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 23.861999999999998,
-              "len": 0.71,
-              "pitch": 68,
-              "vel": 95,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 24.451000000000001,
-              "len": 0.85,
-              "pitch": 69,
-              "vel": 91,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 25.224,
-              "len": 1.05,
-              "pitch": 73,
-              "vel": 89,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 26.216999999999999,
-              "len": 2.083,
-              "pitch": 71,
-              "vel": 88,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 28.335999999999999,
-              "len": 0.85,
-              "pitch": 69,
-              "vel": 69,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 29.065999999999999,
-              "len": 1.1,
-              "pitch": 68,
-              "vel": 64,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 30.100999999999999,
-              "len": 0.95,
-              "pitch": 64,
-              "vel": 60,
-              "by": "Claude",
-              "req": "r43"
-            },
-            {
-              "type": "NOTE",
-              "beat": 30.98,
-              "len": 7.02,
-              "pitch": 59,
-              "vel": 64,
-              "by": "Claude",
-              "req": "r43"
-            }
-          ]
-        },
-        {
-          "type": "INSERT",
-          "slot": "a",
-          "plugin": "VST3-taw EQ-6133d107-daaccbba",
-          "pluginName": "taw EQ",
-          "pluginState": "plugins/16-taw_EQ_2.state",
-          "pluginEdits": 1
-        },
-        {
-          "type": "INSERT",
-          "slot": "b",
-          "plugin": "VST3-taw Delay-629d37e-daaccaae",
-          "pluginName": "taw Delay",
-          "pluginState": "plugins/16-taw_Delay.state",
-          "pluginEdits": 2,
-          "pluginPreset": "doubler"
-        },
-        {
-          "type": "INSERT",
-          "slot": "c",
-          "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
-          "pluginName": "taw Reverb",
-          "pluginState": "plugins/16-taw_Reverb_2.state",
-          "pluginEdits": 2,
-          "pluginPreset": "chamber"
-        },
-        {
-          "type": "SEND",
-          "slot": "a",
-          "db": -1.0,
-          "to": 1
-        },
-        {
-          "type": "SEND",
-          "slot": "b",
-          "db": -14.0,
-          "to": 3
-        },
-        {
-          "type": "AUTO",
-          "param": "vol",
-          "children": [
-            {
-              "type": "POINT",
-              "beat": 29.800000000000001,
-              "val": -13.0,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 34.0,
-              "val": -11.0,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 38.5,
-              "val": -10.0,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 43.0,
-              "val": -9.0,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 47.600000000000001,
-              "val": -8.5,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 55.200000000000003,
-              "val": -7.5,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 56.700000000000003,
-              "val": -8.5,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 60.5,
-              "val": -14.0,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 64.900000000000006,
-              "val": -16.0,
-              "by": "Claude",
-              "req": "r44"
-            },
-            {
-              "type": "POINT",
-              "beat": 67.900000000000006,
-              "val": -21.0,
-              "by": "Claude",
-              "req": "r44"
-            }
-          ]
-        },
-        {
-          "type": "AUTO",
-          "param": "inst/648162385",
-          "children": [
-            {
-              "type": "POINT",
-              "beat": 29.0,
-              "val": 0.27700001001358,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 29.75,
-              "val": 0.287999987602234,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 30.5,
-              "val": 0.287999987602234,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 31.25,
-              "val": 0.291000008583069,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 32.0,
-              "val": 0.296999990940094,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 32.75,
-              "val": 0.293000012636185,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 33.5,
-              "val": 0.270999997854233,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 34.25,
-              "val": 0.24600000679493,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 35.0,
-              "val": 0.243000000715256,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 35.75,
-              "val": 0.27700001001358,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 36.5,
-              "val": 0.328999996185303,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 37.25,
-              "val": 0.363999992609024,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 38.0,
-              "val": 0.358999997377396,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 38.75,
-              "val": 0.326999992132187,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 39.5,
-              "val": 0.296999990940094,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 40.25,
-              "val": 0.291000008583069,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 41.0,
-              "val": 0.305000007152557,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 41.75,
-              "val": 0.319000005722046,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 42.5,
-              "val": 0.326999992132187,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 43.25,
-              "val": 0.337000012397766,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 44.0,
-              "val": 0.361000001430511,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 44.75,
-              "val": 0.391000002622604,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 45.5,
-              "val": 0.40200001001358,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 46.25,
-              "val": 0.381000012159348,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 47.0,
-              "val": 0.340000003576279,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 47.75,
-              "val": 0.314000010490417,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 48.5,
-              "val": 0.326999992132187,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 49.25,
-              "val": 0.370999991893768,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 50.0,
-              "val": 0.41499999165535,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 50.75,
-              "val": 0.43299999833107,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 51.5,
-              "val": 0.425000011920929,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 52.25,
-              "val": 0.41100001335144,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 53.0,
-              "val": 0.407000005245209,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 53.75,
-              "val": 0.407999992370605,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 54.5,
-              "val": 0.400999993085861,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 55.25,
-              "val": 0.379999995231628,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 56.0,
-              "val": 0.352999985218048,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 56.75,
-              "val": 0.354000002145767,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 57.5,
-              "val": 0.375,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 58.25,
-              "val": 0.386000007390976,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 59.0,
-              "val": 0.358999997377396,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 59.75,
-              "val": 0.296999990940094,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 60.5,
-              "val": 0.246999993920326,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 61.25,
-              "val": 0.229000002145767,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 62.0,
-              "val": 0.232999995350838,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 62.75,
-              "val": 0.238000005483627,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 63.5,
-              "val": 0.232999995350838,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 64.25,
-              "val": 0.222000002861023,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 65.0,
-              "val": 0.210999995470047,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 65.75,
-              "val": 0.202000007033348,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 66.5,
-              "val": 0.19200000166893,
-              "by": "Claude",
-              "req": "r45"
-            },
-            {
-              "type": "POINT",
-              "beat": 67.25,
-              "val": 0.181999996304512,
-              "by": "Claude",
-              "req": "r45"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "TRACK",
-      "kind": "instrument",
-      "name": "Singing Violas",
-      "input": 0,
-      "armed": false,
-      "mute": false,
-      "solo": false,
-      "monitor": false,
-      "gainDb": 0.0,
-      "uid": "t18",
-      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
-      "pluginName": "taw Additive",
-      "pluginState": "plugins/17-taw_Additive.state",
-      "by": "Claude",
-      "req": "r46",
-      "pluginEdits": 1,
-      "pan": 0.22,
-      "laneParams": "vol\ninst/648162385",
-      "lanes": true,
-      "children": [
-        {
-          "type": "MIDICLIP",
-          "beat": 30.0,
-          "offset": 0.0,
-          "len": 39.0,
-          "by": "Claude",
-          "req": "r47",
-          "children": [
-            {
-              "type": "NOTE",
-              "beat": 0.056,
-              "len": 0.65,
-              "pitch": 59,
-              "vel": 66,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 0.651,
-              "len": 1.9,
-              "pitch": 64,
-              "vel": 64,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 2.456,
-              "len": 0.65,
-              "pitch": 59,
-              "vel": 67,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 2.964,
-              "len": 2.65,
-              "pitch": 64,
-              "vel": 66,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 5.504,
-              "len": 2.246,
-              "pitch": 61,
-              "vel": 77,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 7.818,
-              "len": 1.0,
-              "pitch": 64,
-              "vel": 75,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 8.759,
-              "len": 1.5,
-              "pitch": 59,
-              "vel": 72,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 10.16,
-              "len": 0.9,
-              "pitch": 61,
-              "vel": 80,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 11.026,
-              "len": 0.9,
-              "pitch": 59,
-              "vel": 78,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 11.813000000000001,
-              "len": 1.49,
-              "pitch": 64,
-              "vel": 83,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 13.193,
-              "len": 1.51,
-              "pitch": 61,
-              "vel": 82,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 14.667999999999999,
-              "len": 0.9,
-              "pitch": 66,
-              "vel": 87,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 15.497,
-              "len": 1.15,
-              "pitch": 68,
-              "vel": 80,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 16.568999999999999,
-              "len": 1.35,
-              "pitch": 63,
-              "vel": 82,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 17.818999999999999,
-              "len": 1.55,
-              "pitch": 68,
-              "vel": 87,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 19.236000000000001,
-              "len": 1.75,
-              "pitch": 64,
-              "vel": 90,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 20.866,
-              "len": 0.95,
-              "pitch": 61,
-              "vel": 85,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 21.73,
-              "len": 0.64,
-              "pitch": 64,
-              "vel": 91,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 22.300000000000001,
-              "len": 0.85,
-              "pitch": 61,
-              "vel": 88,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 23.067,
-              "len": 0.9,
-              "pitch": 66,
-              "vel": 95,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 23.872,
-              "len": 1.378,
-              "pitch": 64,
-              "vel": 89,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 25.273,
-              "len": 1.05,
-              "pitch": 69,
-              "vel": 96,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 26.263000000000002,
-              "len": 0.76,
-              "pitch": 66,
-              "vel": 88,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 26.890999999999998,
-              "len": 1.54,
-              "pitch": 68,
-              "vel": 96,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 28.414999999999999,
-              "len": 0.85,
-              "pitch": 61,
-              "vel": 73,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 29.128,
-              "len": 1.1,
-              "pitch": 64,
-              "vel": 66,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 30.195,
-              "len": 0.95,
-              "pitch": 61,
-              "vel": 61,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 31.033999999999999,
-              "len": 2.4,
-              "pitch": 56,
-              "vel": 60,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 33.308,
-              "len": 1.8,
-              "pitch": 54,
-              "vel": 56,
-              "by": "Claude",
-              "req": "r47"
-            },
-            {
-              "type": "NOTE",
-              "beat": 35.040999999999997,
-              "len": 3.1,
-              "pitch": 56,
-              "vel": 52,
-              "by": "Claude",
-              "req": "r47"
-            }
-          ]
-        },
-        {
-          "type": "INSERT",
-          "slot": "a",
-          "plugin": "VST3-taw EQ-6133d107-daaccbba",
-          "pluginName": "taw EQ",
-          "pluginState": "plugins/17-taw_EQ.state",
-          "pluginEdits": 1
-        },
-        {
-          "type": "INSERT",
-          "slot": "b",
-          "plugin": "VST3-taw Delay-629d37e-daaccaae",
-          "pluginName": "taw Delay",
-          "pluginState": "plugins/17-taw_Delay.state",
-          "pluginEdits": 2,
-          "pluginPreset": "doubler"
-        },
-        {
-          "type": "INSERT",
-          "slot": "c",
-          "plugin": "VST3-taw Reverb-303e9301-daacd8ae",
-          "pluginName": "taw Reverb",
-          "pluginState": "plugins/17-taw_Reverb.state",
-          "pluginEdits": 2,
-          "pluginPreset": "chamber"
-        },
-        {
-          "type": "SEND",
-          "slot": "a",
-          "db": -1.0,
-          "to": 1
-        },
-        {
-          "type": "SEND",
-          "slot": "b",
-          "db": -14.0,
-          "to": 3
-        },
-        {
-          "type": "AUTO",
-          "param": "vol",
-          "children": [
-            {
-              "type": "POINT",
-              "beat": 29.800000000000001,
-              "val": -14.5,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 34.0,
-              "val": -12.5,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 38.5,
-              "val": -11.5,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 43.0,
-              "val": -10.5,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 47.600000000000001,
-              "val": -10.0,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 55.200000000000003,
-              "val": -9.0,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 56.700000000000003,
-              "val": -10.0,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 60.5,
-              "val": -15.5,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 64.900000000000006,
-              "val": -17.5,
-              "by": "Claude",
-              "req": "r48"
-            },
-            {
-              "type": "POINT",
-              "beat": 67.900000000000006,
-              "val": -22.5,
-              "by": "Claude",
-              "req": "r48"
-            }
-          ]
-        },
-        {
-          "type": "AUTO",
-          "param": "inst/648162385",
-          "children": [
-            {
-              "type": "POINT",
-              "beat": 29.0,
-              "val": 0.24099999666214,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 29.75,
-              "val": 0.238000005483627,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 30.5,
-              "val": 0.24099999666214,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 31.25,
-              "val": 0.257999986410141,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 32.0,
-              "val": 0.28999999165535,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 32.75,
-              "val": 0.324000000953674,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 33.5,
-              "val": 0.342000007629395,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 34.25,
-              "val": 0.333999991416931,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 35.0,
-              "val": 0.301999986171722,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 35.75,
-              "val": 0.266999989748001,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 36.5,
-              "val": 0.248999997973442,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 37.25,
-              "val": 0.257999986410141,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 38.0,
-              "val": 0.287000000476837,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 38.75,
-              "val": 0.319000005722046,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 39.5,
-              "val": 0.342000007629395,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 40.25,
-              "val": 0.349000006914139,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 41.0,
-              "val": 0.349000006914139,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 41.75,
-              "val": 0.349999994039536,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 42.5,
-              "val": 0.356000006198883,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 43.25,
-              "val": 0.358999997377396,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 44.0,
-              "val": 0.352999985218048,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 44.75,
-              "val": 0.333999991416931,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 45.5,
-              "val": 0.314000010490417,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 46.25,
-              "val": 0.308999985456467,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 47.0,
-              "val": 0.330000013113022,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 47.75,
-              "val": 0.370000004768372,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 48.5,
-              "val": 0.414000004529953,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 49.25,
-              "val": 0.439000010490417,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 50.0,
-              "val": 0.437000006437302,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 50.75,
-              "val": 0.412999987602234,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 51.5,
-              "val": 0.384999990463257,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 52.25,
-              "val": 0.370000004768372,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 53.0,
-              "val": 0.374000012874603,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 53.75,
-              "val": 0.388000011444092,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 54.5,
-              "val": 0.402999997138977,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 55.25,
-              "val": 0.402999997138977,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 56.0,
-              "val": 0.384999990463257,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 56.75,
-              "val": 0.372999995946884,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 57.5,
-              "val": 0.370000004768372,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 58.25,
-              "val": 0.368999987840652,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 59.0,
-              "val": 0.354000002145767,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 59.75,
-              "val": 0.312999993562698,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 60.5,
-              "val": 0.26800000667572,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 61.25,
-              "val": 0.233999997377396,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 62.0,
-              "val": 0.216999992728233,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 62.75,
-              "val": 0.217999994754791,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 63.5,
-              "val": 0.224000006914139,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 64.25,
-              "val": 0.224000006914139,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 65.0,
-              "val": 0.215000003576279,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 65.75,
-              "val": 0.203999996185303,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 66.5,
-              "val": 0.190999999642372,
-              "by": "Claude",
-              "req": "r49"
-            },
-            {
-              "type": "POINT",
-              "beat": 67.25,
-              "val": 0.180999994277954,
-              "by": "Claude",
-              "req": "r49"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "type": "REQUEST",
       "rid": "r1",
       "by": "Claude",
@@ -12177,15 +10639,6 @@
       "at": "2026-12-27 20:13:08",
       "said": "Use this recording of my piano playing as the foundation for an uplifting orchestral piece. To start leave leave the piano raw and let the space breath, then as we get further build into a coming of age energy, following the piano notes. This should be mostly strings and maybe some atmospheric amps that are done in reverb. Don't be afraid of reverb and delay. Decay the ending to match the recording.",
       "chose": "Bows brighter as it builds, duller as it fades"
-    },
-    {
-      "type": "INSERT",
-      "slot": "a",
-      "plugin": "VST3-taw Limiter-9602d4b9-daacd2b2",
-      "pluginName": "taw Limiter",
-      "pluginState": "plugins/mix-taw_Limiter.state",
-      "pluginEdits": 1,
-      "pluginPreset": "peak-safety"
     },
     {
       "type": "MARKER",
@@ -12364,103 +10817,74 @@
       "type": "REQUEST",
       "rid": "r37",
       "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy."
+      "at": "2026-12-27 21:12:14",
+      "said": "Okay, I actually liked the version before, so let's go back to that version and just remove the drums, and let's make a couple mix tweaks. Let's add some EQ and compression on the actual piano track. It feels a little muddy and I think it's masking some of the other sounds. And let's also put a limiter on the mix bus and just get it loud and sounding better.",
+      "chose": "Turns the piano's top down in the last two seconds only, where the recording has three rustles that a loud master would bring up"
+    },
+    {
+      "type": "INSERT",
+      "slot": "a",
+      "plugin": "VST3-taw EQ-6133d107-daaccbba",
+      "pluginName": "taw EQ",
+      "pluginState": "plugins/mix-taw_EQ.state",
+      "pluginEdits": 1
+    },
+    {
+      "type": "INSERT",
+      "slot": "b",
+      "plugin": "VST3-taw Limiter-9602d4b9-daacd2b2",
+      "pluginName": "taw Limiter",
+      "pluginState": "plugins/mix-taw_Limiter_2.state",
+      "pluginEdits": 1
+    },
+    {
+      "type": "AUTO",
+      "param": "vol",
+      "children": [
+        {
+          "type": "POINT",
+          "beat": 0.0,
+          "val": -3.0,
+          "by": "Claude",
+          "req": "r38"
+        },
+        {
+          "type": "POINT",
+          "beat": 24.0,
+          "val": -3.0,
+          "by": "Claude",
+          "req": "r38"
+        },
+        {
+          "type": "POINT",
+          "beat": 43.0,
+          "val": -2.0,
+          "by": "Claude",
+          "req": "r38"
+        },
+        {
+          "type": "POINT",
+          "beat": 57.0,
+          "val": -2.0,
+          "by": "Claude",
+          "req": "r38"
+        },
+        {
+          "type": "POINT",
+          "beat": 66.0,
+          "val": -2.5,
+          "by": "Claude",
+          "req": "r38"
+        }
+      ]
     },
     {
       "type": "REQUEST",
       "rid": "r38",
       "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "A slow filter sweep, opening to the peak and closing by the last chord"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r39",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "Rounder triangle tone with an octave below under it; steps down an octave for the ending instead of holding the high E"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r40",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy."
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r41",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "The recording has three short rustles under its last chord; the top is turned down just there. The rest of the piano isn't touched"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r42",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "A warm, rounded string sound: a dark saw over a triangle"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r43",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:41",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "The right hand's shape with fewer notes, a little behind the piano, sometimes a third above it, climbing to C sharp before the release"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r44",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:42",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "Starts almost hidden and grows with the build, then leaves with the piano"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r45",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:42",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "A slow filter sweep, opening to the peak and closing by the last chord"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r46",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:42",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "A warm, rounded string sound: a dark saw over a triangle"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r47",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:42",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "Harmony under that line, mostly thirds and sixths, entering just after it"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r48",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:42",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "Starts almost hidden and grows with the build, then leaves with the piano"
-    },
-    {
-      "type": "REQUEST",
-      "rid": "r49",
-      "by": "Claude",
-      "at": "2026-12-27 20:56:42",
-      "said": "Okay, that's close. I didn't really like the drums. I think we can actually just leave them out. And we should have a string part that matches the right hand as we're building. Not exactly, but loosely, and we can even harmonize. And we just want to make sure we're not getting too much high frequency content, especially at the end. I'm still getting a lot of, like, I don't know if it's granular buildup or that high frequency is really thin. I don't know if we can maybe layer some synths or pick a different waveform shape where it's not as pointy.",
-      "chose": "A slow filter sweep, opening to the peak and closing by the last chord"
+      "at": "2026-12-27 21:12:14",
+      "said": "Okay, I actually liked the version before, so let's go back to that version and just remove the drums, and let's make a couple mix tweaks. Let's add some EQ and compression on the actual piano track. It feels a little muddy and I think it's masking some of the other sounds. And let's also put a limiter on the mix bus and just get it loud and sounding better.",
+      "chose": "The opening goes into the limiter 1 dB lower, so the build still arrives once everything is loud"
     }
   ]
 }

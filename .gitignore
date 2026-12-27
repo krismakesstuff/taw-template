@@ -1,0 +1,10 @@
+# taw itself, fetched by setup.sh
+.taw/
+
+# made again whenever needed
+session/backups/
+session/bounces/
+session/analysis/
+session/history.log
+session/credits.txt
+__pycache__/

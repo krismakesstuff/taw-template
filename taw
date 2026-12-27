@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""./taw: work on this song from a terminal, with no screen and no MCP set-up.
+
+  ./taw name "Night Drive"        name the song
+  ./taw show                      its tracks, clips and notes
+  ./taw tools [tool]              the editing tools; one of them in full
+  ./taw call edits.jsonl          run tools, one JSON object a line (- reads them from stdin):
+                                  {"tool": "add_track", "kind": "instrument", "name": "Bass",
+                                   "plugin": "taw Additive", "request": "...", "choices": "..."}
+  ./taw do "3 v -6" "bpm 92" --request "turn the bass down"
+                                  lines of taw's own command language
+  ./taw check [track]             measure the mix, or one track: loudness, bands, a spectrogram
+  ./taw listen [name]             an mp3 of the whole song in listen/, and the credits beside it
+
+Every edit is saved. "request" is what the person asked for, in their words; "choices" is what you
+decided yourself. The song's credits are made from them.
+"""
+import json, os, re, subprocess, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SONG = os.path.join(HERE, "session")
+APP = os.path.join(HERE, ".taw", "app", "taw")
+SLOW = {"get_analysis": 60, "load_preset": 2, "add_track": 2}  # seconds to allow; others 1
+
+
+def fail(why):
+    sys.exit("taw: " + why)
+
+
+def agent():
+    try:
+        return open(os.path.join(HERE, ".taw", "agent")).read().strip() or "Agent"
+    except OSError:
+        return "Agent"
+
+
+def run(*lines):
+    """taw --exec: runs the lines and saves. Gives back what it printed."""
+    r = subprocess.run([APP, "--exec", SONG, *lines], capture_output=True, text=True)
+    if r.returncode or re.search(r"^FAIL", r.stdout, re.M):
+        fail("\n" + "\n".join(l for l in r.stdout.splitlines() if l.startswith("FAIL")) + r.stderr[-500:])
+    return r.stdout
+
+
+class Open:
+    """The song held open by taw --serve, and taw --mcp talking to it. --serve ends by itself
+    after its seconds, and has to: it writes the plugins' settings as it goes."""
+
+    def __init__(self, seconds):
+        self.until = time.time() + seconds
+        self.server = subprocess.Popen([APP, "--serve", SONG, str(seconds)], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+        said = self.server.stdout.readline()
+        if not said.startswith("serving"):
+            fail("couldn't open the session: " + said)
+        self.bridge = subprocess.Popen([APP, "--mcp", "--session", SONG, "--name", agent()], stdin=subprocess.PIPE,
+                                       stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+        self.n = 0
+        self.ask("initialize", protocolVersion="2025-06-18", capabilities={}, clientInfo={"name": agent(), "version": "1"})
+
+    def ask(self, method, **params):
+        self.n += 1
+        self.bridge.stdin.write(json.dumps({"jsonrpc": "2.0", "id": self.n, "method": method, "params": params}) + "\n")
+        self.bridge.stdin.flush()
+        line = self.bridge.stdout.readline()
+        if not line:
+            fail("taw stopped answering")
+        r = json.loads(line)
+        return r["result"] if "result" in r else {"isError": True, "content": [{"type": "text", "text": r["error"]["message"]}]}
+
+    def tool(self, name, args):
+        r = self.ask("tools/call", name=name, arguments=args)
+        return not r.get("isError"), "\n".join(c["text"] for c in r["content"] if c["type"] == "text")
+
+    def close(self):
+        self.bridge.stdin.close()
+        self.bridge.wait()
+        self.server.stdout.read()
+        self.server.wait()
+
+
+def tools(which=None):
+    bridge = subprocess.run([APP, "--mcp"], text=True, capture_output=True, input="".join(json.dumps(m) + "\n" for m in (
+        {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "x", "version": "1"}}},
+        {"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})))
+    found = json.loads(bridge.stdout.splitlines()[1])["result"]["tools"]
+    if which is None:
+        return [print(f"{t['name']:18}{re.split(r'(?<=[.]) ', t['description'])[0]}") for t in found] and None
+    for t in found:
+        if t["name"] == which:
+            return print(t["description"], "\n\n" + json.dumps(t["inputSchema"], indent=1))
+    fail(f"there's no tool {which}")
+
+
+def call(edits):
+    """Runs them in order, stops at the first that fails, and saves what was done."""
+    for i, e in enumerate(edits):
+        if not isinstance(e, dict) or "tool" not in e:
+            fail(f'line {i + 1} needs a "tool"')
+    song, failed = None, None
+    for i, e in enumerate(edits):
+        e = dict(e)
+        name = e.pop("tool")
+        need = SLOW.get(name, 1)
+        if song is not None and song.until - time.time() < need + 4:
+            song.close()
+            song = None
+        if song is None:
+            rest = sum(SLOW.get(x["tool"], 1) * (1 if SLOW.get(x["tool"]) == 60 else .2) for x in edits[i:])
+            song = Open(int(min(120, 8 + rest)) + (0 if need < 60 else 10))
+        while True:  # taw keeps agents off the track at its cursor for its first seconds
+            ok, said = song.tool(name, e)
+            if ok or not re.search(r"cursor|locked|moment|selection", said) or song.until - time.time() < need + 4:
+                break
+            time.sleep(.5)
+        print(f"{'ok  ' if ok else 'FAIL'} {i + 1} {name}: {said}")
+        if not ok:
+            failed = i + 1
+            break
+    if song is not None:
+        song.close()
+        run("save")
+    if failed:
+        fail(f"stopped at line {failed}; the lines before it are done and saved")
+
+
+def length():
+    """Where the last clip ends, in bars, from the session itself."""
+    text = run()
+    ends = [float(a) + float(b) for line in text.splitlines() if "clips:" in line
+            for a, b in re.findall(r"(\d+\.\d+)\+(\d+\.\d+)", line.split("clips:")[1].split(" notes:")[0].split(" hits:")[0])]
+    s = json.load(open(os.path.join(SONG, "session.json")))
+    beats = s.get("timeSigNum", 4) * 4 / s.get("timeSigDen", 4)
+    if not ends:
+        fail("there's nothing in the song yet")
+    return int(-(-max(ends) // beats))
+
+
+def main(args):
+    what = args[0] if args else "help"
+    rest = args[1:]
+    if what in ("help", "-h", "--help"):
+        return print(__doc__)
+    if not os.path.exists(APP):
+        fail('run ./setup.sh "your name" first')
+    if what == "name" and len(rest) == 1:
+        path = os.path.join(SONG, "session.json")
+        s = json.load(open(path))
+        s["name"] = rest[0]
+        json.dump(s, open(path, "w"), indent=2)
+        print("named", rest[0])
+    elif what == "show":
+        print(run())
+    elif what == "tools":
+        tools(*rest[:1])
+    elif what == "call" and len(rest) == 1:
+        text = sys.stdin.read() if rest[0] == "-" else open(rest[0]).read()
+        call([json.loads(l) for l in text.splitlines() if l.strip()])
+    elif what == "do" and rest:
+        request = None
+        if "--request" in rest:
+            i = rest.index("--request")
+            request = rest[i + 1]
+            rest = rest[:i] + rest[i + 2:]
+        call([{"tool": "run_command", "command": c, **({"request": request} if request else {})} for c in rest])
+    elif what == "check":
+        print(run((rest[0] + " " if rest else "") + "analyse"))
+    elif what == "listen":
+        name = rest[0] if rest else json.load(open(os.path.join(SONG, "session.json")))["name"]
+        out = os.path.join(HERE, "listen")
+        os.makedirs(out, exist_ok=True)
+        for old in (name + ".mp3", name + ".credits.txt"):  # taw never writes over a bounce
+            if os.path.exists(os.path.join(out, old)):
+                os.remove(os.path.join(out, old))
+        said = run(f"sel 1 {length() + 3}", f'b mp3 ../listen/ "{name}"')
+        print("\n".join(l for l in said.splitlines() if l.startswith("ok   b ")))
+    else:
+        fail("that's not a command; see ./taw help")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

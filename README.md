@@ -1,6 +1,6 @@
 # Velvet Rope
 
-A clean, classy boom bap instrumental with an R&B heart: horns, strings, an 808 and a swung kick. 90 BPM, C minor, two minutes.
+A 2010s-style boom bap instrumental: chopped piano and strings, low horn stabs, hard swung drums and an 808, with R&B chords underneath. 90 BPM, C minor, two minutes.
 
 - **Listen:** the mp3s are in [`listen/`](listen)
 - **Who made it:** taw's credits sit beside each mp3: who made each part, what was asked for, and

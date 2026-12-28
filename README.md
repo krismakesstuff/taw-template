@@ -1,8 +1,9 @@
 # Coming of Age
 
-A solo piano recording that stays bare at first, then grows into a full string section and falls away with the last chord.
+A solo piano recording, bare for a few seconds, that grows into a full string section and falls away with the last chord.
 
 - **Listen:** [`listen/Coming of Age.mp3`](listen/Coming%20of%20Age.mp3)
+- **Saved versions:** [v1](listen/Coming%20of%20Age%20v1.mp3)
 - **Who made it:** the piano is the repository owner's own playing. Claude wrote the strings and
   amp swells around it, on taw's synths. The credits beside the mp3 say what was asked for and what
   Claude decided by itself

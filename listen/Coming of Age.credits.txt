@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-28 05:26
+taw credits: Coming of Age, as it stood 2026-12-28 05:51
 
-  human-directed, agent-written     1182   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1561   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -9,48 +9,48 @@ TRACKS
   1 Piano (the person's own recording) [audio], added by Claude (r1)
     audio clips: 1 Claude (r1), a file brought in
     automation, send a: 7 Claude (r44)
-    automation, vol: 8 Claude (r81)
+    automation, vol: 8 Claude (r176)
     automation, fx a/508146572: 4 Claude (r37)
   2 Violins I [instrument], added by Claude (r2)
-    notes: 4 Claude (r126)
-    automation, vol: 35 Claude (r127)
-    automation, inst/648162385: 35 Claude (r128)
+    notes: 6 Claude (r152)
+    automation, vol: 27 Claude (r153)
+    automation, inst/648162385: 79 Claude (r154)
   3 Violins High [instrument], added by Claude (r2)
-    notes: 6 Claude (r129)
-    automation, vol: 43 Claude (r130)
-    automation, inst/648162385: 72 Claude (r131)
+    notes: 6 Claude (r155)
+    automation, vol: 72 Claude (r156)
+    automation, inst/648162385: 79 Claude (r157)
   4 Violins II [instrument], added by Claude (r2)
-    notes: 9 Claude (r132) · 1 Claude (r47)
-    automation, vol: 54 Claude (r133)
-    automation, inst/798419949: 62 Claude (r134)
+    notes: 10 Claude (r158)
+    automation, vol: 79 Claude (r159)
+    automation, inst/798419949: 79 Claude (r160)
   5 Violas [instrument], added by Claude (r2)
-    notes: 13 Claude (r135) · 2 Claude (r45)
-    automation, vol: 55 Claude (r136)
-    automation, inst/798419949: 64 Claude (r137)
+    notes: 17 Claude (r161)
+    automation, vol: 80 Claude (r162)
+    automation, inst/798419949: 79 Claude (r163)
   6 Celli [instrument], added by Claude (r2)
-    notes: 24 Claude (r138) · 1 Claude (r49)
-    automation, vol: 54 Claude (r139)
-    automation, inst/648162385: 64 Claude (r140)
+    notes: 24 Claude (r164)
+    automation, vol: 79 Claude (r165)
+    automation, inst/648162385: 79 Claude (r166)
   7 Basses [instrument], added by Claude (r2)
-    notes: 17 Claude (r141)
-    automation, vol: 40 Claude (r142)
+    notes: 19 Claude (r167)
+    automation, vol: 72 Claude (r168)
   8 Spiccato [instrument], added by Claude (r2)
     notes: 176 Claude (r143)
-    automation, vol: 36 Claude (r144)
-    automation, inst/648162385: 35 Claude (r145)
+    automation, vol: 69 Claude (r168)
+    automation, inst/648162385: 65 Claude (r169)
   9 Amp Swells [instrument], added by Claude (r3)
-    notes: 23 Claude (r146) · 1 Claude (r51)
-    automation, vol: 40 Claude (r147)
-    automation, inst/648162385: 70 Claude (r148)
+    notes: 25 Claude (r170)
+    automation, vol: 72 Claude (r171)
+    automation, inst/648162385: 79 Claude (r172)
  10 Amp Air [instrument], added by Claude (r4)
-    notes: 11 Claude (r149)
-    automation, vol: 40 Claude (r150)
-    automation, inst/648162385: 69 Claude (r151)
+    notes: 11 Claude (r173)
+    automation, vol: 72 Claude (r174)
+    automation, inst/648162385: 80 Claude (r175)
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
     Mix
-    automation, vol: 6 Claude (r125)
+    automation, vol: 6 Claude (r177)
 
 REQUESTS
   What a person asked an agent for, and what the agent says it decided itself.
@@ -74,28 +74,24 @@ REQUESTS
     r44  2026-12-27 21:20:47
       chose: The piano's hall reverb is lighter through the build and peak, so it stays clear, and opens up again for the ending
 
-  Claude was asked: Ya plicks are too synthy, drop em. Mud is gone but I think we might be over compressing the piano now. Also let's have some of the more subtle pads come in sooner.
-    r45  2026-12-28 01:05:17
-      chose: The first warm pad: a held B under the piano's second phrase, from 0:07 instead of 0:17, with a G sharp joining at 0:11
-    r47  2026-12-28 01:05:17
-      chose: A held E joining at 0:11 instead of 0:20
-    r49  2026-12-28 01:05:17
-      chose: One soft low E with the piano's second bass note, from 0:11 instead of 0:17
-    r51  2026-12-28 01:05:17
-      chose: One faint swell at 0:07, before the first of the others
-
-  Claude was asked: We can let it go one second earlier, also we can have the largest energy come in sooner as well so we can live in the uplifting atmosphere a little longer in total
-    r81  2026-12-28 04:40:37
-      chose: The piano's lift arrives with the earlier peak
-    r125  2026-12-28 04:40:38
-      chose: The mix reaches full level with the earlier peak
-
   Claude was asked: hold the strings at 0:34 too we can have them go a little bit longer towards the piano resolve chord with a slower release. Also the synths sound a little too thin and sharp(tonally, not pitch) can we try a more square wave or softer tone for the higher pitched ones? Otherwise I really like this version!! The closest one yet.
-    r126, r129, r132, r135, r138, r141, r143, r146, r149  2026-12-28 05:25:40
+    r143  2026-12-28 05:25:40
       chose: Stays on E through the piano's A sharp at 0:34 and moves with it to A at 0:36; the big chord now lasts until the final one
-    r127, r130, r133, r136, r139, r142, r144, r147, r150  2026-12-28 05:25:40
-      chose: Full until 1:02, then a slow release of nearly three seconds into the last chord
-    r128, r131, r134, r137, r140, r145, r148  2026-12-28 05:25:40
-      chose: Closes slowly with the release
-    r151  2026-12-28 05:25:41
-      chose: A soft square wave over a triangle an octave down, in place of the grains; the same slow filter movement
+
+  Claude was asked: yes, save this one as v1 but first have the string arrangement come in sooner in the track. I still want the largest energy section to be a little longer. Also I the piano is a touch loud and still too compressed
+    r152  2026-12-28 05:50:47
+      chose: Enters at 0:20 instead of 0:36. Holds E through the piano's A sharp at 0:18 too, as at the later ones
+    r153, r156, r159, r162, r165, r168, r171, r174  2026-12-28 05:50:47
+      chose: The whole build moved forward: full height by 0:34
+    r154, r157, r160, r163, r166, r169, r172, r175  2026-12-28 05:50:47
+      chose: The filters open earlier with it
+    r155, r158, r164, r170, r173  2026-12-28 05:50:47
+      chose: The arrangement moved forward. Holds E through the piano's A sharp at 0:18 too, as at the later ones
+    r161  2026-12-28 05:50:47
+      chose: Enters at 0:05 and is joined by the rest at 0:11. Holds E through the piano's A sharp at 0:18 too, as at the later ones
+    r167  2026-12-28 05:50:47
+      chose: Enters at 0:18 instead of 0:24. Holds E through the piano's A sharp at 0:18 too, as at the later ones
+    r176  2026-12-28 05:50:47
+      chose: The piano sits lower against the strings, with its own dynamics
+    r177  2026-12-28 05:50:47
+      chose: Reaches full level with the earlier peak

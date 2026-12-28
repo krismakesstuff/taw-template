@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-28 01:05
+taw credits: Coming of Age, as it stood 2026-12-28 01:10
 
-  human-directed, agent-written      967   an agent wrote it, on a person's request (below)
+  human-directed, agent-written      947   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -12,38 +12,38 @@ TRACKS
     automation, vol: 7 Claude (r29)
     automation, fx a/508146572: 4 Claude (r37)
   2 Violins I [instrument], added by Claude (r2)
-    notes: 8 Claude (r19)
+    notes: 5 Claude (r52)
     automation, vol: 22 Claude (r27)
     automation, inst/648162385: 40 Claude (r33)
   3 Violins High [instrument], added by Claude (r2)
-    notes: 10 Claude (r20)
+    notes: 8 Claude (r52)
     automation, vol: 13 Claude (r31)
     automation, inst/648162385: 76 Claude (r33)
   4 Violins II [instrument], added by Claude (r2)
-    notes: 11 Claude (r21) · 1 Claude (r47)
+    notes: 9 Claude (r52) · 1 Claude (r47)
     automation, vol: 37 Claude (r48)
     automation, inst/798419949: 66 Claude (r33)
   5 Violas [instrument], added by Claude (r2)
-    notes: 17 Claude (r22) · 2 Claude (r45)
+    notes: 14 Claude (r53) · 2 Claude (r45)
     automation, vol: 37 Claude (r46)
     automation, inst/798419949: 68 Claude (r33)
   6 Celli [instrument], added by Claude (r2)
-    notes: 38 Claude (r8) · 1 Claude (r49)
+    notes: 34 Claude (r54) · 1 Claude (r49)
     automation, vol: 36 Claude (r50)
     automation, inst/648162385: 68 Claude (r33)
   7 Basses [instrument], added by Claude (r2)
-    notes: 22 Claude (r9)
+    notes: 20 Claude (r54)
     automation, vol: 9 Claude (r27)
   8 Spiccato [instrument], added by Claude (r2)
-    notes: 152 Claude (r12)
+    notes: 152 Claude (r54)
     automation, vol: 5 Claude (r27)
     automation, inst/648162385: 6 Claude (r28)
   9 Amp Swells [instrument], added by Claude (r3)
-    notes: 27 Claude (r13) · 1 Claude (r51)
+    notes: 25 Claude (r54) · 1 Claude (r51)
     automation, vol: 6 Claude (r27)
     automation, inst/648162385: 74 Claude (r33)
  10 Amp Air [instrument], added by Claude (r4)
-    notes: 14 Claude (r14)
+    notes: 12 Claude (r54)
     automation, vol: 8 Claude (r32)
     automation, inst/798419949: 68 Claude (r33)
  11 Hall [bus], added by Claude (r5)
@@ -65,26 +65,8 @@ REQUESTS
       chose: An airy layer of single overtones behind the amps
     r5  2026-12-27 20:13:07
       chose: Shared reverb and delay
-    r8  2026-12-27 20:13:07
-      chose: Doubles the piano's bass in octaves, entering at the first A sharp
-    r9  2026-12-27 20:13:07
-      chose: The piano's roots an octave down; the phone recorded little of that range
-    r12  2026-12-27 20:13:07
-      chose: Short bowed eighths pinned to the piano's own timing, accented three-three-two, with an octave above at the peak
-    r13  2026-12-27 20:13:07
-      chose: Single notes, then fifths, faded in like a guitar's volume knob, with driven echoes at a dotted eighth and at a triplet half of the piano's pace
-    r14  2026-12-27 20:13:07
-      chose: Chord tones held behind everything
 
   Claude was asked: That's a good first pass! I think we are following piano too closely as it gets bigger. Also the arps need to be way quieter and we need to keep the piano louder in the mix. Also the first high synth that comes still sound still off pitch from the piano, maybe we need to have a detuner modulation with an lfo. It's not supposed to be pretty in pitch, but not too far out because that'll sound bad. We also, when we're following the piano, just stick with the bass notes. And let's also add some moving, bouncing strings as the energy increases to help with that build. It doesn't have to be percussion, but it can be. And we just need everything to sound softer and more organic. Right now they still sound really cheesy synth. So we can use reverb, delay. We just want to really blend and turn this into an atmosphere that sounds like it's coming from an orchestra.
-    r19  2026-12-27 20:22:28
-      chose: No longer plays the tune: one slow arch of its own, a note to each chord, stepping up to a high B and back
-    r20  2026-12-27 20:22:28
-      chose: Slower and lower than before: notes common to neighbouring chords, top note E instead of G sharp
-    r21  2026-12-27 20:22:28
-      chose: Held notes above the piano's tune, to leave its register clear
-    r22  2026-12-27 20:22:28
-      chose: Held notes below the piano's tune, to leave its register clear
     r27  2026-12-27 20:22:29
       chose: The same arc, gentler, with each chord leaning in and relaxing the way bows do
     r28  2026-12-27 20:22:29
@@ -121,3 +103,9 @@ REQUESTS
       chose: One soft low E with the piano's second bass note, from 0:11 instead of 0:17
     r51  2026-12-28 01:05:17
       chose: One faint swell at 0:07, before the first of the others
+
+  Claude was asked: That's nice. Okay at 0:44 our strings follow the chord change which is out key, but let's let the piano keep that change and keep the strings in a suspended state, where they already are.
+    r52, r54  2026-12-28 01:09:41
+      chose: Holds the E chord from 0:43 until the piano comes home to E at 0:47, over both of the piano's changes
+    r53  2026-12-28 01:09:41
+      chose: Holds the E chord from 0:43 until the piano comes home to E at 0:47, over both of the piano's changes; the B next to the piano's A sharp drops out for that bar so they don't rub

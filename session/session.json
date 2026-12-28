@@ -12309,7 +12309,7 @@
       "by": "Claude",
       "req": "r178",
       "pan": -0.18,
-      "pluginEdits": 1,
+      "pluginEdits": 2,
       "laneParams": "vol\ninst/648162385",
       "lanes": true,
       "children": [
@@ -12319,12 +12319,12 @@
           "plugin": "VST3-taw EQ-6133d107-daaccbba",
           "pluginName": "taw EQ",
           "pluginState": "plugins/14-taw_EQ_2.state",
-          "pluginEdits": 1
+          "pluginEdits": 2
         },
         {
           "type": "SEND",
           "slot": "a",
-          "db": -1.0,
+          "db": -6.0,
           "to": 1
         },
         {
@@ -12422,93 +12422,100 @@
             {
               "type": "POINT",
               "beat": 44.0,
-              "val": -9.0,
+              "val": -3.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
+            },
+            {
+              "type": "POINT",
+              "beat": 45.200000000000003,
+              "val": 4.5,
+              "by": "Claude",
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 46.299999999999997,
-              "val": -0.5,
+              "val": 6.0,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 47.5,
-              "val": -2.0,
+              "val": 4.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 48.799999999999997,
-              "val": 0.0,
+              "val": 6.0,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 49.899999999999999,
-              "val": -6.0,
+              "val": 0.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 52.0,
-              "val": -4.5,
+              "val": 2.0,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 54.0,
-              "val": -6.0,
+              "val": 0.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 55.600000000000001,
-              "val": -5.5,
+              "val": 0.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 57.5,
-              "val": -5.0,
+              "val": 0.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 59.200000000000003,
-              "val": -5.0,
+              "val": 0.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 61.0,
-              "val": -4.5,
+              "val": 1.0,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 62.0,
-              "val": -5.0,
+              "val": 0.5,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             },
             {
               "type": "POINT",
               "beat": 64.599999999999994,
-              "val": -18.0,
+              "val": -16.0,
               "by": "Claude",
-              "req": "r180"
+              "req": "r182"
             }
           ]
         },
@@ -12519,44 +12526,44 @@
             {
               "type": "POINT",
               "beat": 44.0,
-              "val": 0.46000000834465,
+              "val": 0.579999983310699,
               "by": "Claude",
-              "req": "r181"
+              "req": "r183"
             },
             {
               "type": "POINT",
               "beat": 50.0,
-              "val": 0.519999980926514,
+              "val": 0.639999985694885,
               "by": "Claude",
-              "req": "r181"
+              "req": "r183"
             },
             {
               "type": "POINT",
               "beat": 55.600000000000001,
-              "val": 0.620000004768372,
+              "val": 0.740000009536743,
               "by": "Claude",
-              "req": "r181"
+              "req": "r183"
             },
             {
               "type": "POINT",
               "beat": 58.0,
-              "val": 0.620000004768372,
+              "val": 0.740000009536743,
               "by": "Claude",
-              "req": "r181"
+              "req": "r183"
             },
             {
               "type": "POINT",
               "beat": 62.0,
-              "val": 0.5,
+              "val": 0.600000023841858,
               "by": "Claude",
-              "req": "r181"
+              "req": "r183"
             },
             {
               "type": "POINT",
               "beat": 64.599999999999994,
               "val": 0.319999992847443,
               "by": "Claude",
-              "req": "r181"
+              "req": "r183"
             }
           ]
         }
@@ -12900,7 +12907,7 @@
       "plugin": "VST3-taw Limiter-9602d4b9-daacd2b2",
       "pluginName": "taw Limiter",
       "pluginState": "plugins/mix-taw_Limiter_2.state",
-      "pluginEdits": 3
+      "pluginEdits": 4
     },
     {
       "type": "AUTO",
@@ -14116,6 +14123,22 @@
       "at": "2026-12-28 07:30:48",
       "said": "Yes it sounds great. Now I feel we need one more part to come in around the 0:45 second mark to give it one more layer of depth. Not sure what tho",
       "chose": "Opens as it rises, like a horn played louder"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r182",
+      "by": "Claude",
+      "at": "2026-12-28 07:34:50",
+      "said": "I couldn't really hear it actually",
+      "chose": "Much louder, so it leads over the strings"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r183",
+      "by": "Claude",
+      "at": "2026-12-28 07:34:50",
+      "said": "I couldn't really hear it actually",
+      "chose": "A brighter horn edge so it can be told from the piano"
     }
   ]
 }

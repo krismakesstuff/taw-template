@@ -1,0 +1,126 @@
+taw credits: Black Keys, Late December, as it stood 2026-12-28 07:35
+
+  human                               10   played, recorded, typed or drawn by a person
+  human-directed, agent-written      662   an agent wrote it, on a person's request (below)
+
+  Counted: notes, hits, controller moves and audio clips on the playlists that play, and
+  automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
+
+TRACKS
+  1 Piano A [audio], added by human
+    audio clips: 5 human, a file brought in
+  2 Piano B [audio], added by human
+    audio clips: 5 human, a file brought in
+  3 Piano [bus], added by human
+    automation, vol: 13 Claude (r24)
+  4 Hall [bus], added by human
+  5 Bass [instrument], added by Claude (r1)
+    notes: 40 Claude (r6) · 20 Claude (r3) · 16 Claude (r5) · 12 Claude (r32) · 8 Claude (r31) · 3 Claude (r30) · 2 Claude (r7)
+    automation, vol: 16 Claude (r39)
+  6 Pad [instrument], added by Claude (r8)
+    notes: 32 Claude (r13) · 24 Claude (r33) · 16 Claude (r10) · 4 Claude (r12) · 4 Claude (r14)
+  7 Tines [instrument], added by Claude (r15)
+    notes: 12 Claude (r41) · 6 Claude (r40) · 3 Claude (r42)
+  8 Strings [instrument], added by Claude (r17)
+    notes: 10 Claude (r28) · 1 Claude (r29)
+  9 Drums [kit], added by Claude (r21)
+    automation, vol: 13 Claude (r26)
+ 10 kick a [sample], added by Claude (r22)
+    hits: 42 Claude (r23)
+ 11 kick b [sample], added by Claude (r22)
+    hits: 39 Claude (r23)
+ 12 snare a [sample], added by Claude (r22)
+    hits: 24 Claude (r23)
+ 13 snare b [sample], added by Claude (r22)
+    hits: 22 Claude (r23)
+ 14 snare ghost [sample], added by Claude (r22)
+    hits: 36 Claude (r23)
+ 15 cross-stick [sample], added by Claude (r22)
+    hits: 4 Claude (r23)
+ 16 hat a [sample], added by Claude (r22)
+    hits: 50 Claude (r23)
+ 17 hat b [sample], added by Claude (r22)
+    hits: 50 Claude (r23)
+ 18 hat accent [sample], added by Claude (r22)
+    hits: 14 Claude (r23)
+ 19 hat open [sample], added by Claude (r22)
+    hits: 18 Claude (r23)
+ 20 ride a [sample], added by Claude (r22)
+    hits: 39 Claude (r23)
+ 21 ride b [sample], added by Claude (r22)
+    hits: 37 Claude (r23)
+ 22 crash a [sample], added by Claude (r22)
+    hits: 4 Claude (r23)
+ 23 crash b [sample], added by Claude (r22)
+    hits: 3 Claude (r23)
+ 24 tom high [sample], added by Claude (r22)
+    hits: 10 Claude (r23)
+ 25 tom low [sample], added by Claude (r22)
+    hits: 15 Claude (r23)
+
+REQUESTS
+  What a person asked an agent for, and what the agent says it decided itself.
+
+  Claude was asked: I want you to use your creative liberty and pick a couple momets of this piano recording and then make a minute long song. Find a couple progressions that we can repeat. I'm aiming for a real drum kit sound, use oss free drum samples where needed. Everything else you should go with you gut and your mood. Have fun Claude!
+    r1  2026-12-28 02:09:15
+      chose: A round synth bass, so the drums and the piano carry the attack
+    r3  2026-12-28 02:09:15
+      chose: Gb, Ab, Fm7, Ebm: roots of the lift in the recording, with Fm7 put under its last bar of Ab
+    r5  2026-12-28 02:09:15
+      chose: A Bb pedal in eighths under the D natural in the recording, so the bar pulls towards the chorus
+    r6  2026-12-28 02:09:15
+      chose: Chorus progression
+    r7  2026-12-28 02:09:15
+      chose: Home to Eb, low
+    r8  2026-12-28 02:09:15
+      chose: A dark wide pad behind the piano
+    r10  2026-12-28 02:09:16
+      chose: Close voicings that keep their common tones
+    r12  2026-12-28 02:09:16
+      chose: Bb major, held, from the D natural
+    r13  2026-12-28 02:09:16
+      chose: As chorus 1
+    r14  2026-12-28 02:09:16
+      chose: Ebm9 to end
+    r15  2026-12-28 02:09:16
+      chose: Small music-box answers in the gaps of the piano melody
+    r17  2026-12-28 02:09:16
+      chose: A soft singing lead saved for the last chorus
+    r21  2026-12-28 02:09:16
+      chose: A recorded acoustic kit: Virtuosity Drums (CC0), its close, overhead and room mics mixed to one sample a pad
+    r22  2026-12-28 02:09:16
+      chose: A pad of the acoustic kit, two takes of the main drums so repeats differ
+    r23  2026-12-28 02:09:18
+      chose: Half-time in the verses, a full backbeat in the choruses, toms through the build; timing and level loosened a little by hand-sized amounts
+    r24  2026-12-28 02:11:18
+      chose: Verses held back, choruses pushed, a swell through the tension bars
+    r26  2026-12-28 02:11:18
+      chose: Drums grow into each chorus
+
+  Claude was asked: The lead synth was good, but it was a little too you in my opinion. I think you can beat it ;).
+    r28  2026-12-28 05:31:53
+      chose: Bowed strings instead of a synth lead, playing the pianist's own melody (Gb Db F Eb Ab) an octave down; only the C is mine
+    r29  2026-12-28 05:31:53
+      chose: Settles on Eb
+
+  Claude was asked: I actually thing the piano is a touch loud and I think we should bring the bass in earlier.
+    r30  2026-12-28 05:37:33
+      chose: The bass answers the piano's second chord in bar 1, then moves to Cb, so the intro already walks the verse's first two chords
+
+  Claude was asked: Okay I think our inttor and verse are could be just the intro chords. Keep it simple.
+    r31  2026-12-28 07:30:27
+      chose: Ebm and Cb, a bar each, in long notes
+    r32  2026-12-28 07:30:27
+      chose: The same two chords, moving with the kick; the last Cb falls a semitone into the build
+    r33  2026-12-28 07:30:27
+      chose: Follows the two chords
+    r39  2026-12-28 07:30:27
+      chose: Bass a little softer in the intro, so verse 1 still steps up
+
+  Claude was asked: The high bells sound bad but the lower bells sound good so let's not have them go to high, also we added too many.
+    r40  2026-12-28 07:34:53
+      chose: Verse 1 gets the bell tune once, in its second half
+    r41  2026-12-28 07:34:53
+      chose: Verse 2 keeps the tune, and now falls at the end instead of climbing; nothing above Gb5
+    r42  2026-12-28 07:34:53
+      chose: One last phrase in the outro; no bells in the intro or choruses

@@ -1,10 +1,14 @@
-# Song name
+# Black Keys, Late December
 
-One line about it.
+A minute in E♭ minor built around four moments of a phone recording of a piano, with a real drum kit under it.
 
 - **Listen:** the mp3s are in [`listen/`](listen)
-- **Who made it:** taw's credits sit beside each mp3: who made each part, what was asked for, and
-  what an agent decided by itself
+- **Who made it:** the piano was played by a person, and its recording is the heart of the song. An
+  agent chose the moments, tuned them up 23 cents, eased them onto a 96 BPM grid (Rubber Band) and
+  placed them on the tracks Piano A and B. taw's credits, beside each mp3, say who made the rest
+- **Progressions:** verse E♭m, C♭maj7, G♭, D♭. Chorus G♭, A♭, Fm7, E♭m
+- **Drums:** [Virtuosity Drums](https://github.com/sfzinstruments/virtuosity_drums), a recorded
+  acoustic kit, public domain (CC0). Its microphones were mixed down to one sample a pad
 - **License:** say here what others may do with it
 
 ---

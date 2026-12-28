@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-28 04:41
+taw credits: Coming of Age, as it stood 2026-12-28 05:26
 
-  human-directed, agent-written     1127   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1182   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -12,40 +12,40 @@ TRACKS
     automation, vol: 8 Claude (r81)
     automation, fx a/508146572: 4 Claude (r37)
   2 Violins I [instrument], added by Claude (r2)
-    notes: 4 Claude (r82)
-    automation, vol: 30 Claude (r84)
-    automation, inst/648162385: 34 Claude (r86)
+    notes: 4 Claude (r126)
+    automation, vol: 35 Claude (r127)
+    automation, inst/648162385: 35 Claude (r128)
   3 Violins High [instrument], added by Claude (r2)
-    notes: 6 Claude (r87)
-    automation, vol: 38 Claude (r89)
-    automation, inst/648162385: 71 Claude (r91)
+    notes: 6 Claude (r129)
+    automation, vol: 43 Claude (r130)
+    automation, inst/648162385: 72 Claude (r131)
   4 Violins II [instrument], added by Claude (r2)
-    notes: 9 Claude (r92) · 1 Claude (r47)
-    automation, vol: 49 Claude (r94)
-    automation, inst/798419949: 61 Claude (r96)
+    notes: 9 Claude (r132) · 1 Claude (r47)
+    automation, vol: 54 Claude (r133)
+    automation, inst/798419949: 62 Claude (r134)
   5 Violas [instrument], added by Claude (r2)
-    notes: 13 Claude (r97) · 2 Claude (r45)
-    automation, vol: 50 Claude (r99)
-    automation, inst/798419949: 63 Claude (r101)
+    notes: 13 Claude (r135) · 2 Claude (r45)
+    automation, vol: 55 Claude (r136)
+    automation, inst/798419949: 64 Claude (r137)
   6 Celli [instrument], added by Claude (r2)
-    notes: 26 Claude (r102) · 1 Claude (r49)
-    automation, vol: 49 Claude (r104)
-    automation, inst/648162385: 63 Claude (r106)
+    notes: 24 Claude (r138) · 1 Claude (r49)
+    automation, vol: 54 Claude (r139)
+    automation, inst/648162385: 64 Claude (r140)
   7 Basses [instrument], added by Claude (r2)
-    notes: 18 Claude (r107)
-    automation, vol: 35 Claude (r109)
+    notes: 17 Claude (r141)
+    automation, vol: 40 Claude (r142)
   8 Spiccato [instrument], added by Claude (r2)
-    notes: 176 Claude (r110)
-    automation, vol: 31 Claude (r112)
-    automation, inst/648162385: 34 Claude (r114)
+    notes: 176 Claude (r143)
+    automation, vol: 36 Claude (r144)
+    automation, inst/648162385: 35 Claude (r145)
   9 Amp Swells [instrument], added by Claude (r3)
-    notes: 23 Claude (r115) · 1 Claude (r51)
-    automation, vol: 34 Claude (r117)
-    automation, inst/648162385: 69 Claude (r119)
+    notes: 23 Claude (r146) · 1 Claude (r51)
+    automation, vol: 40 Claude (r147)
+    automation, inst/648162385: 70 Claude (r148)
  10 Amp Air [instrument], added by Claude (r4)
-    notes: 12 Claude (r120)
-    automation, vol: 35 Claude (r122)
-    automation, inst/798419949: 63 Claude (r124)
+    notes: 11 Claude (r149)
+    automation, vol: 40 Claude (r150)
+    automation, inst/648162385: 69 Claude (r151)
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
@@ -87,15 +87,15 @@ REQUESTS
   Claude was asked: We can let it go one second earlier, also we can have the largest energy come in sooner as well so we can live in the uplifting atmosphere a little longer in total
     r81  2026-12-28 04:40:37
       chose: The piano's lift arrives with the earlier peak
-    r82  2026-12-28 04:40:37
-      chose: Lets go at 1:01; enters at 0:36 to lead into the earlier peak and rises to its high B at 0:43
-    r84, r89, r94, r99, r104, r109, r112, r117, r122  2026-12-28 04:40:37
-      chose: The quick drop starts a second sooner, at 1:01
-    r86, r91, r96, r101, r106, r114, r119, r124  2026-12-28 04:40:37
-      chose: and close with the earlier drop
-    r87, r97, r102, r107, r110, r115, r120  2026-12-28 04:40:37
-      chose: Lets go at 1:01
-    r92  2026-12-28 04:40:37
-      chose: Lets go at 1:01; a G sharp added to fill the chord from 0:38
     r125  2026-12-28 04:40:38
       chose: The mix reaches full level with the earlier peak
+
+  Claude was asked: hold the strings at 0:34 too we can have them go a little bit longer towards the piano resolve chord with a slower release. Also the synths sound a little too thin and sharp(tonally, not pitch) can we try a more square wave or softer tone for the higher pitched ones? Otherwise I really like this version!! The closest one yet.
+    r126, r129, r132, r135, r138, r141, r143, r146, r149  2026-12-28 05:25:40
+      chose: Stays on E through the piano's A sharp at 0:34 and moves with it to A at 0:36; the big chord now lasts until the final one
+    r127, r130, r133, r136, r139, r142, r144, r147, r150  2026-12-28 05:25:40
+      chose: Full until 1:02, then a slow release of nearly three seconds into the last chord
+    r128, r131, r134, r137, r140, r145, r148  2026-12-28 05:25:40
+      chose: Closes slowly with the release
+    r151  2026-12-28 05:25:41
+      chose: A soft square wave over a triangle an octave down, in place of the grains; the same slow filter movement

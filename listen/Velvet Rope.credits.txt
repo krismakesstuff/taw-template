@@ -1,6 +1,6 @@
-taw credits: Velvet Rope, as it stood 2026-12-27 20:23
+taw credits: Velvet Rope, as it stood 2026-12-28 01:05
 
-  human-directed, agent-written     1920   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1869   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -9,26 +9,26 @@ TRACKS
   1 Drums [instrument], added by Claude (r1)
     notes: 120 Claude (r140) · 81 Claude (r131) · 81 Claude (r149) · 81 Claude (r167) · 6 Claude (r157) · 3 Claude (r124) · 2 Claude (r175)
   2 Horns [instrument], added by Claude (r2)
-    notes: 72 Claude (r169) · 54 Claude (r133) · 54 Claude (r151) · 9 Claude (r142) · 9 Claude (r159) · 4 Claude (r178)
+    notes: 80 Claude (r212) · 60 Claude (r188) · 60 Claude (r200) · 9 Claude (r194) · 6 Claude (r206) · 4 Claude (r218)
   3 Kick [instrument], added by Claude (r3)
     notes: 30 Claude (r138) · 20 Claude (r129) · 20 Claude (r147) · 20 Claude (r165) · 2 Claude (r123) · 2 Claude (r161) · 1 Claude (r174)
   4 808 Bass [instrument], added by Claude (r4)
-    notes: 24 Claude (r139) · 16 Claude (r130) · 16 Claude (r148) · 16 Claude (r166) · 5 Claude (r156) · 1 Claude (r177)
+    notes: 24 Claude (r193) · 16 Claude (r187) · 16 Claude (r199) · 16 Claude (r211) · 4 Claude (r205) · 1 Claude (r217)
     automation, vol: 6 Claude (r66)
   5 Strings [instrument], added by Claude (r7)
-    notes: 60 Claude (r137) · 40 Claude (r128) · 40 Claude (r146) · 40 Claude (r164) · 20 Claude (r122) · 20 Claude (r155) · 4 Claude (r173)
+    notes: 48 Claude (r192) · 32 Claude (r186) · 32 Claude (r198) · 32 Claude (r210) · 16 Claude (r183) · 16 Claude (r204) · 4 Claude (r216)
   6 Verb [bus], added by Claude (it gave no request)
   7 Piano [instrument], added by Claude (r67)
-    notes: 108 Claude (r135) · 72 Claude (r126) · 72 Claude (r144) · 72 Claude (r162) · 36 Claude (r120) · 36 Claude (r153) · 4 Claude (r171)
+    notes: 102 Claude (r190) · 68 Claude (r184) · 68 Claude (r196) · 68 Claude (r208) · 34 Claude (r202) · 31 Claude (r181) · 3 Claude (r214)
   8 Bari [instrument], added by Claude (r68)
-    notes: 18 Claude (r134) · 18 Claude (r152) · 18 Claude (r170) · 3 Claude (r143) · 3 Claude (r160) · 1 Claude (r179)
+    notes: 20 Claude (r189) · 20 Claude (r201) · 20 Claude (r213) · 3 Claude (r195) · 2 Claude (r207) · 1 Claude (r219)
   9 Sample [bus], added by Claude (it gave no request)
     automation, fx b/736274236: 14 Claude (r180)
  10 Room [bus], added by Claude (it gave no request)
  11 Snare Body [instrument], added by Claude (r118)
     notes: 26 Claude (r141) · 18 Claude (r132) · 18 Claude (r150) · 18 Claude (r168) · 6 Claude (r158) · 3 Claude (r125) · 1 Claude (r176)
  12 Low Keys [instrument], added by Claude (r119)
-    notes: 102 Claude (r136) · 67 Claude (r127) · 67 Claude (r145) · 67 Claude (r163) · 36 Claude (r154) · 34 Claude (r121) · 3 Claude (r172)
+    notes: 102 Claude (r191) · 68 Claude (r185) · 68 Claude (r197) · 68 Claude (r209) · 34 Claude (r203) · 31 Claude (r182) · 3 Claude (r215)
  13 Hard [bus], added by Claude (it gave no request)
 
 REQUESTS
@@ -59,125 +59,127 @@ REQUESTS
       chose: A second, lower snare under the first for weight
     r119  2026-12-27 20:20:59
       chose: The same chords doubled in a lower register for thickness
-    r120  2026-12-27 20:20:59
-      chose: Same chords, held longer with fewer chops (Intro)
-    r121  2026-12-27 20:20:59
-      chose: The same chords doubled in a lower register for thickness (Intro)
-    r122  2026-12-27 20:20:59
-      chose: Held under the whole bar, down into cello range (Intro)
     r123  2026-12-27 20:20:59
       chose: Sparser, harder pattern (Intro)
     r124  2026-12-27 20:20:59
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Intro)
     r125  2026-12-27 20:20:59
       chose: A second, lower snare under the first for weight (Intro)
-    r126  2026-12-27 20:20:59
-      chose: Same chords, held longer with fewer chops (Hook 1)
-    r127  2026-12-27 20:20:59
-      chose: The same chords doubled in a lower register for thickness (Hook 1)
-    r128  2026-12-27 20:21:00
-      chose: Held under the whole bar, down into cello range (Hook 1)
     r129  2026-12-27 20:21:00
       chose: Sparser, harder pattern (Hook 1)
-    r130  2026-12-27 20:21:00
-      chose: Long root notes only: no walking, no octaves (Hook 1)
     r131  2026-12-27 20:21:00
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Hook 1)
     r132  2026-12-27 20:21:00
       chose: A second, lower snare under the first for weight (Hook 1)
-    r133  2026-12-27 20:21:00
-      chose: The hopping riff replaced by slow low chords that move by semitone (Hook 1)
-    r134  2026-12-27 20:21:00
-      chose: Doubles the bottom of the brass an octave lower (Hook 1)
-    r135  2026-12-27 20:21:00
-      chose: Same chords, held longer with fewer chops (Verse)
-    r136  2026-12-27 20:21:00
-      chose: The same chords doubled in a lower register for thickness (Verse)
-    r137  2026-12-27 20:21:00
-      chose: Held under the whole bar, down into cello range (Verse)
     r138  2026-12-27 20:21:00
       chose: Sparser, harder pattern (Verse)
-    r139  2026-12-27 20:21:00
-      chose: Long root notes only: no walking, no octaves (Verse)
     r140  2026-12-27 20:21:00
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Verse)
     r141  2026-12-27 20:21:00
       chose: A second, lower snare under the first for weight (Verse)
-    r142  2026-12-27 20:21:00
-      chose: The hopping riff replaced by slow low chords that move by semitone (Verse)
-    r143  2026-12-27 20:21:00
-      chose: Doubles the bottom of the brass an octave lower (Verse)
-    r144  2026-12-27 20:21:00
-      chose: Same chords, held longer with fewer chops (Hook 2)
-    r145  2026-12-27 20:21:00
-      chose: The same chords doubled in a lower register for thickness (Hook 2)
-    r146  2026-12-27 20:21:00
-      chose: Held under the whole bar, down into cello range (Hook 2)
     r147  2026-12-27 20:21:00
       chose: Sparser, harder pattern (Hook 2)
-    r148  2026-12-27 20:21:00
-      chose: Long root notes only: no walking, no octaves (Hook 2)
     r149  2026-12-27 20:21:00
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Hook 2)
     r150  2026-12-27 20:21:00
       chose: A second, lower snare under the first for weight (Hook 2)
-    r151  2026-12-27 20:21:00
-      chose: The hopping riff replaced by slow low chords that move by semitone (Hook 2)
-    r152  2026-12-27 20:21:00
-      chose: Doubles the bottom of the brass an octave lower (Hook 2)
-    r153  2026-12-27 20:21:00
-      chose: Same chords, held longer with fewer chops (Breakdown)
-    r154  2026-12-27 20:21:00
-      chose: The same chords doubled in a lower register for thickness (Breakdown)
-    r155  2026-12-27 20:21:00
-      chose: Held under the whole bar, down into cello range (Breakdown)
-    r156  2026-12-27 20:21:00
-      chose: Long root notes only: no walking, no octaves (Breakdown)
     r157  2026-12-27 20:21:00
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Breakdown)
     r158  2026-12-27 20:21:00
       chose: A second, lower snare under the first for weight (Breakdown)
-    r159  2026-12-27 20:21:00
-      chose: The hopping riff replaced by slow low chords that move by semitone (Breakdown)
-    r160  2026-12-27 20:21:00
-      chose: Doubles the bottom of the brass an octave lower (Breakdown)
     r161  2026-12-27 20:21:00
       chose: Sparser, harder pattern (Breakdown)
-    r162  2026-12-27 20:21:00
-      chose: Same chords, held longer with fewer chops (Last hook)
-    r163  2026-12-27 20:21:00
-      chose: The same chords doubled in a lower register for thickness (Last hook)
-    r164  2026-12-27 20:21:00
-      chose: Held under the whole bar, down into cello range (Last hook)
     r165  2026-12-27 20:21:00
       chose: Sparser, harder pattern (Last hook)
-    r166  2026-12-27 20:21:00
-      chose: Long root notes only: no walking, no octaves (Last hook)
     r167  2026-12-27 20:21:00
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Last hook)
     r168  2026-12-27 20:21:00
       chose: A second, lower snare under the first for weight (Last hook)
-    r169  2026-12-27 20:21:00
-      chose: The hopping riff replaced by slow low chords that move by semitone (Last hook)
-    r170  2026-12-27 20:21:00
-      chose: Doubles the bottom of the brass an octave lower (Last hook)
-    r171  2026-12-27 20:21:00
-      chose: Same chords, held longer with fewer chops (Ending)
-    r172  2026-12-27 20:21:00
-      chose: The same chords doubled in a lower register for thickness (Ending)
-    r173  2026-12-27 20:21:00
-      chose: Held under the whole bar, down into cello range (Ending)
     r174  2026-12-27 20:21:00
       chose: Sparser, harder pattern (Ending)
     r175  2026-12-27 20:21:00
       chose: Snare square on two and four, straight eighth hats; ghost notes, claps, rims and most of the swing gone (Ending)
     r176  2026-12-27 20:21:00
       chose: A second, lower snare under the first for weight (Ending)
-    r177  2026-12-27 20:21:00
-      chose: Long root notes only: no walking, no octaves (Ending)
-    r178  2026-12-27 20:21:00
-      chose: The hopping riff replaced by slow low chords that move by semitone (Ending)
-    r179  2026-12-27 20:21:00
-      chose: Doubles the bottom of the brass an octave lower (Ending)
     r180  2026-12-27 20:21:01
       chose: A low-pass on the sampled parts: muffled intro and breakdown, open hooks
+
+  Claude was asked: The chords need to more simple. The progress is pulling it too rnb.
+    r181  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Intro)
+    r182  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Intro)
+    r183  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Intro)
+    r184  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Hook 1)
+    r185  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Hook 1)
+    r186  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Hook 1)
+    r187  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Long roots (Hook 1)
+    r188  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Bare fifths, no thirds (Hook 1)
+    r189  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Doubles the bottom of the brass (Hook 1)
+    r190  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Verse)
+    r191  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Verse)
+    r192  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Verse)
+    r193  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Long roots (Verse)
+    r194  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Bare fifths, no thirds (Verse)
+    r195  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Doubles the bottom of the brass (Verse)
+    r196  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Hook 2)
+    r197  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Hook 2)
+    r198  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Hook 2)
+    r199  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Long roots (Hook 2)
+    r200  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Bare fifths, no thirds (Hook 2)
+    r201  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Doubles the bottom of the brass (Hook 2)
+    r202  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Breakdown)
+    r203  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Breakdown)
+    r204  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Breakdown)
+    r205  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Long roots (Breakdown)
+    r206  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Bare fifths, no thirds (Breakdown)
+    r207  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Doubles the bottom of the brass (Breakdown)
+    r208  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Last hook)
+    r209  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Last hook)
+    r210  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Last hook)
+    r211  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Long roots (Last hook)
+    r212  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Bare fifths, no thirds (Last hook)
+    r213  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Doubles the bottom of the brass (Last hook)
+    r214  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Three-note chords, with a four-note G Ab G Eb figure every fourth bar (Ending)
+    r215  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. The chords and the figure doubled lower (Ending)
+    r216  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Held triads (Ending)
+    r217  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Long roots (Ending)
+    r218  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Bare fifths, no thirds (Ending)
+    r219  2026-12-28 01:04:14
+      chose: One plain minor loop, Cm Cm Ab Gm, in place of the ninth chords. Doubles the bottom of the brass (Ending)

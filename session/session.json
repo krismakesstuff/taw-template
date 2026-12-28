@@ -30,7 +30,7 @@
   "videoShown": true,
   "videoFollow": false,
   "creditsFrom": "2026-12-27",
-  "nextTrackId": 18,
+  "nextTrackId": 19,
   "laneParams": "vol",
   "lanes": true,
   "children": [
@@ -12293,6 +12293,276 @@
       ]
     },
     {
+      "type": "TRACK",
+      "kind": "instrument",
+      "name": "Horn",
+      "input": 0,
+      "armed": false,
+      "mute": false,
+      "solo": false,
+      "monitor": false,
+      "gainDb": 0.0,
+      "uid": "t18",
+      "plugin": "VST3-taw Additive-5536e707-daacc7ad",
+      "pluginName": "taw Additive",
+      "pluginState": "plugins/14-taw_Additive_2.state",
+      "by": "Claude",
+      "req": "r178",
+      "pan": -0.18,
+      "pluginEdits": 1,
+      "laneParams": "vol\ninst/648162385",
+      "lanes": true,
+      "children": [
+        {
+          "type": "INSERT",
+          "slot": "a",
+          "plugin": "VST3-taw EQ-6133d107-daaccbba",
+          "pluginName": "taw EQ",
+          "pluginState": "plugins/14-taw_EQ_2.state",
+          "pluginEdits": 1
+        },
+        {
+          "type": "SEND",
+          "slot": "a",
+          "db": -1.0,
+          "to": 1
+        },
+        {
+          "type": "SEND",
+          "slot": "b",
+          "db": -12.0,
+          "to": 2
+        },
+        {
+          "type": "MIDICLIP",
+          "beat": 44.0,
+          "offset": 0.0,
+          "len": 22.0,
+          "by": "Claude",
+          "req": "r179",
+          "children": [
+            {
+              "type": "NOTE",
+              "beat": 0.9,
+              "len": 2.7,
+              "pitch": 59,
+              "vel": 74,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 3.5,
+              "len": 2.5,
+              "pitch": 64,
+              "vel": 82,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 5.85,
+              "len": 4.5,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 10.199999999999999,
+              "len": 1.5,
+              "pitch": 69,
+              "vel": 90,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 11.550000000000001,
+              "len": 1.3,
+              "pitch": 73,
+              "vel": 94,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 12.65,
+              "len": 2.65,
+              "pitch": 71,
+              "vel": 96,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 15.1,
+              "len": 2.1,
+              "pitch": 68,
+              "vel": 88,
+              "by": "Claude",
+              "req": "r179"
+            },
+            {
+              "type": "NOTE",
+              "beat": 17.0,
+              "len": 3.7,
+              "pitch": 64,
+              "vel": 80,
+              "by": "Claude",
+              "req": "r179"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "vol",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": -9.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 46.299999999999997,
+              "val": -0.5,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 47.5,
+              "val": -2.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 48.799999999999997,
+              "val": 0.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 49.899999999999999,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 52.0,
+              "val": -4.5,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 54.0,
+              "val": -6.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.600000000000001,
+              "val": -5.5,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 57.5,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 59.200000000000003,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 61.0,
+              "val": -4.5,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": -5.0,
+              "by": "Claude",
+              "req": "r180"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.599999999999994,
+              "val": -18.0,
+              "by": "Claude",
+              "req": "r180"
+            }
+          ]
+        },
+        {
+          "type": "AUTO",
+          "param": "inst/648162385",
+          "children": [
+            {
+              "type": "POINT",
+              "beat": 44.0,
+              "val": 0.46000000834465,
+              "by": "Claude",
+              "req": "r181"
+            },
+            {
+              "type": "POINT",
+              "beat": 50.0,
+              "val": 0.519999980926514,
+              "by": "Claude",
+              "req": "r181"
+            },
+            {
+              "type": "POINT",
+              "beat": 55.600000000000001,
+              "val": 0.620000004768372,
+              "by": "Claude",
+              "req": "r181"
+            },
+            {
+              "type": "POINT",
+              "beat": 58.0,
+              "val": 0.620000004768372,
+              "by": "Claude",
+              "req": "r181"
+            },
+            {
+              "type": "POINT",
+              "beat": 62.0,
+              "val": 0.5,
+              "by": "Claude",
+              "req": "r181"
+            },
+            {
+              "type": "POINT",
+              "beat": 64.599999999999994,
+              "val": 0.319999992847443,
+              "by": "Claude",
+              "req": "r181"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "type": "REQUEST",
       "rid": "r1",
       "by": "Claude",
@@ -13814,6 +14084,38 @@
       "type": "MARKER",
       "position": 1494990,
       "name": "Full height"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r178",
+      "by": "Claude",
+      "at": "2026-12-28 07:30:48",
+      "said": "Yes it sounds great. Now I feel we need one more part to come in around the 0:45 second mark to give it one more layer of depth. Not sure what tho",
+      "chose": "A distant French horn line, Claude's pick for the extra layer"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r179",
+      "by": "Claude",
+      "at": "2026-12-28 07:30:48",
+      "said": "Yes it sounds great. Now I feel we need one more part to come in around the 0:45 second mark to give it one more layer of depth. Not sure what tho",
+      "chose": "One slow note per chord, rising from B at 0:45 to a high C sharp at 0:55 and settling to E before the last chord. Moves where the strings hold, and doesn't follow the piano's melody"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r180",
+      "by": "Claude",
+      "at": "2026-12-28 07:30:48",
+      "said": "Yes it sounds great. Now I feel we need one more part to come in around the 0:45 second mark to give it one more layer of depth. Not sure what tho",
+      "chose": "Breathes with each note, fades with the strings"
+    },
+    {
+      "type": "REQUEST",
+      "rid": "r181",
+      "by": "Claude",
+      "at": "2026-12-28 07:30:48",
+      "said": "Yes it sounds great. Now I feel we need one more part to come in around the 0:45 second mark to give it one more layer of depth. Not sure what tho",
+      "chose": "Opens as it rises, like a horn played louder"
     }
   ]
 }

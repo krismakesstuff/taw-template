@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-28 05:51
+taw credits: Coming of Age, as it stood 2026-12-28 07:31
 
-  human-directed, agent-written     1561   an agent wrote it, on a person's request (below)
+  human-directed, agent-written     1588   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -49,6 +49,10 @@ TRACKS
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
+ 14 Horn [instrument], added by Claude (r178)
+    notes: 8 Claude (r179)
+    automation, vol: 13 Claude (r180)
+    automation, inst/648162385: 6 Claude (r181)
     Mix
     automation, vol: 6 Claude (r177)
 
@@ -95,3 +99,13 @@ REQUESTS
       chose: The piano sits lower against the strings, with its own dynamics
     r177  2026-12-28 05:50:47
       chose: Reaches full level with the earlier peak
+
+  Claude was asked: Yes it sounds great. Now I feel we need one more part to come in around the 0:45 second mark to give it one more layer of depth. Not sure what tho
+    r178  2026-12-28 07:30:48
+      chose: A distant French horn line, Claude's pick for the extra layer
+    r179  2026-12-28 07:30:48
+      chose: One slow note per chord, rising from B at 0:45 to a high C sharp at 0:55 and settling to E before the last chord. Moves where the strings hold, and doesn't follow the piano's melody
+    r180  2026-12-28 07:30:48
+      chose: Breathes with each note, fades with the strings
+    r181  2026-12-28 07:30:48
+      chose: Opens as it rises, like a horn played louder

@@ -5,7 +5,8 @@ A minute in E♭ minor built around four moments of a phone recording of a piano
 - **Listen:** the mp3s are in [`listen/`](listen)
 - **Who made it:** the piano was played by a person, and its recording is the heart of the song. An
   agent chose the moments, tuned them up 23 cents, eased them onto a 96 BPM grid (Rubber Band) and
-  placed them on the tracks Piano A and B. taw's credits, beside each mp3, say who made the rest
+  placed them on the tracks Piano A and B. In v2 it also re-cut the held chords into a slower part
+  and added overtones above 2.5 kHz that the phone missed (ffmpeg's aexciter). taw's credits, beside each mp3, say who made the rest
 - **Progressions:** verse E♭m, C♭maj7, G♭, D♭. Chorus G♭, A♭, Fm7, E♭m
 - **Drums:** [Virtuosity Drums](https://github.com/sfzinstruments/virtuosity_drums), a recorded
   acoustic kit, public domain (CC0). Its microphones were mixed down to one sample a pad

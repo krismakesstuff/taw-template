@@ -1,6 +1,6 @@
-taw credits: Coming of Age, as it stood 2026-12-27 21:21
+taw credits: Coming of Age, as it stood 2026-12-28 01:05
 
-  human-directed, agent-written     1261   an agent wrote it, on a person's request (below)
+  human-directed, agent-written      967   an agent wrote it, on a person's request (below)
 
   Counted: notes, hits, controller moves and audio clips on the playlists that play, and
   automation points. Samples, plugins and their presets aren't credited: taw can't see who made them.
@@ -20,16 +20,16 @@ TRACKS
     automation, vol: 13 Claude (r31)
     automation, inst/648162385: 76 Claude (r33)
   4 Violins II [instrument], added by Claude (r2)
-    notes: 11 Claude (r21)
-    automation, vol: 34 Claude (r27)
+    notes: 11 Claude (r21) · 1 Claude (r47)
+    automation, vol: 37 Claude (r48)
     automation, inst/798419949: 66 Claude (r33)
   5 Violas [instrument], added by Claude (r2)
-    notes: 17 Claude (r22)
-    automation, vol: 36 Claude (r27)
+    notes: 17 Claude (r22) · 2 Claude (r45)
+    automation, vol: 37 Claude (r46)
     automation, inst/798419949: 68 Claude (r33)
   6 Celli [instrument], added by Claude (r2)
-    notes: 38 Claude (r8)
-    automation, vol: 36 Claude (r27)
+    notes: 38 Claude (r8) · 1 Claude (r49)
+    automation, vol: 36 Claude (r50)
     automation, inst/648162385: 68 Claude (r33)
   7 Basses [instrument], added by Claude (r2)
     notes: 22 Claude (r9)
@@ -39,7 +39,7 @@ TRACKS
     automation, vol: 5 Claude (r27)
     automation, inst/648162385: 6 Claude (r28)
   9 Amp Swells [instrument], added by Claude (r3)
-    notes: 27 Claude (r13)
+    notes: 27 Claude (r13) · 1 Claude (r51)
     automation, vol: 6 Claude (r27)
     automation, inst/648162385: 74 Claude (r33)
  10 Amp Air [instrument], added by Claude (r4)
@@ -49,17 +49,6 @@ TRACKS
  11 Hall [bus], added by Claude (r5)
  12 Wash [bus], added by Claude (r5)
  13 Echo [bus], added by Claude (r5)
- 14 Pizzicato Celli [instrument], added by Claude (r23)
-    notes: 44 Claude (r39)
-    automation, vol: 5 Claude (r43)
-    automation, inst/648162385: 50 Claude (r33)
- 15 Pizzicato Violas [instrument], added by Claude (r24)
-    notes: 92 Claude (r40)
-    automation, vol: 5 Claude (r43)
-    automation, inst/648162385: 44 Claude (r33)
- 16 Pizzicato Violins [instrument], added by Claude (r41)
-    notes: 59 Claude (r42)
-    automation, vol: 4 Claude (r43)
     Mix
     automation, vol: 5 Claude (r38)
 
@@ -96,10 +85,6 @@ REQUESTS
       chose: Held notes above the piano's tune, to leave its register clear
     r22  2026-12-27 20:22:28
       chose: Held notes below the piano's tune, to leave its register clear
-    r23  2026-12-27 20:22:28
-      chose: Repeats the piano's bass note in a long, long, short lilt, on the bow's bounce
-    r24  2026-12-27 20:22:28
-      chose: Two-note chords bouncing in the gaps the celli leave
     r27  2026-12-27 20:22:29
       chose: The same arc, gentler, with each chord leaning in and relaxing the way bows do
     r28  2026-12-27 20:22:29
@@ -122,15 +107,17 @@ REQUESTS
       chose: The opening goes into the limiter 1 dB lower, so the build still arrives once everything is loud
 
   Claude was asked: Do we have reverb on the piano? Also, it still feels a little muddy. I think it might be some of the strings. And additionally, I want some of the strings to kind of be bouncing, how an orchestra might do some, pizzicato type things as the energy increases.
-    r39  2026-12-27 21:20:46
-      chose: Plucked now instead of bowed: the piano's bass note in a long, long, short bounce
-    r40  2026-12-27 21:20:46
-      chose: Plucked pairs in the gaps the celli leave
-    r41  2026-12-27 21:20:47
-      chose: A new plucked part on top of the plucked celli and violas
-    r42  2026-12-27 21:20:47
-      chose: Joins at 0:38: a short figure tossed back and forth, double bounces at the peak, quick runs into 0:43 and 0:54; timed to the piano, slightly loose
-    r43  2026-12-27 21:20:47
-      chose: Grows with the build
     r44  2026-12-27 21:20:47
       chose: The piano's hall reverb is lighter through the build and peak, so it stays clear, and opens up again for the ending
+
+  Claude was asked: Ya plicks are too synthy, drop em. Mud is gone but I think we might be over compressing the piano now. Also let's have some of the more subtle pads come in sooner.
+    r45  2026-12-28 01:05:17
+      chose: The first warm pad: a held B under the piano's second phrase, from 0:07 instead of 0:17, with a G sharp joining at 0:11
+    r46, r48, r50  2026-12-28 01:05:17
+      chose: A slow fade up from nothing, so the pad is felt before it's heard
+    r47  2026-12-28 01:05:17
+      chose: A held E joining at 0:11 instead of 0:20
+    r49  2026-12-28 01:05:17
+      chose: One soft low E with the piano's second bass note, from 0:11 instead of 0:17
+    r51  2026-12-28 01:05:17
+      chose: One faint swell at 0:07, before the first of the others
